@@ -1,0 +1,3 @@
+{"sample_id": "ml_01", "language": "ml", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ml\\images\\ml_01.png", "ground_truth_text": "നമസ്കാരം കേരളം മലയാള ഭാഷ", "category": "printed_book"}
+{"sample_id": "ml_02", "language": "ml", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ml\\images\\ml_02.png", "ground_truth_text": "സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം", "category": "document"}
+{"sample_id": "ml_03", "language": "ml", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ml\\images\\ml_03.png", "ground_truth_text": "കൃത്രിമ ബുദ്ധി കമ്പ്യൂട്ടർ സയൻസ്", "category": "scientific"}

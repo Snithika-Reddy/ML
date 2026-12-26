@@ -1,0 +1,1052 @@
+{
+  "status": "evaluated",
+  "cer": 0.9855,
+  "wer": 1.0,
+  "char_accuracy": 0.0145,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "matra_errors": 0,
+    "conjunct_errors": 0
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 44.99,
+    "total_parameters": 5892361,
+    "model_size_mb": 22.51
+  },
+  "deltas_from_baseline": {
+    "cer_absolute_change": -0.0145,
+    "cer_relative_change_pct": -1.45,
+    "char_accuracy_absolute_change": 0.0145,
+    "latency_change_ms": 4.01
+  },
+  "robustness": {
+    "blur": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "noise": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "low_resolution": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "brightness": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "contrast": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "rotation": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "perspective": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    },
+    "compression": {
+      "cer": 0.9844,
+      "wer": 1.0,
+      "cer_degradation": -0.0011
+    }
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "kn_01",
+      "ground_truth": "ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ",
+      "prediction": "ುೢ",
+      "confidence": 0.0089,
+      "latency_ms": 46.98,
+      "metrics": {
+        "language": "kn",
+        "ground_truth": "ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ",
+        "hypothesis": "ುೢ",
+        "char_edit_distance": 31,
+        "num_ground_truth_chars": 32,
+        "num_hypothesis_chars": 2,
+        "cer": 0.9688,
+        "char_accuracy": 3.12,
+        "correct_matched_words": 0,
+        "total_ground_truth_words": 5,
+        "exact_matched_words": 0,
+        "exact_word_match_rate": 0.0,
+        "wer": 1.0,
+        "word_accuracy": 0.0,
+        "inference_latency_ms": 46.97909999958938,
+        "difficult_char_accuracy": 11.11,
+        "normalization_mode": "nfc_strict",
+        "diff_tokens": [
+          {
+            "type": "delete",
+            "gt_char": "ನ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಮ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಸ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಕ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಾ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ರ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಕ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ರ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ನ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಾ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಟ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಕ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಮ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ತ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ತ",
+            "hyp_char": ""
+          },
+          {
+            "type": "equal",
+            "gt_char": "ು",
+            "hyp_char": "ು"
+          },
+          {
+            "type": "replace",
+            "gt_char": " ",
+            "hyp_char": "ೢ"
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಕ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ನ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ನ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಡ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಭ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಾ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಷ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ೆ",
+            "hyp_char": ""
+          }
+        ],
+        "character_alignments": [
+          {
+            "ref_char": "ನ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಮ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಸ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ಕ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಾ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ರ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಕ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ರ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ನ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಾ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಟ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಕ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಮ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ತ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ತ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ು",
+            "hyp_char": "ು",
+            "operation": "match",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "ೢ",
+            "operation": "substitution",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಕ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ನ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ನ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಡ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಭ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಾ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಷ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ೆ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          }
+        ],
+        "word_alignments": [
+          {
+            "ref_word": "ನಮಸ್ಕಾರ",
+            "hyp_word": "ುೢ",
+            "operation": "substituted",
+            "edit_distance": 7,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಕರ್ನಾಟಕ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 7,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಮತ್ತು",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 5,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಕನ್ನಡ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 5,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಭಾಷೆ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 4,
+            "confidence": 0.0
+          }
+        ],
+        "error_categories": {
+          "substitutions": 1,
+          "insertions": 0,
+          "deletions": 30,
+          "vowel_sign_matra_errors": 4,
+          "conjunct_virama_errors": 4,
+          "rare_character_errors": 0,
+          "blur_related_inferred": 0,
+          "low_res_related_inferred": 0,
+          "noise_related_inferred": 0,
+          "handwriting_related_inferred": 0
+        },
+        "warnings": [
+          "High character error rate detected (>40%). Review image resolution, skew, or dialect vocabulary."
+        ]
+      }
+    },
+    {
+      "sample_id": "kn_02",
+      "ground_truth": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು",
+      "prediction": "ುೢ",
+      "confidence": 0.0089,
+      "latency_ms": 43.0,
+      "metrics": {
+        "language": "kn",
+        "ground_truth": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು",
+        "hypothesis": "ುೢ",
+        "char_edit_distance": 37,
+        "num_ground_truth_chars": 37,
+        "num_hypothesis_chars": 2,
+        "cer": 1.0,
+        "char_accuracy": 0.0,
+        "correct_matched_words": 0,
+        "total_ground_truth_words": 4,
+        "exact_matched_words": 0,
+        "exact_word_match_rate": 0.0,
+        "wer": 1.0,
+        "word_accuracy": 0.0,
+        "inference_latency_ms": 42.99790000368375,
+        "difficult_char_accuracy": 0.0,
+        "normalization_mode": "nfc_strict",
+        "diff_tokens": [
+          {
+            "type": "replace",
+            "gt_char": "ವ",
+            "hyp_char": "ು"
+          },
+          {
+            "type": "replace",
+            "gt_char": "ಿ",
+            "hyp_char": "ೢ"
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಶ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ವ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ವ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಿ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ದ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಯ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಾ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಲ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಯ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಸ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಂ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಶ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ೋ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಧ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ನ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಾ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಕ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ೇ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಂ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ದ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "್",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ರ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಬ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ೆ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಂ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಗ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ಳ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ೂ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ರ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ು",
+            "hyp_char": ""
+          }
+        ],
+        "character_alignments": [
+          {
+            "ref_char": "ವ",
+            "hyp_char": "ು",
+            "operation": "substitution",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಿ",
+            "hyp_char": "ೢ",
+            "operation": "substitution",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಶ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ವ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ವ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಿ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ದ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ಯ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಾ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಲ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಯ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಸ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಂ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಶ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ೋ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಧ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ನ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಾ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಕ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ೇ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಂ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ದ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "್",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ರ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಬ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ೆ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಂ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಗ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ಳ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ೂ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ರ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ು",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          }
+        ],
+        "word_alignments": [
+          {
+            "ref_word": "ವಿಶ್ವವಿದ್ಯಾಲಯ",
+            "hyp_word": "ುೢ",
+            "operation": "substituted",
+            "edit_distance": 13,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಸಂಶೋಧನಾ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 7,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಕೇಂದ್ರ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 6,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ಬೆಂಗಳೂರು",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 8,
+            "confidence": 0.0
+          }
+        ],
+        "error_categories": {
+          "substitutions": 2,
+          "insertions": 0,
+          "deletions": 35,
+          "vowel_sign_matra_errors": 10,
+          "conjunct_virama_errors": 3,
+          "rare_character_errors": 0,
+          "blur_related_inferred": 0,
+          "low_res_related_inferred": 0,
+          "noise_related_inferred": 0,
+          "handwriting_related_inferred": 0
+        },
+        "warnings": [
+          "High character error rate detected (>40%). Review image resolution, skew, or dialect vocabulary."
+        ]
+      }
+    }
+  ]
+}

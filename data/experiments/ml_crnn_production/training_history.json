@@ -1,0 +1,38 @@
+{
+  "experiment_name": "ml_crnn_production",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "best_val_cer": 0.9864,
+  "device": "CPU (x86_64)",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 8.2838,
+      "val_loss": 4.8641,
+      "val_cer": 0.9864,
+      "val_wer": 1.0,
+      "learning_rate": 0.000753,
+      "duration_seconds": 21.19,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.9137,
+      "val_loss": 5.4116,
+      "val_cer": 1.0,
+      "val_wer": 1.0,
+      "learning_rate": 0.000258,
+      "duration_seconds": 19.46,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.7539,
+      "val_loss": 3.9806,
+      "val_cer": 1.0,
+      "val_wer": 1.0,
+      "learning_rate": 1e-05,
+      "duration_seconds": 19.76,
+      "gpu_memory_mb": 0.0
+    }
+  ]
+}

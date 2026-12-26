@@ -1,0 +1,37 @@
+{
+  "dataset_id": "ai4bharat_indiccorp_text",
+  "name": "AI4Bharat IndicCorp Language Text Corpora",
+  "official_source": "AI4Bharat IIT Madras",
+  "url": "https://ai4bharat.iitm.ac.in/corpora",
+  "download_instructions": "Stream or download verified sentence lines per language into data/corpora/ from AI4Bharat object store or local verified seed sets.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "Cleaned UTF-8 text lines (TXT/JSONL)",
+  "annotation_format": "Raw sentence strings with Unicode NFC validation",
+  "number_of_samples": 5000000,
+  "number_of_labeled_samples": 75,
+  "recognition_task": "G. Fonts and text corpora suitable for synthetic data generation",
+  "task_category": "synthetic_corpora",
+  "license": "CC-BY-4.0",
+  "commercial_use_allowed": true,
+  "attribution_requirements": "Cite: Kakwani et al., 'IndicNLPSuite: Monolingual Corpora, Evaluation Benchmarks and Pre-trained Multilingual Language Models for Indian Languages', EMNLP 2020.",
+  "dataset_version": "v2.0",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://objectstore.e2enetworks.net/indic-nlp-incubit/indiccorp",
+  "min_disk_space_gb": 2.0,
+  "suitability_notes": "Real authentic vocabulary, sentence structure, and n-gram frequencies across all 5 languages for training synthetic text generators.",
+  "limitations": "Text-only corpus. Must be paired with renderer (Pillow / TextRecognitionDataGenerator) to produce image samples.",
+  "recommended_splits": {
+    "train": 0.9,
+    "val": 0.05,
+    "test": 0.05
+  },
+  "priority": "HIGH_TEXT_CORPUS"
+}

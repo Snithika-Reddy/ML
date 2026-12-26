@@ -1,0 +1,28 @@
+{
+  "experiment_name": "test_run",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "best_val_cer": 0.9242,
+  "device": "CPU (x86_64)",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.5988,
+      "val_loss": 6.2405,
+      "val_cer": 0.9646,
+      "val_wer": 1.0,
+      "learning_rate": 0.000505,
+      "duration_seconds": 21.36,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.0076,
+      "val_loss": 4.0331,
+      "val_cer": 0.9242,
+      "val_wer": 1.0,
+      "learning_rate": 1e-05,
+      "duration_seconds": 17.13,
+      "gpu_memory_mb": 0.0
+    }
+  ]
+}

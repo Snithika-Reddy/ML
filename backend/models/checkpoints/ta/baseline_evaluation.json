@@ -1,0 +1,221 @@
+{
+  "status": "evaluated",
+  "cer": 1.0,
+  "wer": 1.0,
+  "char_accuracy": 0.0,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "vowel_sign_accuracy": 0.0,
+    "virama_conjunct_accuracy": 0.0,
+    "total_vowel_signs_tested": 12,
+    "total_virama_tested": 12
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 51.14,
+    "total_parameters": 5882614,
+    "model_size_mb": 22.44
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "ta_01",
+      "ground_truth": "வணக்கம் தமிழ்நாடு மற்றும் தமிழ் மொழி",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 57.58,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "வ",
+          "ண",
+          "க",
+          "்",
+          "க",
+          "ம",
+          "்",
+          " ",
+          "த",
+          "ம",
+          "ி",
+          "ழ",
+          "்",
+          "ந",
+          "ா",
+          "ட",
+          "ு",
+          " ",
+          "ம",
+          "ற",
+          "்",
+          "ற",
+          "ு",
+          "ம",
+          "்",
+          " ",
+          "த",
+          "ம",
+          "ி",
+          "ழ",
+          "்",
+          " ",
+          "ம",
+          "ொ",
+          "ழ",
+          "ி"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ி",
+            "<DELETED>"
+          ],
+          [
+            "ா",
+            "<DELETED>"
+          ],
+          [
+            "ு",
+            "<DELETED>"
+          ],
+          [
+            "ு",
+            "<DELETED>"
+          ],
+          [
+            "ி",
+            "<DELETED>"
+          ],
+          [
+            "ொ",
+            "<DELETED>"
+          ],
+          [
+            "ி",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 36
+      }
+    },
+    {
+      "sample_id": "ta_02",
+      "ground_truth": "பல்கலைக்கழகம் ஆய்வு மையம் சென்னை",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 44.69,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "ப",
+          "ல",
+          "்",
+          "க",
+          "ல",
+          "ை",
+          "க",
+          "்",
+          "க",
+          "ழ",
+          "க",
+          "ம",
+          "்",
+          " ",
+          "ஆ",
+          "ய",
+          "்",
+          "வ",
+          "ு",
+          " ",
+          "ம",
+          "ை",
+          "ய",
+          "ம",
+          "்",
+          " ",
+          "ச",
+          "ெ",
+          "ன",
+          "்",
+          "ன",
+          "ை"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ை",
+            "<DELETED>"
+          ],
+          [
+            "ு",
+            "<DELETED>"
+          ],
+          [
+            "ை",
+            "<DELETED>"
+          ],
+          [
+            "ெ",
+            "<DELETED>"
+          ],
+          [
+            "ை",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ],
+          [
+            "்",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 32
+      }
+    }
+  ]
+}

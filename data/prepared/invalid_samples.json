@@ -1,0 +1,60 @@
+{
+  "te": [
+    {
+      "sample_id": "te_03",
+      "image_path": "C:\\PROJECTS\\ML\\data\\ground_truth\\te\\images\\te_03.png",
+      "text": "కృత్రిమ మేధస్సు భాషా సాంకేతికత",
+      "reasons": [
+        "Near-duplicate image visually identical to 'te_02'"
+      ]
+    }
+  ],
+  "hi": [
+    {
+      "sample_id": "hi_03",
+      "image_path": "C:\\PROJECTS\\ML\\data\\ground_truth\\hi\\images\\hi_03.png",
+      "text": "कृत्रिम बुद्धिमत्ता और मशीन लर्निंग",
+      "reasons": [
+        "Near-duplicate image visually identical to 'hi_02'"
+      ]
+    }
+  ],
+  "ta": [
+    {
+      "sample_id": "ta_03",
+      "image_path": "C:\\PROJECTS\\ML\\data\\ground_truth\\ta\\images\\ta_03.png",
+      "text": "செயற்கை நுண்ணறிவு கணினி அறிவியல்",
+      "reasons": [
+        "Near-duplicate image visually identical to 'ta_02'"
+      ]
+    },
+    {
+      "sample_id": "ta_synth_00063",
+      "image_path": "C:\\PROJECTS\\ML\\data\\prepared\\ta\\synthetic\\ta_synth_00063.png",
+      "text": "மூலம்",
+      "reasons": [
+        "Near-duplicate image visually identical to 'ta_synth_00035'"
+      ]
+    }
+  ],
+  "kn": [
+    {
+      "sample_id": "kn_03",
+      "image_path": "C:\\PROJECTS\\ML\\data\\ground_truth\\kn\\images\\kn_03.png",
+      "text": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಗಣಕ ವಿಜ್ಞಾನ",
+      "reasons": [
+        "Near-duplicate image visually identical to 'kn_01'"
+      ]
+    }
+  ],
+  "ml": [
+    {
+      "sample_id": "ml_03",
+      "image_path": "C:\\PROJECTS\\ML\\data\\ground_truth\\ml\\images\\ml_03.png",
+      "text": "കൃത്രിമ ബുദ്ധി കമ്പ്യൂട്ടർ സയൻസ്",
+      "reasons": [
+        "Near-duplicate image visually identical to 'ml_01'"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "dataset_id": "google_fonts_noto_indic",
+  "name": "Google Noto Indic Typography Suite",
+  "official_source": "Google Fonts / Noto Project",
+  "url": "https://fonts.google.com/noto",
+  "download_instructions": "Directly downloadable via automated pipeline from Google Fonts raw GitHub endpoint into data/fonts/. Fully permissive.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "TrueType Fonts (.ttf) and OpenType (.otf)",
+  "annotation_format": "Unicode 15.1 glyph tables",
+  "number_of_samples": 25,
+  "number_of_labeled_samples": 15,
+  "recognition_task": "G. Fonts and text corpora suitable for synthetic data generation",
+  "task_category": "synthetic_fonts",
+  "license": "SIL Open Font License 1.1 (OFL)",
+  "commercial_use_allowed": true,
+  "attribution_requirements": "Copyright 2022 The Noto Project Authors. SIL Open Font License, Version 1.1.",
+  "dataset_version": "v2.008",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "download_method": "direct_http_font_download",
+  "download_url": "https://github.com/googlefonts/noto-fonts/raw/main/hinted/ttf",
+  "min_disk_space_gb": 0.1,
+  "suitability_notes": "Permissive, high-quality typography covering Noto Sans & Serif for Telugu, Devanagari, Tamil, Kannada, and Malayalam. Essential for synthetic data generation.",
+  "limitations": "Clean digital glyphs require noise, blur, and perspective degradation to match real-world scans.",
+  "recommended_splits": {
+    "train": 1.0,
+    "val": 0.0,
+    "test": 0.0
+  },
+  "priority": "HIGH_SYNTHETIC_FONTS"
+}

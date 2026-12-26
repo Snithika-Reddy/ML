@@ -1,0 +1,33 @@
+{
+  "dataset_id": "kaggle_telugu_printed_ocr",
+  "name": "Kaggle Telugu Printed Document & Word Dataset",
+  "official_source": "Kaggle Datasets / Sudalai Rajkumar",
+  "url": "https://www.kaggle.com/datasets/sudalairajkumar/telugu-nlp-datasets",
+  "download_instructions": "Authenticate via Kaggle API with KAGGLE_USERNAME and KAGGLE_KEY. Run: kaggle datasets download -d sudalairajkumar/telugu-nlp-datasets -p data/raw/kaggle_te",
+  "supported_languages": [
+    "te"
+  ],
+  "input_format": "PNG images",
+  "annotation_format": "CSV ground-truth transcription",
+  "number_of_samples": 40000,
+  "number_of_labeled_samples": 40000,
+  "recognition_task": "A. Printed text recognition & E. Language-specific text-line or word-image datasets",
+  "task_category": "printed_text",
+  "license": "CC0: Public Domain",
+  "commercial_use_allowed": true,
+  "attribution_requirements": "None (Public Domain)",
+  "dataset_version": "v1.0",
+  "download_status": "REQUIRES_KAGGLE_AUTH",
+  "verification_status": "UNVERIFIED",
+  "download_method": "kaggle_api",
+  "download_url": "kaggle datasets download -d sudalairajkumar/telugu-nlp-datasets",
+  "min_disk_space_gb": 1.5,
+  "suitability_notes": "Telugu-specific evaluation and printed training benchmark.",
+  "limitations": "Requires Kaggle API credentials (KAGGLE_USERNAME, KAGGLE_KEY).",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "LANGUAGE_SPECIFIC_TE"
+}

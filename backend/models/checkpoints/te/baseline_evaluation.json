@@ -1,0 +1,198 @@
+{
+  "status": "evaluated",
+  "cer": 1.0,
+  "wer": 1.0,
+  "char_accuracy": 0.0,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "vowel_sign_accuracy": 0.0,
+    "virama_conjunct_accuracy": 0.0,
+    "total_vowel_signs_tested": 12,
+    "total_virama_tested": 7
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 46.29,
+    "total_parameters": 5896978,
+    "model_size_mb": 22.5
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "te_01",
+      "ground_truth": "నమస్కారం ఆంధ్రప్రదేశ్ మరియు తెలంగాణ",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 48.22,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "న",
+          "మ",
+          "స",
+          "్",
+          "క",
+          "ా",
+          "ర",
+          "ం",
+          " ",
+          "ఆ",
+          "ం",
+          "ధ",
+          "్",
+          "ర",
+          "ప",
+          "్",
+          "ర",
+          "ద",
+          "ే",
+          "శ",
+          "్",
+          " ",
+          "మ",
+          "ర",
+          "ి",
+          "య",
+          "ు",
+          " ",
+          "త",
+          "ె",
+          "ల",
+          "ం",
+          "గ",
+          "ా",
+          "ణ"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ా",
+            "<DELETED>"
+          ],
+          [
+            "ే",
+            "<DELETED>"
+          ],
+          [
+            "ి",
+            "<DELETED>"
+          ],
+          [
+            "ు",
+            "<DELETED>"
+          ],
+          [
+            "ె",
+            "<DELETED>"
+          ],
+          [
+            "ా",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "్",
+            "<DELETED>"
+          ],
+          [
+            "్",
+            "<DELETED>"
+          ],
+          [
+            "్",
+            "<DELETED>"
+          ],
+          [
+            "్",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 35
+      }
+    },
+    {
+      "sample_id": "te_02",
+      "ground_truth": "విశ్వవిద్యాలయం పరిశోధన కేంద్రం",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 44.37,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "వ",
+          "ి",
+          "శ",
+          "్",
+          "వ",
+          "వ",
+          "ి",
+          "ద",
+          "్",
+          "య",
+          "ా",
+          "ల",
+          "య",
+          "ం",
+          " ",
+          "ప",
+          "ర",
+          "ి",
+          "శ",
+          "ో",
+          "ధ",
+          "న",
+          " ",
+          "క",
+          "ే",
+          "ం",
+          "ద",
+          "్",
+          "ర",
+          "ం"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ి",
+            "<DELETED>"
+          ],
+          [
+            "ి",
+            "<DELETED>"
+          ],
+          [
+            "ా",
+            "<DELETED>"
+          ],
+          [
+            "ి",
+            "<DELETED>"
+          ],
+          [
+            "ో",
+            "<DELETED>"
+          ],
+          [
+            "ే",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "్",
+            "<DELETED>"
+          ],
+          [
+            "్",
+            "<DELETED>"
+          ],
+          [
+            "్",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 30
+      }
+    }
+  ]
+}

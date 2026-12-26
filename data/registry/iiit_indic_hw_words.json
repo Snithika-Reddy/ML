@@ -1,0 +1,37 @@
+{
+  "dataset_id": "iiit_indic_hw_words",
+  "name": "IIIT-Indic-HW-Words Unconstrained Handwriting Dataset",
+  "official_source": "IIIT Hyderabad CVIT / Hugging Face Parquet Mirrors",
+  "url": "https://huggingface.co/datasets/iiit-cvit/indic-hw-words",
+  "download_instructions": "Fetch via Hugging Face datasets: datasets.load_dataset('iiit-cvit/indic-hw-words') or parquet streaming. Export into data/raw/iiit_indic_hw_words.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "Camera-captured offline handwritten word crops (PNG / Parquet)",
+  "annotation_format": "Parquet / JSONL (image_bytes, text, writer_id, script)",
+  "number_of_samples": 200000,
+  "number_of_labeled_samples": 200000,
+  "recognition_task": "D. Handwritten text recognition",
+  "task_category": "handwritten_text",
+  "license": "CC-BY-NC 4.0",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: Sundaram et al., 'Offline Indic Handwriting Recognition at Scale', IIIT-H.",
+  "dataset_version": "v2.0",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "huggingface_datasets",
+  "download_url": "https://huggingface.co/datasets/iiit-cvit/indic-hw-words",
+  "min_disk_space_gb": 5.0,
+  "suitability_notes": "Contributed by over 1,220 distinct writers across 13 Indic scripts. MUST BE KEPT SEPARATE from printed OCR models.",
+  "limitations": "High intra-writer variability and complex ligatures. Separate handwriting experiment required.",
+  "recommended_splits": {
+    "train": 0.75,
+    "val": 0.1,
+    "test": 0.15
+  },
+  "priority": "SEPARATE_HANDWRITING_ONLY"
+}

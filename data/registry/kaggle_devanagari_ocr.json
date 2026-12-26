@@ -1,0 +1,33 @@
+{
+  "dataset_id": "kaggle_devanagari_ocr",
+  "name": "Kaggle Devanagari Character & Word Dataset",
+  "official_source": "Kaggle Datasets / Rishi Anand",
+  "url": "https://www.kaggle.com/datasets/rishianand/devanagari-character-set",
+  "download_instructions": "Authenticate via Kaggle API: kaggle datasets download -d rishianand/devanagari-character-set -p data/raw/kaggle_devanagari",
+  "supported_languages": [
+    "hi"
+  ],
+  "input_format": "PNG grayscale 32x32 characters and words",
+  "annotation_format": "Directory-based class labels",
+  "number_of_samples": 92000,
+  "number_of_labeled_samples": 92000,
+  "recognition_task": "D. Handwritten text recognition & E. Language-specific text-line or word-image datasets",
+  "task_category": "handwritten_text",
+  "license": "Open Data Commons Open Database License (ODbL)",
+  "commercial_use_allowed": true,
+  "attribution_requirements": "ODbL 1.0 Attribution to original contributors.",
+  "dataset_version": "v1.0",
+  "download_status": "REQUIRES_KAGGLE_AUTH",
+  "verification_status": "UNVERIFIED",
+  "download_method": "kaggle_api",
+  "download_url": "kaggle datasets download -d rishianand/devanagari-character-set",
+  "min_disk_space_gb": 0.5,
+  "suitability_notes": "Devanagari consonant, conjunct, and digit character baseline.",
+  "limitations": "Isolated character crops cannot substitute full sequence line models without word-level context. Keep separate from printed scene OCR.",
+  "recommended_splits": {
+    "train": 0.85,
+    "val": 0.05,
+    "test": 0.1
+  },
+  "priority": "LANGUAGE_SPECIFIC_HI"
+}

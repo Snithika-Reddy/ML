@@ -1,0 +1,27 @@
+{
+  "te": {
+    "train": 105,
+    "val": 15,
+    "test": 2
+  },
+  "hi": {
+    "train": 105,
+    "val": 15,
+    "test": 2
+  },
+  "ta": {
+    "train": 104,
+    "val": 15,
+    "test": 2
+  },
+  "kn": {
+    "train": 105,
+    "val": 15,
+    "test": 2
+  },
+  "ml": {
+    "train": 105,
+    "val": 15,
+    "test": 2
+  }
+}

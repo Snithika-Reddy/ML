@@ -1,0 +1,15 @@
+{
+  "language": "ta",
+  "language_name": "Tamil",
+  "script": "Tamil",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "version": "1.0.0",
+  "epochs": 3,
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "dataset_mode": "combined",
+  "best_val_cer": 1.0,
+  "device": "CPU (x86_64)",
+  "checkpoint_file": "model.pt",
+  "checkpoint_sha256": "60bad462d753a23898624d2c39d89468a6e4fd63819cf5cb1523c2269ef9a3ed"
+}

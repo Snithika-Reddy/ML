@@ -1,0 +1,3 @@
+{"sample_id": "ta_01", "language": "ta", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ta\\images\\ta_01.png", "ground_truth_text": "வணக்கம் தமிழ்நாடு மற்றும் தமிழ் மொழி", "category": "printed_book"}
+{"sample_id": "ta_02", "language": "ta", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ta\\images\\ta_02.png", "ground_truth_text": "பல்கலைக்கழகம் ஆய்வு மையம் சென்னை", "category": "document"}
+{"sample_id": "ta_03", "language": "ta", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\ta\\images\\ta_03.png", "ground_truth_text": "செயற்கை நுண்ணறிவு கணினி அறிவியல்", "category": "scientific"}

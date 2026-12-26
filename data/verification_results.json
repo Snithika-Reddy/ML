@@ -1,0 +1,197 @@
+{
+  "verification_summary": {
+    "fonts_verified": 15,
+    "corpora_sentences_verified": 75,
+    "eval_images_verified": 15,
+    "modality_violations": 0,
+    "modality_status": "PASSED (Zero contamination)",
+    "total_errors": 0
+  },
+  "font_details": {
+    "total_fonts": 15,
+    "verified_fonts": 15,
+    "languages": {
+      "te": [
+        {
+          "font_name": "NotoSansTelugu-Bold",
+          "file_name": "NotoSansTelugu-Bold.ttf",
+          "size_kb": 200.5,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSansTelugu-Regular",
+          "file_name": "NotoSansTelugu-Regular.ttf",
+          "size_kb": 192.6,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSerifTelugu-Regular",
+          "file_name": "NotoSerifTelugu-Regular.ttf",
+          "size_kb": 305.0,
+          "status": "VALID_TTF"
+        }
+      ],
+      "hi": [
+        {
+          "font_name": "NotoSansDevanagari-Bold",
+          "file_name": "NotoSansDevanagari-Bold.ttf",
+          "size_kb": 220.5,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSansDevanagari-Regular",
+          "file_name": "NotoSansDevanagari-Regular.ttf",
+          "size_kb": 214.1,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSerifDevanagari-Regular",
+          "file_name": "NotoSerifDevanagari-Regular.ttf",
+          "size_kb": 256.0,
+          "status": "VALID_TTF"
+        }
+      ],
+      "ta": [
+        {
+          "font_name": "NotoSansTamil-Bold",
+          "file_name": "NotoSansTamil-Bold.ttf",
+          "size_kb": 75.6,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSansTamil-Regular",
+          "file_name": "NotoSansTamil-Regular.ttf",
+          "size_kb": 72.5,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSerifTamil-Regular",
+          "file_name": "NotoSerifTamil-Regular.ttf",
+          "size_kb": 77.8,
+          "status": "VALID_TTF"
+        }
+      ],
+      "kn": [
+        {
+          "font_name": "NotoSansKannada-Bold",
+          "file_name": "NotoSansKannada-Bold.ttf",
+          "size_kb": 152.5,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSansKannada-Regular",
+          "file_name": "NotoSansKannada-Regular.ttf",
+          "size_kb": 148.4,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSerifKannada-Regular",
+          "file_name": "NotoSerifKannada-Regular.ttf",
+          "size_kb": 189.9,
+          "status": "VALID_TTF"
+        }
+      ],
+      "ml": [
+        {
+          "font_name": "NotoSansMalayalam-Bold",
+          "file_name": "NotoSansMalayalam-Bold.ttf",
+          "size_kb": 114.5,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSansMalayalam-Regular",
+          "file_name": "NotoSansMalayalam-Regular.ttf",
+          "size_kb": 109.1,
+          "status": "VALID_TTF"
+        },
+        {
+          "font_name": "NotoSerifMalayalam-Regular",
+          "file_name": "NotoSerifMalayalam-Regular.ttf",
+          "size_kb": 108.4,
+          "status": "VALID_TTF"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "corpora_details": {
+    "total_sentences": 75,
+    "verified_sentences": 75,
+    "languages": {
+      "te": {
+        "verified_sentences": 15,
+        "total_tokens": 105,
+        "status": "VERIFIED_NFC"
+      },
+      "hi": {
+        "verified_sentences": 15,
+        "total_tokens": 184,
+        "status": "VERIFIED_NFC"
+      },
+      "ta": {
+        "verified_sentences": 15,
+        "total_tokens": 109,
+        "status": "VERIFIED_NFC"
+      },
+      "kn": {
+        "verified_sentences": 15,
+        "total_tokens": 114,
+        "status": "VERIFIED_NFC"
+      },
+      "ml": {
+        "verified_sentences": 15,
+        "total_tokens": 102,
+        "status": "VERIFIED_NFC"
+      }
+    },
+    "errors": []
+  },
+  "ground_truth_details": {
+    "total_eval_samples": 15,
+    "verified_images": 15,
+    "languages": {
+      "te": {
+        "samples": 3,
+        "categories": {
+          "printed_book": 1,
+          "document": 1,
+          "scientific": 1
+        }
+      },
+      "hi": {
+        "samples": 3,
+        "categories": {
+          "printed_book": 1,
+          "document": 1,
+          "scientific": 1
+        }
+      },
+      "ta": {
+        "samples": 3,
+        "categories": {
+          "printed_book": 1,
+          "document": 1,
+          "scientific": 1
+        }
+      },
+      "kn": {
+        "samples": 3,
+        "categories": {
+          "printed_book": 1,
+          "document": 1,
+          "scientific": 1
+        }
+      },
+      "ml": {
+        "samples": 3,
+        "categories": {
+          "printed_book": 1,
+          "document": 1,
+          "scientific": 1
+        }
+      }
+    },
+    "modality_violations": [],
+    "errors": []
+  }
+}

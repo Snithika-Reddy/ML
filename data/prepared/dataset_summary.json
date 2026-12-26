@@ -1,0 +1,136 @@
+{
+  "pipeline_version": "1.0",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "languages_summary": {
+    "te": {
+      "language": "te",
+      "script": "Telugu",
+      "vocab_size": 55,
+      "imbalance_ratio": 242.0,
+      "rare_characters_count": 10,
+      "real_samples_count": 2,
+      "synthetic_samples_count": 120,
+      "total_prepared_samples": 122,
+      "splits": {
+        "train": 105,
+        "val": 15,
+        "test": 2
+      },
+      "quality_score_pct": 99.19,
+      "manifest_files": {
+        "real": "C:\\PROJECTS\\ML\\data\\prepared\\te\\real_manifest.jsonl",
+        "synthetic": "C:\\PROJECTS\\ML\\data\\prepared\\te\\synthetic_manifest.jsonl",
+        "combined": "C:\\PROJECTS\\ML\\data\\prepared\\te\\combined_manifest.jsonl"
+      }
+    },
+    "hi": {
+      "language": "hi",
+      "script": "Devanagari",
+      "vocab_size": 58,
+      "imbalance_ratio": 104.5,
+      "rare_characters_count": 14,
+      "real_samples_count": 2,
+      "synthetic_samples_count": 120,
+      "total_prepared_samples": 122,
+      "splits": {
+        "train": 105,
+        "val": 15,
+        "test": 2
+      },
+      "quality_score_pct": 99.19,
+      "manifest_files": {
+        "real": "C:\\PROJECTS\\ML\\data\\prepared\\hi\\real_manifest.jsonl",
+        "synthetic": "C:\\PROJECTS\\ML\\data\\prepared\\hi\\synthetic_manifest.jsonl",
+        "combined": "C:\\PROJECTS\\ML\\data\\prepared\\hi\\combined_manifest.jsonl"
+      }
+    },
+    "ta": {
+      "language": "ta",
+      "script": "Tamil",
+      "vocab_size": 44,
+      "imbalance_ratio": 507.0,
+      "rare_characters_count": 8,
+      "real_samples_count": 2,
+      "synthetic_samples_count": 119,
+      "total_prepared_samples": 121,
+      "splits": {
+        "train": 104,
+        "val": 15,
+        "test": 2
+      },
+      "quality_score_pct": 98.37,
+      "manifest_files": {
+        "real": "C:\\PROJECTS\\ML\\data\\prepared\\ta\\real_manifest.jsonl",
+        "synthetic": "C:\\PROJECTS\\ML\\data\\prepared\\ta\\synthetic_manifest.jsonl",
+        "combined": "C:\\PROJECTS\\ML\\data\\prepared\\ta\\combined_manifest.jsonl"
+      }
+    },
+    "kn": {
+      "language": "kn",
+      "script": "Kannada",
+      "vocab_size": 55,
+      "imbalance_ratio": 160.5,
+      "rare_characters_count": 9,
+      "real_samples_count": 2,
+      "synthetic_samples_count": 120,
+      "total_prepared_samples": 122,
+      "splits": {
+        "train": 105,
+        "val": 15,
+        "test": 2
+      },
+      "quality_score_pct": 99.19,
+      "manifest_files": {
+        "real": "C:\\PROJECTS\\ML\\data\\prepared\\kn\\real_manifest.jsonl",
+        "synthetic": "C:\\PROJECTS\\ML\\data\\prepared\\kn\\synthetic_manifest.jsonl",
+        "combined": "C:\\PROJECTS\\ML\\data\\prepared\\kn\\combined_manifest.jsonl"
+      }
+    },
+    "ml": {
+      "language": "ml",
+      "script": "Malayalam",
+      "vocab_size": 60,
+      "imbalance_ratio": 490.0,
+      "rare_characters_count": 15,
+      "real_samples_count": 2,
+      "synthetic_samples_count": 120,
+      "total_prepared_samples": 122,
+      "splits": {
+        "train": 105,
+        "val": 15,
+        "test": 2
+      },
+      "quality_score_pct": 99.19,
+      "manifest_files": {
+        "real": "C:\\PROJECTS\\ML\\data\\prepared\\ml\\real_manifest.jsonl",
+        "synthetic": "C:\\PROJECTS\\ML\\data\\prepared\\ml\\synthetic_manifest.jsonl",
+        "combined": "C:\\PROJECTS\\ML\\data\\prepared\\ml\\combined_manifest.jsonl"
+      }
+    }
+  },
+  "total_prepared_samples": 609,
+  "total_train_samples": 524,
+  "total_val_samples": 75,
+  "total_test_samples": 10,
+  "smoke_test": {
+    "smoke_test_directory": "C:\\PROJECTS\\ML\\data\\prepared\\smoke_test",
+    "total_smoke_samples": 50,
+    "train_count": 30,
+    "val_count": 10,
+    "test_count": 10,
+    "languages": [
+      "te",
+      "hi",
+      "ta",
+      "kn",
+      "ml"
+    ]
+  },
+  "smoke_dataloader_status": "VERIFIED_READY"
+}

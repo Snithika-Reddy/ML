@@ -1,0 +1,33 @@
+{
+  "dataset_id": "kannada_cvit_printed_ocr",
+  "name": "Kannada CVIT Printed Document Dataset",
+  "official_source": "CVIT IIIT-H / Kannada Sahitya Parishat",
+  "url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/indic-ocr",
+  "download_instructions": "Download archive from CVIT Indic-OCR portal. Extract into data/raw/kannada_cvit_printed_ocr.",
+  "supported_languages": [
+    "kn"
+  ],
+  "input_format": "PNG scanned document and journal lines",
+  "annotation_format": "UTF-8 plain text with tab-delimited coordinates",
+  "number_of_samples": 45000,
+  "number_of_labeled_samples": 45000,
+  "recognition_task": "A. Printed text recognition & E. Language-specific text-line or word-image datasets",
+  "task_category": "printed_text",
+  "license": "CC-BY-NC 4.0",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: CVIT IIIT Hyderabad Indic OCR Initiative.",
+  "dataset_version": "v1.1",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://cvit.iiit.ac.in/datasets/kannada_printed_ocr.tar.gz",
+  "min_disk_space_gb": 2.5,
+  "suitability_notes": "Extensive Kannada vocabulary with complex ottakshara (subjoined consonants).",
+  "limitations": "Non-commercial license. Heavy ottakshara ligatures require high vertical resolution.",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "LANGUAGE_SPECIFIC_KN"
+}

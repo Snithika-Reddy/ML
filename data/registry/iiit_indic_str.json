@@ -1,0 +1,37 @@
+{
+  "dataset_id": "iiit_indic_str",
+  "name": "IIIT-IndicSTR-Word Scene Text Dataset",
+  "official_source": "IIIT Hyderabad CVIT",
+  "url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/indic-str",
+  "download_instructions": "Download scene text tarball from CVIT IndicSTR project repository. Unpack into data/raw/iiit_indic_str.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "JPEG natural scene road and shop signboards with perspective distortions",
+  "annotation_format": "CSV (image_name, transcription, polygon)",
+  "number_of_samples": 250000,
+  "number_of_labeled_samples": 250000,
+  "recognition_task": "B. Scene-text recognition",
+  "task_category": "scene_text",
+  "license": "Research Use Only (CVIT IIIT-H)",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: Mathew et al., 'Indic-STR: Scene Text Recognition in Indic Scripts', CVIT IIIT-H.",
+  "dataset_version": "v1.0",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/indic-str/download",
+  "min_disk_space_gb": 8.0,
+  "suitability_notes": "Essential benchmark for irregular fonts, camera angles, lighting variance, and roadside scene text across 10 Indic languages.",
+  "limitations": "Complex backgrounds and varied aspect ratios require robust sequence models (CRNN / PARSeq).",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "HIGH_TRAINING_SCENE"
+}

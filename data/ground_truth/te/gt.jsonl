@@ -1,0 +1,3 @@
+{"sample_id": "te_01", "language": "te", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\te\\images\\te_01.png", "ground_truth_text": "నమస్కారం ఆంధ్రప్రదేశ్ మరియు తెలంగాణ", "category": "printed_book"}
+{"sample_id": "te_02", "language": "te", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\te\\images\\te_02.png", "ground_truth_text": "విశ్వవిద్యాలయం పరిశోధన కేంద్రం", "category": "document"}
+{"sample_id": "te_03", "language": "te", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\te\\images\\te_03.png", "ground_truth_text": "కృత్రిమ మేధస్సు భాషా సాంకేతికత", "category": "scientific"}

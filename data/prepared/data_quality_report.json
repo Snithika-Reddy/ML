@@ -1,0 +1,83 @@
+{
+  "te": {
+    "total_audited": 123,
+    "valid_count": 122,
+    "invalid_count": 1,
+    "quality_score_pct": 99.19,
+    "rejection_reasons": {
+      "Near-duplicate image visually identical to 'te_02'": 1
+    },
+    "dimension_profile": {
+      "mean_width": 148.0,
+      "mean_height": 32.3,
+      "mean_aspect_ratio": 4.57,
+      "min_width": 40,
+      "max_width": 597
+    }
+  },
+  "hi": {
+    "total_audited": 123,
+    "valid_count": 122,
+    "invalid_count": 1,
+    "quality_score_pct": 99.19,
+    "rejection_reasons": {
+      "Near-duplicate image visually identical to 'hi_02'": 1
+    },
+    "dimension_profile": {
+      "mean_width": 119.4,
+      "mean_height": 32.3,
+      "mean_aspect_ratio": 3.68,
+      "min_width": 32,
+      "max_width": 604
+    }
+  },
+  "ta": {
+    "total_audited": 123,
+    "valid_count": 121,
+    "invalid_count": 2,
+    "quality_score_pct": 98.37,
+    "rejection_reasons": {
+      "Near-duplicate image visually identical to 'ta_02'": 1,
+      "Near-duplicate image visually identical to 'ta_synth_00035'": 1
+    },
+    "dimension_profile": {
+      "mean_width": 219.8,
+      "mean_height": 32.3,
+      "mean_aspect_ratio": 6.81,
+      "min_width": 48,
+      "max_width": 1127
+    }
+  },
+  "kn": {
+    "total_audited": 123,
+    "valid_count": 122,
+    "invalid_count": 1,
+    "quality_score_pct": 99.19,
+    "rejection_reasons": {
+      "Near-duplicate image visually identical to 'kn_01'": 1
+    },
+    "dimension_profile": {
+      "mean_width": 168.4,
+      "mean_height": 32.3,
+      "mean_aspect_ratio": 5.21,
+      "min_width": 52,
+      "max_width": 959
+    }
+  },
+  "ml": {
+    "total_audited": 123,
+    "valid_count": 122,
+    "invalid_count": 1,
+    "quality_score_pct": 99.19,
+    "rejection_reasons": {
+      "Near-duplicate image visually identical to 'ml_01'": 1
+    },
+    "dimension_profile": {
+      "mean_width": 228.4,
+      "mean_height": 32.3,
+      "mean_aspect_ratio": 7.08,
+      "min_width": 53,
+      "max_width": 929
+    }
+  }
+}

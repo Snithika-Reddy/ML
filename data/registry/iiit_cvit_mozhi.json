@@ -1,0 +1,37 @@
+{
+  "dataset_id": "iiit_cvit_mozhi",
+  "name": "Mozhi Indic Printed OCR Dataset",
+  "official_source": "IIIT Hyderabad CVIT / Bhashini Mission",
+  "url": "https://cvit.iiit.ac.in/usodi/",
+  "download_instructions": "Download archive from CVIT portal using HTTP or wget. Extract into data/raw/iiit_cvit_mozhi. Requires ~22GB free disk.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "PNG / JPEG word and text-line crops (average 32px height)",
+  "annotation_format": "Tab-separated values / JSONL (image_path, text, bbox)",
+  "number_of_samples": 1200000,
+  "number_of_labeled_samples": 1200000,
+  "recognition_task": "A. Printed text recognition & C. Document OCR",
+  "task_category": "printed_text",
+  "license": "CC-BY-NC-SA 4.0 (Academic & Non-Commercial Research)",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: Jobin et al., 'USODI: Unified System for Open Domain OCR in Indian Scripts', CVIT IIIT Hyderabad.",
+  "dataset_version": "v1.2",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://cvit.iiit.ac.in/usodi/download.php?dataset=mozhi",
+  "min_disk_space_gb": 25.0,
+  "suitability_notes": "Gold-standard printed document dataset covering Telugu, Hindi, Tamil, Kannada, and Malayalam books, journals, and government archives.",
+  "limitations": "Restricted to non-commercial research use. Complex font ligature variants require sub-character tokenization.",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "HIGH_TRAINING_PRINTED"
+}

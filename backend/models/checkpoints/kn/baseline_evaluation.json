@@ -1,0 +1,230 @@
+{
+  "status": "evaluated",
+  "cer": 1.0,
+  "wer": 1.0,
+  "char_accuracy": 0.0,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "vowel_sign_accuracy": 0.0,
+    "virama_conjunct_accuracy": 0.0,
+    "total_vowel_signs_tested": 14,
+    "total_virama_tested": 7
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 45.69,
+    "total_parameters": 5892361,
+    "model_size_mb": 22.48
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "kn_01",
+      "ground_truth": "ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ",
+      "prediction": "ಜ#೪",
+      "confidence": 0.0082,
+      "latency_ms": 48.23,
+      "errors": {
+        "substitutions": [
+          [
+            "ನ",
+            "ಜ"
+          ],
+          [
+            "ಮ",
+            "#"
+          ],
+          [
+            "ಸ",
+            "೪"
+          ]
+        ],
+        "insertions": [],
+        "deletions": [
+          "್",
+          "ಕ",
+          "ಾ",
+          "ರ",
+          " ",
+          "ಕ",
+          "ರ",
+          "್",
+          "ನ",
+          "ಾ",
+          "ಟ",
+          "ಕ",
+          " ",
+          "ಮ",
+          "ತ",
+          "್",
+          "ತ",
+          "ು",
+          " ",
+          "ಕ",
+          "ನ",
+          "್",
+          "ನ",
+          "ಡ",
+          " ",
+          "ಭ",
+          "ಾ",
+          "ಷ",
+          "ೆ"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ಾ",
+            "<DELETED>"
+          ],
+          [
+            "ಾ",
+            "<DELETED>"
+          ],
+          [
+            "ು",
+            "<DELETED>"
+          ],
+          [
+            "ಾ",
+            "<DELETED>"
+          ],
+          [
+            "ೆ",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "್",
+            "<DELETED>"
+          ],
+          [
+            "್",
+            "<DELETED>"
+          ],
+          [
+            "್",
+            "<DELETED>"
+          ],
+          [
+            "್",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 32
+      }
+    },
+    {
+      "sample_id": "kn_02",
+      "ground_truth": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು",
+      "prediction": "ಜ#೪",
+      "confidence": 0.0082,
+      "latency_ms": 43.16,
+      "errors": {
+        "substitutions": [
+          [
+            "ವ",
+            "ಜ"
+          ],
+          [
+            "ಿ",
+            "#"
+          ],
+          [
+            "ಶ",
+            "೪"
+          ]
+        ],
+        "insertions": [],
+        "deletions": [
+          "್",
+          "ವ",
+          "ವ",
+          "ಿ",
+          "ದ",
+          "್",
+          "ಯ",
+          "ಾ",
+          "ಲ",
+          "ಯ",
+          " ",
+          "ಸ",
+          "ಂ",
+          "ಶ",
+          "ೋ",
+          "ಧ",
+          "ನ",
+          "ಾ",
+          " ",
+          "ಕ",
+          "ೇ",
+          "ಂ",
+          "ದ",
+          "್",
+          "ರ",
+          " ",
+          "ಬ",
+          "ೆ",
+          "ಂ",
+          "ಗ",
+          "ಳ",
+          "ೂ",
+          "ರ",
+          "ು"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ಿ",
+            "#"
+          ],
+          [
+            "ಿ",
+            "<DELETED>"
+          ],
+          [
+            "ಾ",
+            "<DELETED>"
+          ],
+          [
+            "ೋ",
+            "<DELETED>"
+          ],
+          [
+            "ಾ",
+            "<DELETED>"
+          ],
+          [
+            "ೇ",
+            "<DELETED>"
+          ],
+          [
+            "ೆ",
+            "<DELETED>"
+          ],
+          [
+            "ೂ",
+            "<DELETED>"
+          ],
+          [
+            "ು",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "್",
+            "<DELETED>"
+          ],
+          [
+            "್",
+            "<DELETED>"
+          ],
+          [
+            "್",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 37
+      }
+    }
+  ]
+}

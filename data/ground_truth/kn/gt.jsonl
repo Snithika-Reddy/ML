@@ -1,0 +1,3 @@
+{"sample_id": "kn_01", "language": "kn", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\kn\\images\\kn_01.png", "ground_truth_text": "ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ", "category": "printed_book"}
+{"sample_id": "kn_02", "language": "kn", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\kn\\images\\kn_02.png", "ground_truth_text": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು", "category": "document"}
+{"sample_id": "kn_03", "language": "kn", "image_file": "C:\\PROJECTS\\ML\\data\\ground_truth\\kn\\images\\kn_03.png", "ground_truth_text": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಗಣಕ ವಿಜ್ಞಾನ", "category": "scientific"}

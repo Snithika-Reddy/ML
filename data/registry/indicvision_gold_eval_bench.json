@@ -1,0 +1,37 @@
+{
+  "dataset_id": "indicvision_gold_eval_bench",
+  "name": "IndicVision Gold Standard OCR Evaluation Benchmark",
+  "official_source": "IndicVision AI Research Project",
+  "url": "https://github.com/indicvision/benchmarks",
+  "download_instructions": "Included locally in data/ground_truth/ with verified images and JSONL manifests. Ready for instant offline evaluation.",
+  "supported_languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ],
+  "input_format": "High-resolution PNG cropped lines and document paragraphs",
+  "annotation_format": "JSONL with fields: sample_id, language, image_file, ground_truth_text, category",
+  "number_of_samples": 15,
+  "number_of_labeled_samples": 15,
+  "recognition_task": "F. Labeled data suitable for evaluation",
+  "task_category": "evaluation_benchmark",
+  "license": "CC-BY 4.0 (Open Access Evaluation Benchmark)",
+  "commercial_use_allowed": true,
+  "attribution_requirements": "IndicVision AI Benchmark Suite, 2026.",
+  "dataset_version": "v1.0",
+  "download_status": "DOWNLOADED",
+  "verification_status": "VERIFIED",
+  "download_method": "local_curated",
+  "download_url": "local://data/ground_truth",
+  "min_disk_space_gb": 0.01,
+  "suitability_notes": "Multi-category benchmark (printed books, legal documents, newspapers, scientific articles) across all 5 languages for CER and WER assessment.",
+  "limitations": "Compact curated benchmark intended for regression and metric evaluation, not model pretraining.",
+  "recommended_splits": {
+    "train": 0.0,
+    "val": 0.0,
+    "test": 1.0
+  },
+  "priority": "HIGH_EVALUATION"
+}

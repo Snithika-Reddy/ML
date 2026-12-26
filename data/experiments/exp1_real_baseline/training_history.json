@@ -1,0 +1,58 @@
+{
+  "experiment_name": "exp1_real_baseline",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "best_val_cer": 0.9286,
+  "device": "CPU (x86_64)",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.6286,
+      "val_loss": 12.6367,
+      "val_cer": 0.9464,
+      "val_wer": 1.0,
+      "learning_rate": 0.000905,
+      "duration_seconds": 0.71,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.2441,
+      "val_loss": 12.4841,
+      "val_cer": 0.9286,
+      "val_wer": 1.0,
+      "learning_rate": 0.000658,
+      "duration_seconds": 0.58,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 6.5387,
+      "val_loss": 12.263,
+      "val_cer": 1.0,
+      "val_wer": 1.0,
+      "learning_rate": 0.000352,
+      "duration_seconds": 0.57,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.7447,
+      "val_loss": 11.9931,
+      "val_cer": 1.0,
+      "val_wer": 1.0,
+      "learning_rate": 0.000105,
+      "duration_seconds": 0.57,
+      "gpu_memory_mb": 0.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.1872,
+      "val_loss": 11.6698,
+      "val_cer": 1.0,
+      "val_wer": 1.0,
+      "learning_rate": 1e-05,
+      "duration_seconds": 0.59,
+      "gpu_memory_mb": 0.0
+    }
+  ]
+}

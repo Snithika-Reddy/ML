@@ -1,0 +1,985 @@
+{
+  "status": "evaluated",
+  "cer": 0.9688,
+  "wer": 1.0,
+  "char_accuracy": 0.0312,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "matra_errors": 0,
+    "conjunct_errors": 0
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 43.38,
+    "total_parameters": 5906212,
+    "model_size_mb": 22.56
+  },
+  "deltas_from_baseline": {
+    "cer_absolute_change": -0.0312,
+    "cer_relative_change_pct": -3.12,
+    "char_accuracy_absolute_change": 0.0312,
+    "latency_change_ms": 0.15
+  },
+  "robustness": {
+    "blur": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "noise": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "low_resolution": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "brightness": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "contrast": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "rotation": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "perspective": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    },
+    "compression": {
+      "cer": 0.9667,
+      "wer": 1.0,
+      "cer_degradation": -0.0021
+    }
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "ml_01",
+      "ground_truth": "നമസ്കാരം കേരളം മലയാള ഭാഷ",
+      "prediction": "നെ’",
+      "confidence": 0.0075,
+      "latency_ms": 44.14,
+      "metrics": {
+        "language": "ml",
+        "ground_truth": "നമസ്കാരം കേരളം മലയാള ഭാഷ",
+        "hypothesis": "നെ’",
+        "char_edit_distance": 23,
+        "num_ground_truth_chars": 24,
+        "num_hypothesis_chars": 3,
+        "cer": 0.9583,
+        "char_accuracy": 4.17,
+        "correct_matched_words": 0,
+        "total_ground_truth_words": 4,
+        "exact_matched_words": 0,
+        "exact_word_match_rate": 0.0,
+        "wer": 1.0,
+        "word_accuracy": 0.0,
+        "inference_latency_ms": 44.137400000181515,
+        "difficult_char_accuracy": 0.0,
+        "normalization_mode": "nfc_strict",
+        "diff_tokens": [
+          {
+            "type": "equal",
+            "gt_char": "ന",
+            "hyp_char": "ന"
+          },
+          {
+            "type": "replace",
+            "gt_char": "മ",
+            "hyp_char": "െ"
+          },
+          {
+            "type": "replace",
+            "gt_char": "സ",
+            "hyp_char": "’"
+          },
+          {
+            "type": "delete",
+            "gt_char": "്",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ക",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ാ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ര",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ം",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ക",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "േ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ര",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ള",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ം",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "മ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ല",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "യ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ാ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ള",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ഭ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ാ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ഷ",
+            "hyp_char": ""
+          }
+        ],
+        "character_alignments": [
+          {
+            "ref_char": "ന",
+            "hyp_char": "ന",
+            "operation": "match",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "മ",
+            "hyp_char": "െ",
+            "operation": "substitution",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "സ",
+            "hyp_char": "’",
+            "operation": "substitution",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "്",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ക",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ാ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ര",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ം",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ക",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "േ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ര",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ള",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ം",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "മ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ല",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "യ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ാ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ള",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ഭ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ാ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ഷ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          }
+        ],
+        "word_alignments": [
+          {
+            "ref_word": "നമസ്കാരം",
+            "hyp_word": "നെ’",
+            "operation": "substituted",
+            "edit_distance": 7,
+            "confidence": 0.12
+          },
+          {
+            "ref_word": "കേരളം",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 5,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "മലയാള",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 5,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ഭാഷ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 3,
+            "confidence": 0.0
+          }
+        ],
+        "error_categories": {
+          "substitutions": 2,
+          "insertions": 0,
+          "deletions": 21,
+          "vowel_sign_matra_errors": 5,
+          "conjunct_virama_errors": 1,
+          "rare_character_errors": 0,
+          "blur_related_inferred": 0,
+          "low_res_related_inferred": 0,
+          "noise_related_inferred": 0,
+          "handwriting_related_inferred": 0
+        },
+        "warnings": [
+          "High character error rate detected (>40%). Review image resolution, skew, or dialect vocabulary."
+        ]
+      }
+    },
+    {
+      "sample_id": "ml_02",
+      "ground_truth": "സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം",
+      "prediction": "നെ’",
+      "confidence": 0.0075,
+      "latency_ms": 42.61,
+      "metrics": {
+        "language": "ml",
+        "ground_truth": "സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം",
+        "hypothesis": "നെ’",
+        "char_edit_distance": 39,
+        "num_ground_truth_chars": 40,
+        "num_hypothesis_chars": 3,
+        "cer": 0.975,
+        "char_accuracy": 2.5,
+        "correct_matched_words": 0,
+        "total_ground_truth_words": 4,
+        "exact_matched_words": 0,
+        "exact_word_match_rate": 0.0,
+        "wer": 1.0,
+        "word_accuracy": 0.0,
+        "inference_latency_ms": 42.60720000456786,
+        "difficult_char_accuracy": 0.0,
+        "normalization_mode": "nfc_strict",
+        "diff_tokens": [
+          {
+            "type": "delete",
+            "gt_char": "സ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ർ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "വ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "്",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "വ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ക",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ല",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ാ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ശ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ാ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ല",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ഗ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "വ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "േ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ഷ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ണ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ക",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "േ",
+            "hyp_char": ""
+          },
+          {
+            "type": "equal",
+            "gt_char": "ന",
+            "hyp_char": "ന"
+          },
+          {
+            "type": "replace",
+            "gt_char": "്",
+            "hyp_char": "െ"
+          },
+          {
+            "type": "replace",
+            "gt_char": "ദ",
+            "hyp_char": "’"
+          },
+          {
+            "type": "delete",
+            "gt_char": "്",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ര",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ം",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": " ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ത",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ി",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ര",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ു",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "വ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ന",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ന",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "്",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ത",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "പ",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ു",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ര",
+            "hyp_char": ""
+          },
+          {
+            "type": "delete",
+            "gt_char": "ം",
+            "hyp_char": ""
+          }
+        ],
+        "character_alignments": [
+          {
+            "ref_char": "സ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ർ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "വ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "്",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "വ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ക",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ല",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ാ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ശ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ാ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ല",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ഗ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "വ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "േ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ഷ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ണ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ക",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "േ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ന",
+            "hyp_char": "ന",
+            "operation": "match",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "്",
+            "hyp_char": "െ",
+            "operation": "substitution",
+            "is_matra": true,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ദ",
+            "hyp_char": "’",
+            "operation": "substitution",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "്",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ര",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ം",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": " ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ത",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ി",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ര",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ു",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "വ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ന",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ന",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "്",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": true
+          },
+          {
+            "ref_char": "ത",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "പ",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ു",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": true,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ര",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          },
+          {
+            "ref_char": "ം",
+            "hyp_char": "",
+            "operation": "deletion",
+            "is_matra": false,
+            "is_virama": false
+          }
+        ],
+        "word_alignments": [
+          {
+            "ref_word": "സർവ്വകലാശാല",
+            "hyp_word": "നെ’",
+            "operation": "substituted",
+            "edit_distance": 11,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "ഗവേഷണ",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 5,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "കേന്ദ്രം",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 8,
+            "confidence": 0.0
+          },
+          {
+            "ref_word": "തിരുവനന്തപുരം",
+            "hyp_word": "",
+            "operation": "deleted",
+            "edit_distance": 13,
+            "confidence": 0.0
+          }
+        ],
+        "error_categories": {
+          "substitutions": 2,
+          "insertions": 0,
+          "deletions": 37,
+          "vowel_sign_matra_errors": 8,
+          "conjunct_virama_errors": 4,
+          "rare_character_errors": 0,
+          "blur_related_inferred": 0,
+          "low_res_related_inferred": 0,
+          "noise_related_inferred": 0,
+          "handwriting_related_inferred": 0
+        },
+        "warnings": [
+          "High character error rate detected (>40%). Review image resolution, skew, or dialect vocabulary."
+        ]
+      }
+    }
+  ]
+}

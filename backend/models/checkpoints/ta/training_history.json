@@ -1,0 +1,32 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 7.6681,
+    "val_loss": 5.3698,
+    "val_cer": 0.971,
+    "val_wer": 1.0,
+    "learning_rate": 0.000753,
+    "duration_seconds": 20.19,
+    "gpu_memory_mb": 0.0
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.6748,
+    "val_loss": 3.7445,
+    "val_cer": 1.0,
+    "val_wer": 1.0,
+    "learning_rate": 0.000258,
+    "duration_seconds": 19.83,
+    "gpu_memory_mb": 0.0
+  },
+  {
+    "epoch": 3,
+    "train_loss": 3.388,
+    "val_loss": 3.6013,
+    "val_cer": 1.0,
+    "val_wer": 1.0,
+    "learning_rate": 1e-05,
+    "duration_seconds": 18.45,
+    "gpu_memory_mb": 0.0
+  }
+]

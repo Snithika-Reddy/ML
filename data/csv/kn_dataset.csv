@@ -1,0 +1,123 @@
+﻿sample_id,language,script,source_type,split,text,char_len,width,height,category,license,image_path
+kn_01,kn,Kannada,real,test,ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ,32,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\kn\images\kn_01.png
+kn_02,kn,Kannada,real,test,ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು,37,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\kn\images\kn_02.png
+kn_synth_00010,kn,Kannada,synthetic,train,ಭಾಷಾ ತಂತ್ರಜ್ಞಾನದ,16,193,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00010.png
+kn_synth_00085,kn,Kannada,synthetic,train,ಹಸಿರು,5,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00085.png
+kn_synth_00096,kn,Kannada,synthetic,train,ಆರ್ಥಿಕತೆ,8,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00096.png
+kn_synth_00115,kn,Kannada,synthetic,train,ವಿಜ್ಞಾನ,7,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00115.png
+kn_synth_00093,kn,Kannada,synthetic,train,ಷ್ಠ,3,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00093.png
+kn_synth_00031,kn,Kannada,synthetic,train,ತ್ಯ್ರ,5,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00031.png
+kn_synth_00094,kn,Kannada,synthetic,train,ಸುಧಾರಿಸುತ್ತಿವೆ.,15,192,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00094.png
+kn_synth_00088,kn,Kannada,synthetic,train,ಡಿಜಿಟಲೀಕರಣದಿಂದ,14,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00088.png
+kn_synth_00097,kn,Kannada,synthetic,train,ಆದ್ಯತೆ,6,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00097.png
+kn_synth_00110,kn,Kannada,synthetic,train,ಲಕ್ಷ್ಮಿ,7,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00110.png
+kn_synth_00048,kn,Kannada,synthetic,train,ವಿನ್ಯಾಸ,7,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00048.png
+kn_synth_00080,kn,Kannada,synthetic,train,ಙ್ಖ ಕರ್ನಾಟಕ,11,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00080.png
+kn_synth_00089,kn,Kannada,synthetic,train,ಗ್ರಾಮೀಣ,7,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00089.png
+kn_synth_00033,kn,Kannada,synthetic,train,ಸರ್ವಾಂಗೀಣ,9,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00033.png
+kn_synth_00017,kn,Kannada,synthetic,train,ಙ್ಕ,3,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00017.png
+kn_synth_00063,kn,Kannada,synthetic,train,ತ್ತ ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,26,268,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00063.png
+kn_synth_00083,kn,Kannada,synthetic,train,ಬಳಕೆ ಹೆಚ್ಚುತ್ತಿದೆ.,18,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00083.png
+kn_synth_00098,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ,7,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00098.png
+kn_synth_00052,kn,Kannada,synthetic,train,ಸಂಸ್ಕೃತಿಯನ್ನು,13,155,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00052.png
+kn_synth_00069,kn,Kannada,synthetic,train,ಪ್ರಜಾಪ್ರಭುತ್ವದ,14,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00069.png
+kn_synth_00009,kn,Kannada,synthetic,train,ಅಭಿವೃದ್ಧಿಗೆ,11,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00009.png
+kn_synth_00062,kn,Kannada,synthetic,train,ಪೂರಕವಾಗಿದೆ.,11,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00062.png
+kn_synth_00099,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನದ,11,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00099.png
+kn_synth_00109,kn,Kannada,synthetic,train,ಕಲಿಕೆ,5,59,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00109.png
+kn_synth_00008,kn,Kannada,synthetic,train,ದಿಕ್ಕಿನಲ್ಲಿ ಕೊಂಡೊಯ್ಯುತ್ತಿವೆ.,28,228,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00008.png
+kn_synth_00002,kn,Kannada,synthetic,train,ಹೊಣೆಗಾರಿಕೆ.,11,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00002.png
+kn_synth_00079,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನಗಳ,12,192,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00079.png
+kn_synth_00071,kn,Kannada,synthetic,train,ಞ್ಜ,3,60,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00071.png
+kn_synth_00027,kn,Kannada,synthetic,train,ಜಾಲಗಳ,5,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00027.png
+kn_synth_00081,kn,Kannada,synthetic,train,ಶಿಕ್ಷಣ,6,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00081.png
+kn_synth_00022,kn,Kannada,synthetic,train,ಪರಿಚಯಿಸಲಾಗುತ್ತಿದೆ.,18,172,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00022.png
+kn_synth_00053,kn,Kannada,synthetic,train,ನ್ಯಾಯ,5,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00053.png
+kn_synth_00042,kn,Kannada,synthetic,train,ಆರ್ಥಿಕತೆ ಬಲವರ್ಧನೆಗೊಳ್ಳುತ್ತಿದೆ.,30,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00042.png
+kn_synth_00051,kn,Kannada,synthetic,train,ಕೃಷಿಯಲ್ಲಿ ಆಧುನಿಕ ಉಪಕರಣಗಳು ಮತ್ತು ಸಾವಯವ ಕೃಷಿ ಪದ್ಧತಿಗೆ ಆದ್ಯತೆ ನೀಡಲಾಗಿದೆ.,69,506,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00051.png
+kn_synth_00067,kn,Kannada,synthetic,train,ಒತ್ತಕ್ಷರಗಳ,10,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00067.png
+kn_synth_00040,kn,Kannada,synthetic,train,ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,22,157,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00040.png
+kn_synth_00068,kn,Kannada,synthetic,train,ಕಾರ್ಯಕ್ರಮ ರಾಜ್ಯವು,17,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00068.png
+kn_synth_00035,kn,Kannada,synthetic,train,ತ್ಯ್ರ ರಾಜ್ಯವು,13,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00035.png
+kn_synth_00061,kn,Kannada,synthetic,train,ಸಂಪನ್ಮೂಲಗಳ,10,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00061.png
+kn_synth_00039,kn,Kannada,synthetic,train,ದ್ಧ ರಾಜ್ಯವು,11,171,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00039.png
+kn_synth_00060,kn,Kannada,synthetic,train,ಪ್ರಗತಿಯು,8,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00060.png
+kn_synth_00056,kn,Kannada,synthetic,train,ಭಾಷಾ,4,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00056.png
+kn_synth_00077,kn,Kannada,synthetic,train,ವಿಜ್ಞಾನಿ ಕರ್ನಾಟಕ ರಾಜ್ಯವು ಶ್ರೀಮಂತ ಇತಿಹಾಸ ಮತ್ತು ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,68,576,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00077.png
+kn_synth_00023,kn,Kannada,synthetic,train,ಕೃತಕ,4,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00023.png
+kn_synth_00064,kn,Kannada,synthetic,train,ಭಾರತದ,5,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00064.png
+kn_synth_00066,kn,Kannada,synthetic,train,ಜಗತ್ತಿಗೆ,8,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00066.png
+kn_synth_00024,kn,Kannada,synthetic,train,ಣ್ಣ,3,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00024.png
+kn_synth_00041,kn,Kannada,synthetic,train,ಡಿಜಿಟಲ್,7,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00041.png
+kn_synth_00100,kn,Kannada,synthetic,train,ಲಿಪಿಯ,5,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00100.png
+kn_synth_00113,kn,Kannada,synthetic,train,ಆಧುನೀಕರಣದಿಂದ,12,185,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00113.png
+kn_synth_00025,kn,Kannada,synthetic,train,ವಿದ್ಯಾಪೀಠ,9,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00025.png
+kn_synth_00007,kn,Kannada,synthetic,train,ಆಲೋಚನೆಗಳನ್ನು,12,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00007.png
+kn_synth_00057,kn,Kannada,synthetic,train,ಮತ್ತು,5,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00057.png
+kn_synth_00091,kn,Kannada,synthetic,train,ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ.,17,204,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00091.png
+kn_synth_00019,kn,Kannada,synthetic,train,ಙ್ಖ,3,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00019.png
+kn_synth_00050,kn,Kannada,synthetic,train,ಆರೋಗ್ಯ,6,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00050.png
+kn_synth_00119,kn,Kannada,synthetic,train,ಮತ್ತು,5,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00119.png
+kn_synth_00043,kn,Kannada,synthetic,train,ಯುವಜನರಲ್ಲಿ,10,145,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00043.png
+kn_synth_00003,kn,Kannada,synthetic,train,ಉಪಕರಣಗಳು,8,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00003.png
+kn_synth_00104,kn,Kannada,synthetic,train,ಞ್ಜ ಕರ್ನಾಟಕ,11,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00104.png
+kn_synth_00073,kn,Kannada,synthetic,train,ಕನ್ನಡ ಲಿಪಿಯ ವಿನ್ಯಾಸ ಮತ್ತು ಒತ್ತಕ್ಷರಗಳ ರಚನೆ ಅತ್ಯಂತ ವೈಶಿಷ್ಟ್ಯಪೂರ್ಣವಾಗಿದೆ.,70,412,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00073.png
+kn_synth_00074,kn,Kannada,synthetic,train,ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ಆಧುನಿಕ ಜಗತ್ತನ್ನು ಹೊಸ ದಿಕ್ಕಿನಲ್ಲಿ ಕೊಂಡೊಯ್ಯುತ್ತಿವೆ.,84,748,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00074.png
+kn_synth_00037,kn,Kannada,synthetic,train,ವೈಶಿಷ್ಟ್ಯಪೂರ್ಣವಾಗಿದೆ.,21,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00037.png
+kn_synth_00047,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ ಮತ್ತು ನಾವೀನ್ಯತೆ ಯುವಜನರಲ್ಲಿ ಹೊಸ ಆಲೋಚನೆಗಳನ್ನು ಹುಟ್ಟುಹಾಕುತ್ತವೆ.,68,378,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00047.png
+kn_synth_00038,kn,Kannada,synthetic,train,ನ್ಯಾಯ ಮತ್ತು,11,176,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00038.png
+kn_synth_00011,kn,Kannada,synthetic,train,ನಮ್ಮ,4,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00011.png
+kn_synth_00075,kn,Kannada,synthetic,train,ಮತ್ತು,5,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00075.png
+kn_synth_00016,kn,Kannada,synthetic,train,ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ,16,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00016.png
+kn_synth_00059,kn,Kannada,synthetic,train,ಸೂರ್ಯೋದಯ,8,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00059.png
+kn_synth_00006,kn,Kannada,synthetic,train,ಕೃಷಿಯಲ್ಲಿ,9,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00006.png
+kn_synth_00034,kn,Kannada,synthetic,train,ಲಕ್ಷ್ಮಿ ಕರ್ನಾಟಕ ರಾಜ್ಯವು,23,314,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00034.png
+kn_synth_00045,kn,Kannada,synthetic,train,ಸಂಶೋಧನಾ,7,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00045.png
+kn_synth_00046,kn,Kannada,synthetic,train,ಪರಿಸರದ,6,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00046.png
+kn_synth_00013,kn,Kannada,synthetic,train,ಞ್ಚ,3,69,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00013.png
+kn_synth_00049,kn,Kannada,synthetic,train,ಪ್ರಾಕೃತಿಕ ಸಂಪನ್ಮೂಲಗಳ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಹಸಿರು ಪರಿಸರದ ನಿರ್ಮಾಣ ನಮ್ಮ ಹೊಣೆಗಾರಿಕೆ.,73,294,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00049.png
+kn_synth_00102,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ ಮತ್ತು,13,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00102.png
+kn_synth_00111,kn,Kannada,synthetic,train,ರಚನೆ,4,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00111.png
+kn_synth_00120,kn,Kannada,synthetic,train,ಮತ್ತು,5,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00120.png
+kn_synth_00101,kn,Kannada,synthetic,train,ಪ್ರಾಚೀನ,7,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00101.png
+kn_synth_00020,kn,Kannada,synthetic,train,ಕನ್ನಡ,5,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00020.png
+kn_synth_00086,kn,Kannada,synthetic,train,ಸಂಪರ್ಕ,6,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00086.png
+kn_synth_00044,kn,Kannada,synthetic,train,ಮತ್ತು,5,77,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00044.png
+kn_synth_00105,kn,Kannada,synthetic,train,ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರಮುಖವಾಗಿದೆ.,24,240,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00105.png
+kn_synth_00021,kn,Kannada,synthetic,train,ಮತ್ತು,5,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00021.png
+kn_synth_00001,kn,Kannada,synthetic,train,ಮತ್ತು,5,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00001.png
+kn_synth_00116,kn,Kannada,synthetic,train,ತ್ತ,3,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00116.png
+kn_synth_00106,kn,Kannada,synthetic,train,ಅತ್ಯಂತ,6,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00106.png
+kn_synth_00058,kn,Kannada,synthetic,train,ವಿದ್ಯಾಪೀಠ ಕರ್ನಾಟಕ ರಾಜ್ಯವು,25,273,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00058.png
+kn_synth_00114,kn,Kannada,synthetic,train,ಗುಣಮಟ್ಟದ,8,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00114.png
+kn_synth_00054,kn,Kannada,synthetic,train,ಶಿಕ್ಷಣ ಮತ್ತು,12,133,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00054.png
+kn_synth_00108,kn,Kannada,synthetic,train,ಸೌಕರ್ಯಗಳು,9,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00108.png
+kn_synth_00090,kn,Kannada,synthetic,train,ಮೂಲಭೂತ,6,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00090.png
+kn_synth_00084,kn,Kannada,synthetic,train,ಕ್ಷೇತ್ರಗಳಲ್ಲಿ,13,169,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00084.png
+kn_synth_00092,kn,Kannada,synthetic,train,ಕರ್ನಾಟಕ,7,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00092.png
+kn_synth_00026,kn,Kannada,synthetic,train,ಸಾರಿಗೆ ಮತ್ತು ಸಂಪರ್ಕ ಜಾಲಗಳ ಆಧುನೀಕರಣದಿಂದ ಆರ್ಥಿಕತೆ ಬಲವರ್ಧನೆಗೊಳ್ಳುತ್ತಿದೆ.,69,695,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00026.png
+kn_synth_00072,kn,Kannada,synthetic,train,ಅತ್ಯಂತ,6,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00072.png
+kn_synth_00103,kn,Kannada,synthetic,train,ನೀಡಲಾಗಿದೆ.,10,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00103.png
+kn_synth_00078,kn,Kannada,synthetic,train,ಉನ್ನತ,5,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00078.png
+kn_synth_00065,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನದ,11,149,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00065.png
+kn_synth_00030,kn,Kannada,synthetic,train,ಹಸ್ತಪ್ರತಿಗಳ,11,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00030.png
+kn_synth_00028,kn,Kannada,synthetic,train,ಶಾಸ್ತ್ರೀಯ,9,163,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00028.png
+kn_synth_00107,kn,Kannada,synthetic,train,ರ್ಧ್ಯ,5,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00107.png
+kn_synth_00118,kn,Kannada,synthetic,train,ಮೂಲ ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ.,21,251,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00118.png
+kn_synth_00005,kn,Kannada,synthetic,train,ಹೊಂದಿದೆ.,8,75,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00005.png
+kn_synth_00055,kn,Kannada,synthetic,train,ಭಾಷೆಗಳಲ್ಲಿ,10,118,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00055.png
+kn_synth_00076,kn,Kannada,synthetic,val,ಆಧುನಿಕ,6,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00076.png
+kn_synth_00012,kn,Kannada,synthetic,val,ಕೇಂದ್ರಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿವೆ.,31,278,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00012.png
+kn_synth_00070,kn,Kannada,synthetic,val,ಸೂರ್ಯೋದಯ ಕರ್ನಾಟಕ,16,251,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00070.png
+kn_synth_00112,kn,Kannada,synthetic,val,ಉಳಿಸಬಹುದು.,10,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00112.png
+kn_synth_00087,kn,Kannada,synthetic,val,ನಾವೀನ್ಯತೆ,9,141,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00087.png
+kn_synth_00014,kn,Kannada,synthetic,val,ವಿಶ್ವವಿದ್ಯಾಲಯಗಳಲ್ಲಿ,19,263,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00014.png
+kn_synth_00117,kn,Kannada,synthetic,val,ಅಭಿವೃದ್ಧಿಗೆ ಪೂರಕವಾಗಿದೆ.,23,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00117.png
+kn_synth_00018,kn,Kannada,synthetic,val,ಕ್ಷ್ಮ,5,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00018.png
+kn_synth_00029,kn,Kannada,synthetic,val,ಕನ್ನಡವು ಭಾರತದ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಶಾಸ್ತ್ರೀಯ ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರಮುಖವಾಗಿದೆ.,63,959,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00029.png
+kn_synth_00032,kn,Kannada,synthetic,val,ಪರಂಪರೆಯನ್ನು,11,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00032.png
+kn_synth_00036,kn,Kannada,synthetic,val,ಸೌಕರ್ಯಗಳು ಸುಧಾರಿಸುತ್ತಿವೆ.,25,330,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00036.png
+kn_synth_00095,kn,Kannada,synthetic,val,ನವೀನ,4,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00095.png
+kn_synth_00004,kn,Kannada,synthetic,val,ಶಿಕ್ಷಣ ಮತ್ತು ಆರೋಗ್ಯ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ನವೀನ ತಂತ್ರಜ್ಞಾನಗಳ ಬಳಕೆ ಹೆಚ್ಚುತ್ತಿದೆ.,70,812,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00004.png
+kn_synth_00015,kn,Kannada,synthetic,val,ಸಾಹಿತ್ಯವನ್ನು,12,220,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00015.png
+kn_synth_00082,kn,Kannada,synthetic,val,ಸಂರಕ್ಷಣೆ,8,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00082.png

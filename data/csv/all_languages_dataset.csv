@@ -1,0 +1,610 @@
+﻿sample_id,language,script,source_type,split,text,char_len,width,height,category,license,image_path
+te_01,te,Telugu,real,test,నమస్కారం ఆంధ్రప్రదేశ్ మరియు తెలంగాణ,35,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\te\images\te_01.png
+te_02,te,Telugu,real,test,విశ్వవిద్యాలయం పరిశోధన కేంద్రం,30,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\te\images\te_02.png
+te_synth_00010,te,Telugu,synthetic,train,భారతదేశం,8,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00010.png
+te_synth_00085,te,Telugu,synthetic,train,అధికార,6,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00085.png
+te_synth_00096,te,Telugu,synthetic,train,ప్రాచీన,7,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00096.png
+te_synth_00115,te,Telugu,synthetic,train,సూర్యోదయ,8,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00115.png
+te_synth_00093,te,Telugu,synthetic,train,శాస్త్రవేత్తలు,14,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00093.png
+te_synth_00031,te,Telugu,synthetic,train,సంస్కృతులు,10,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00031.png
+te_synth_00094,te,Telugu,synthetic,train,పట్టణ మరియు,11,172,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00094.png
+te_synth_00088,te,Telugu,synthetic,train,ప్రత్యేకమైనవి.,14,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00088.png
+te_synth_00097,te,Telugu,synthetic,train,సమాచార భద్రత,12,150,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00097.png
+te_synth_00110,te,Telugu,synthetic,train,గణనీయమైన,8,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00110.png
+te_synth_00048,te,Telugu,synthetic,train,ఆధారిత,6,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00048.png
+te_synth_00080,te,Telugu,synthetic,train,మరియు,5,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00080.png
+te_synth_00089,te,Telugu,synthetic,train,అక్షర,5,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00089.png
+te_synth_00033,te,Telugu,synthetic,train,రైతులకు నూతన వ్యవసాయ పద్ధతులపై అవగాహన సదస్సులు నిర్వహించారు.,60,535,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00033.png
+te_synth_00017,te,Telugu,synthetic,train,విశ్వవిద్యాలయాల్లో డిజిటల్,26,266,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00017.png
+te_synth_00063,te,Telugu,synthetic,train,సాంకేతికత విస్తరిస్తోంది.,25,217,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00063.png
+te_synth_00083,te,Telugu,synthetic,train,పట్టణ,5,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00083.png
+te_synth_00098,te,Telugu,synthetic,train,లిపులలో,7,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00098.png
+te_synth_00052,te,Telugu,synthetic,train,చారిత్రక కట్టడాల పరిరక్షణ మనందరి బాధ్యత.,40,394,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00052.png
+te_synth_00069,te,Telugu,synthetic,train,కీలకమైన,7,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00069.png
+te_synth_00009,te,Telugu,synthetic,train,భద్రత,5,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00009.png
+te_synth_00062,te,Telugu,synthetic,train,త్య్ర,5,71,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00062.png
+te_synth_00099,te,Telugu,synthetic,train,తెలుగు,6,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00099.png
+te_synth_00109,te,Telugu,synthetic,train,అందుబాటులోకి,12,148,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00109.png
+te_synth_00008,te,Telugu,synthetic,train,ఏర్పాటు,7,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00008.png
+te_synth_00002,te,Telugu,synthetic,train,గుర్తింపు,9,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00002.png
+te_synth_00079,te,Telugu,synthetic,train,మరియు,5,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00079.png
+te_synth_00071,te,Telugu,synthetic,train,విజ్ఞాన,7,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00071.png
+te_synth_00027,te,Telugu,synthetic,train,శాస్త్రం,8,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00027.png
+te_synth_00081,te,Telugu,synthetic,train,భారతీయ,6,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00081.png
+te_synth_00022,te,Telugu,synthetic,train,భాషల,4,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00022.png
+te_synth_00053,te,Telugu,synthetic,train,భాష.,4,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00053.png
+te_synth_00042,te,Telugu,synthetic,train,వ్యవసాయ,7,132,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00042.png
+te_synth_00051,te,Telugu,synthetic,train,ష్ఠ భాషల నిలయం.,15,196,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00051.png
+te_synth_00067,te,Telugu,synthetic,train,అధికార భాష.,11,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00067.png
+te_synth_00040,te,Telugu,synthetic,train,వచ్చాయి.,8,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00040.png
+te_synth_00068,te,Telugu,synthetic,train,నిర్వహించారు.,13,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00068.png
+te_synth_00035,te,Telugu,synthetic,train,భాషల నిలయం.,11,163,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00035.png
+te_synth_00061,te,Telugu,synthetic,train,సమాజ,4,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00061.png
+te_synth_00039,te,Telugu,synthetic,train,ప్రాచీన గ్రంథాల,15,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00039.png
+te_synth_00060,te,Telugu,synthetic,train,ఆవశ్యకం.,8,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00060.png
+te_synth_00056,te,Telugu,synthetic,train,ణ్ణ,3,56,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00056.png
+te_synth_00077,te,Telugu,synthetic,train,మనందరి బాధ్యత.,14,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00077.png
+te_synth_00023,te,Telugu,synthetic,train,సదస్సులు నిర్వహించారు.,22,201,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00023.png
+te_synth_00064,te,Telugu,synthetic,train,ణ్ణ భారతదేశం బహుళ,17,210,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00064.png
+te_synth_00066,te,Telugu,synthetic,train,రంగంలో,6,88,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00066.png
+te_synth_00024,te,Telugu,synthetic,train,మార్పులను,9,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00024.png
+te_synth_00041,te,Telugu,synthetic,train,ద్వారా,6,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00041.png
+te_synth_00100,te,Telugu,synthetic,train,వాతావరణ,7,144,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00100.png
+te_synth_00113,te,Telugu,synthetic,train,వైద్య రంగంలో కంప్యూటర్ ఆధారిత రోగ నిర్ధారణ పద్ధతులు అందుబాటులోకి వచ్చాయి.,73,427,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00113.png
+te_synth_00025,te,Telugu,synthetic,train,ముమ్మరం,7,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00025.png
+te_synth_00007,te,Telugu,synthetic,train,కృత్రిమ మేధస్సు పరిశోధన ఆధునిక యుగంలో గణనీయమైన మార్పులను తీసుకువస్తోంది.,72,326,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00007.png
+te_synth_00057,te,Telugu,synthetic,train,బాధ్యత.,7,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00057.png
+te_synth_00091,te,Telugu,synthetic,train,త్త బహుళ,8,144,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00091.png
+te_synth_00019,te,Telugu,synthetic,train,ఆంధ్రప్రదేశ్ మరియు,18,184,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00019.png
+te_synth_00050,te,Telugu,synthetic,train,క్ష్మ భారతదేశం బహుళ సంస్కృతులు మరియు భాషల నిలయం.,48,460,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00050.png
+te_synth_00119,te,Telugu,synthetic,train,తెలంగాణ,7,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00119.png
+te_synth_00043,te,Telugu,synthetic,train,మౌలిక,5,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00043.png
+te_synth_00003,te,Telugu,synthetic,train,సదస్సులు,8,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00003.png
+te_synth_00104,te,Telugu,synthetic,train,ఆంధ్రప్రదేశ్,12,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00104.png
+te_synth_00073,te,Telugu,synthetic,train,చేశారు.,7,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00073.png
+te_synth_00074,te,Telugu,synthetic,train,భారతీయ లిపులలో సంక్లిష్ట ఒత్తులు మరియు గుణింతాలు ప్రత్యేకమైనవి.,63,489,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00074.png
+te_synth_00037,te,Telugu,synthetic,train,కళలు,4,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00037.png
+te_synth_00047,te,Telugu,synthetic,train,మార్పుల,7,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00047.png
+te_synth_00038,te,Telugu,synthetic,train,శాస్త్రవేత్త,12,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00038.png
+te_synth_00011,te,Telugu,synthetic,train,మార్పులను తీసుకువస్తోంది.,25,192,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00011.png
+te_synth_00075,te,Telugu,synthetic,train,అంశం.,5,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00075.png
+te_synth_00016,te,Telugu,synthetic,train,ముమ్మరమైంది.,12,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00016.png
+te_synth_00059,te,Telugu,synthetic,train,పెంపొందించడం,12,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00059.png
+te_synth_00006,te,Telugu,synthetic,train,వారసత్వాన్ని కాపాడవచ్చు.,24,205,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00006.png
+te_synth_00034,te,Telugu,synthetic,train,చురుగ్గా సాగుతోంది.,19,213,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00034.png
+te_synth_00045,te,Telugu,synthetic,train,ఞ్జ,3,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00045.png
+te_synth_00046,te,Telugu,synthetic,train,పరిశోధనా,8,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00046.png
+te_synth_00013,te,Telugu,synthetic,train,ప్రాచీన గ్రంథాల డిజిటలైజేషన్ ద్వారా సాంస్కృతిక వారసత్వాన్ని కాపాడవచ్చు.,71,340,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00013.png
+te_synth_00049,te,Telugu,synthetic,train,దోహదపడతాయి.,11,153,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00049.png
+te_synth_00102,te,Telugu,synthetic,train,సహజ భాషా ప్రాసెసింగ్ మరియు అక్షర గుర్తింపు సాంకేతికత విస్తరిస్తోంది.,68,597,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00102.png
+te_synth_00111,te,Telugu,synthetic,train,భారతదేశం బహుళ సంస్కృతులు మరియు భాషల నిలయం.,42,380,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00111.png
+te_synth_00120,te,Telugu,synthetic,train,ఞ్జ భాషల నిలయం.,15,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00120.png
+te_synth_00101,te,Telugu,synthetic,train,రాష్ట్రాలలో,11,108,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00101.png
+te_synth_00020,te,Telugu,synthetic,train,ఙ్ఖ,3,50,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00020.png
+te_synth_00086,te,Telugu,synthetic,train,అత్యంత,6,122,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00086.png
+te_synth_00044,te,Telugu,synthetic,train,క్ష్మ,5,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00044.png
+te_synth_00105,te,Telugu,synthetic,train,నిర్ధారణ,8,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00105.png
+te_synth_00021,te,Telugu,synthetic,train,డిజిటలైజేషన్,12,108,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00021.png
+te_synth_00001,te,Telugu,synthetic,train,ర్ధ్య భారతదేశం బహుళ,19,183,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00001.png
+te_synth_00116,te,Telugu,synthetic,train,క్ష్మీ,6,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00116.png
+te_synth_00106,te,Telugu,synthetic,train,వసతుల,5,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00106.png
+te_synth_00058,te,Telugu,synthetic,train,దృక్పథాన్ని,11,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00058.png
+te_synth_00114,te,Telugu,synthetic,train,ర్ధ్య,5,75,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00114.png
+te_synth_00054,te,Telugu,synthetic,train,విశ్వవిద్యాలయాల్లో డిజిటల్ గ్రంథాలయాల ఏర్పాటు చురుగ్గా సాగుతోంది.,65,305,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00054.png
+te_synth_00108,te,Telugu,synthetic,train,గ్రంథాల,7,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00108.png
+te_synth_00090,te,Telugu,synthetic,train,అభివృద్ధికి,11,107,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00090.png
+te_synth_00084,te,Telugu,synthetic,train,విద్యాపీఠం,10,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00084.png
+te_synth_00092,te,Telugu,synthetic,train,గుణింతాలు,9,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00092.png
+te_synth_00026,te,Telugu,synthetic,train,కీలకమైన అంశం.,13,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00026.png
+te_synth_00072,te,Telugu,synthetic,train,విద్యార్థులలో,13,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00072.png
+te_synth_00103,te,Telugu,synthetic,train,బహుళ,4,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00103.png
+te_synth_00078,te,Telugu,synthetic,train,పద్ధతులపై,9,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00078.png
+te_synth_00065,te,Telugu,synthetic,train,అత్యంత ఆవశ్యకం.,15,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00065.png
+te_synth_00030,te,Telugu,synthetic,train,రైతులకు నూతన,12,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00030.png
+te_synth_00028,te,Telugu,synthetic,train,కల్పన ముమ్మరమైంది.,18,193,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00028.png
+te_synth_00107,te,Telugu,synthetic,train,కంప్యూటర్,9,140,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00107.png
+te_synth_00118,te,Telugu,synthetic,train,చారిత్రక కట్టడాల,16,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00118.png
+te_synth_00005,te,Telugu,synthetic,train,వైద్య,5,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00005.png
+te_synth_00055,te,Telugu,synthetic,train,ఙ్క,3,51,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00055.png
+te_synth_00076,te,Telugu,synthetic,val,భారతీయ లిపులలో,14,175,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00076.png
+te_synth_00012,te,Telugu,synthetic,val,పరిరక్షణ,8,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00012.png
+te_synth_00070,te,Telugu,synthetic,val,డిజిటల్,7,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00070.png
+te_synth_00112,te,Telugu,synthetic,val,వైద్య రంగంలో,12,151,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00112.png
+te_synth_00087,te,Telugu,synthetic,val,వాతావరణ మార్పుల,15,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00087.png
+te_synth_00014,te,Telugu,synthetic,val,సంక్లిష్ట,9,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00014.png
+te_synth_00117,te,Telugu,synthetic,val,రోగ,3,40,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00117.png
+te_synth_00018,te,Telugu,synthetic,val,శాస్త్రవేత్త భారతదేశం బహుళ సంస్కృతులు మరియు భాషల నిలయం.,55,570,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00018.png
+te_synth_00029,te,Telugu,synthetic,val,"సాహిత్యం,",9,115,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00029.png
+te_synth_00032,te,Telugu,synthetic,val,ద్ధ భారతదేశం బహుళ,17,169,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00032.png
+te_synth_00036,te,Telugu,synthetic,val,విద్యాపీఠం భారతదేశం,19,210,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00036.png
+te_synth_00095,te,Telugu,synthetic,val,లావాదేవీలలో,11,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00095.png
+te_synth_00004,te,Telugu,synthetic,val,మరియు,5,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00004.png
+te_synth_00015,te,Telugu,synthetic,val,ప్రాసెసింగ్,11,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00015.png
+te_synth_00082,te,Telugu,synthetic,val,ఞ్చ,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\te\synthetic\te_synth_00082.png
+hi_01,hi,Devanagari,real,test,नमस्ते भारत और भारतीय भाषाएं,28,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\hi\images\hi_01.png
+hi_02,hi,Devanagari,real,test,विश्वविद्यालय अनुसंधान केंद्र नई दिल्ली,39,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\hi\images\hi_02.png
+hi_synth_00010,hi,Devanagari,synthetic,train,देवनागरी लिपि अपनी वैज्ञानिक संरचना और स्पष्ट ध्वनि-विज्ञान के लिए प्रसिद्ध है।,79,540,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00010.png
+hi_synth_00085,hi,Devanagari,synthetic,train,भारतीय संविधान सभी नागरिकों को समानता और न्याय का अधिकार देता है।,65,281,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00085.png
+hi_synth_00096,hi,Devanagari,synthetic,train,विज्ञान और प्रौद्योगिकी के क्षेत्र में देश निरंतर प्रगति कर रहा है।,67,523,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00096.png
+hi_synth_00115,hi,Devanagari,synthetic,train,कृषि क्षेत्र,12,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00115.png
+hi_synth_00093,hi,Devanagari,synthetic,train,पुस्तकालयों में,15,107,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00093.png
+hi_synth_00031,hi,Devanagari,synthetic,train,बढ़,3,41,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00031.png
+hi_synth_00094,hi,Devanagari,synthetic,train,स्तर,4,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00094.png
+hi_synth_00088,hi,Devanagari,synthetic,train,सूत्रपात,8,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00088.png
+hi_synth_00097,hi,Devanagari,synthetic,train,ध्वनि-विज्ञान,13,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00097.png
+hi_synth_00110,hi,Devanagari,synthetic,train,पर्यावरण संरक्षण और वृक्षारोपण आज के समय की प्रमुख आवश्यकता है।,63,580,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00110.png
+hi_synth_00048,hi,Devanagari,synthetic,train,अपनी,4,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00048.png
+hi_synth_00080,hi,Devanagari,synthetic,train,र्ध्य जाती हैं।,15,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00080.png
+hi_synth_00089,hi,Devanagari,synthetic,train,है।,3,32,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00089.png
+hi_synth_00033,hi,Devanagari,synthetic,train,सर्वाधिक,8,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00033.png
+hi_synth_00017,hi,Devanagari,synthetic,train,सड़क,4,56,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00017.png
+hi_synth_00063,hi,Devanagari,synthetic,train,बन सकता।,8,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00063.png
+hi_synth_00083,hi,Devanagari,synthetic,train,संविधान,7,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00083.png
+hi_synth_00098,hi,Devanagari,synthetic,train,प्रौद्योगिकी,12,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00098.png
+hi_synth_00052,hi,Devanagari,synthetic,train,ष्ठ भारत,8,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00052.png
+hi_synth_00069,hi,Devanagari,synthetic,train,विज्ञान और,10,115,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00069.png
+hi_synth_00009,hi,Devanagari,synthetic,train,जैविक,5,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00009.png
+hi_synth_00062,hi,Devanagari,synthetic,train,नवाचार,6,88,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00062.png
+hi_synth_00099,hi,Devanagari,synthetic,train,भाषा,4,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00099.png
+hi_synth_00109,hi,Devanagari,synthetic,train,विज्ञान,7,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00109.png
+hi_synth_00008,hi,Devanagari,synthetic,train,आधिकारिक,8,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00008.png
+hi_synth_00002,hi,Devanagari,synthetic,train,भारतीय संविधान,14,127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00002.png
+hi_synth_00079,hi,Devanagari,synthetic,train,ङ्क विशाल,9,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00079.png
+hi_synth_00071,hi,Devanagari,synthetic,train,हिंदी भारत की सर्वाधिक बोली जाने वाली आधिकारिक भाषाओं में से एक है।,67,276,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00071.png
+hi_synth_00027,hi,Devanagari,synthetic,train,है।,3,34,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00027.png
+hi_synth_00081,hi,Devanagari,synthetic,train,तकनीक,5,71,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00081.png
+hi_synth_00022,hi,Devanagari,synthetic,train,आधुनिकीकरण,10,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00022.png
+hi_synth_00053,hi,Devanagari,synthetic,train,प्रसंस्करण,10,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00053.png
+hi_synth_00042,hi,Devanagari,synthetic,train,एक है।,6,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00042.png
+hi_synth_00051,hi,Devanagari,synthetic,train,शिक्षा और,9,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00051.png
+hi_synth_00067,hi,Devanagari,synthetic,train,कृषि क्षेत्र में आधुनिक उपकरणों और जैविक खाद का उपयोग बढ़ रहा है।,65,433,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00067.png
+hi_synth_00040,hi,Devanagari,synthetic,train,जारी,4,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00040.png
+hi_synth_00068,hi,Devanagari,synthetic,train,पहचान,5,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00068.png
+hi_synth_00035,hi,Devanagari,synthetic,train,हिंदी भारत,10,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00035.png
+hi_synth_00061,hi,Devanagari,synthetic,train,विद्यापीठ,9,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00061.png
+hi_synth_00039,hi,Devanagari,synthetic,train,निरंतर,6,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00039.png
+hi_synth_00060,hi,Devanagari,synthetic,train,आवश्यकता,8,132,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00060.png
+hi_synth_00056,hi,Devanagari,synthetic,train,भारत एक विशाल और विविधतापूर्ण राष्ट्र है जहां अनेक भाषाएं बोली जाती हैं।,72,581,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00056.png
+hi_synth_00077,hi,Devanagari,synthetic,train,संतुलित,7,62,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00077.png
+hi_synth_00023,hi,Devanagari,synthetic,train,अनुसंधान और नवाचार के बिना कोई भी देश आत्मनिर्भर नहीं बन सकता।,62,395,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00023.png
+hi_synth_00064,hi,Devanagari,synthetic,train,वृक्षारोपण,10,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00064.png
+hi_synth_00066,hi,Devanagari,synthetic,train,सूर्योदय,8,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00066.png
+hi_synth_00024,hi,Devanagari,synthetic,train,कृत्रिम,7,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00024.png
+hi_synth_00041,hi,Devanagari,synthetic,train,भारतीय,6,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00041.png
+hi_synth_00100,hi,Devanagari,synthetic,train,अनेक,4,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00100.png
+hi_synth_00113,hi,Devanagari,synthetic,train,अनुसंधान,8,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00113.png
+hi_synth_00025,hi,Devanagari,synthetic,train,लाभ,3,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00025.png
+hi_synth_00007,hi,Devanagari,synthetic,train,प्रसिद्ध है।,12,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00007.png
+hi_synth_00057,hi,Devanagari,synthetic,train,है।,3,39,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00057.png
+hi_synth_00091,hi,Devanagari,synthetic,train,अत्यंत,6,56,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00091.png
+hi_synth_00019,hi,Devanagari,synthetic,train,बोली,4,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00019.png
+hi_synth_00050,hi,Devanagari,synthetic,train,ङ्क,3,46,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00050.png
+hi_synth_00119,hi,Devanagari,synthetic,train,देता,4,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00119.png
+hi_synth_00043,hi,Devanagari,synthetic,train,संगठन,5,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00043.png
+hi_synth_00003,hi,Devanagari,synthetic,train,स्वास्थ्य,9,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00003.png
+hi_synth_00104,hi,Devanagari,synthetic,train,पुस्तकालयों में दुर्लभ पांडुलिपियों का डिजिटलीकरण किया जा रहा है।,65,421,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00104.png
+hi_synth_00073,hi,Devanagari,synthetic,train,डिजिटल इंडिया,13,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00073.png
+hi_synth_00074,hi,Devanagari,synthetic,train,लिए,3,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00074.png
+hi_synth_00037,hi,Devanagari,synthetic,train,सभी,3,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00037.png
+hi_synth_00047,hi,Devanagari,synthetic,train,भारतीय अंतरिक्ष अनुसंधान संगठन ने विश्व स्तर पर अपनी अलग पहचान बनाई है।,71,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00047.png
+hi_synth_00038,hi,Devanagari,synthetic,train,आत्मनिर्भर,10,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00038.png
+hi_synth_00011,hi,Devanagari,synthetic,train,विश्व,5,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00011.png
+hi_synth_00075,hi,Devanagari,synthetic,train,वैज्ञानिक,9,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00075.png
+hi_synth_00016,hi,Devanagari,synthetic,train,परिवहन,6,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00016.png
+hi_synth_00059,hi,Devanagari,synthetic,train,मशीन,4,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00059.png
+hi_synth_00006,hi,Devanagari,synthetic,train,क्षेत्र,7,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00006.png
+hi_synth_00034,hi,Devanagari,synthetic,train,सकता।,5,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00034.png
+hi_synth_00045,hi,Devanagari,synthetic,train,अपनी,4,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00045.png
+hi_synth_00046,hi,Devanagari,synthetic,train,विकास,5,65,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00046.png
+hi_synth_00013,hi,Devanagari,synthetic,train,कार्यक्रम,9,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00013.png
+hi_synth_00049,hi,Devanagari,synthetic,train,बुद्धिमत्ता,11,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00049.png
+hi_synth_00102,hi,Devanagari,synthetic,train,रहा है।,7,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00102.png
+hi_synth_00111,hi,Devanagari,synthetic,train,रहा है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00111.png
+hi_synth_00120,hi,Devanagari,synthetic,train,रहा है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00120.png
+hi_synth_00101,hi,Devanagari,synthetic,train,ण्ण,3,42,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00101.png
+hi_synth_00020,hi,Devanagari,synthetic,train,रहा,3,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00020.png
+hi_synth_00086,hi,Devanagari,synthetic,train,सूर्योदय विशाल,14,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00086.png
+hi_synth_00044,hi,Devanagari,synthetic,train,क्षेत्र,7,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00044.png
+hi_synth_00105,hi,Devanagari,synthetic,train,है।,3,33,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00105.png
+hi_synth_00021,hi,Devanagari,synthetic,train,प्रसिद्ध,8,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00021.png
+hi_synth_00001,hi,Devanagari,synthetic,train,देश,3,41,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00001.png
+hi_synth_00116,hi,Devanagari,synthetic,train,ङ्ख जाती हैं।,13,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00116.png
+hi_synth_00106,hi,Devanagari,synthetic,train,अनुसंधान और,11,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00106.png
+hi_synth_00058,hi,Devanagari,synthetic,train,त्य्र भारत एक विशाल और विविधतापूर्ण राष्ट्र है जहां अनेक भाषाएं बोली जाती हैं।,78,518,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00058.png
+hi_synth_00114,hi,Devanagari,synthetic,train,कृषि,4,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00114.png
+hi_synth_00054,hi,Devanagari,synthetic,train,द्ध भारत एक,11,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00054.png
+hi_synth_00108,hi,Devanagari,synthetic,train,है।,3,44,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00108.png
+hi_synth_00090,hi,Devanagari,synthetic,train,कार्यक्रम भारत,14,122,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00090.png
+hi_synth_00084,hi,Devanagari,synthetic,train,हुआ है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00084.png
+hi_synth_00092,hi,Devanagari,synthetic,train,हैं।,4,45,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00092.png
+hi_synth_00026,hi,Devanagari,synthetic,train,क्ष्म,5,51,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00026.png
+hi_synth_00072,hi,Devanagari,synthetic,train,संरचना,6,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00072.png
+hi_synth_00103,hi,Devanagari,synthetic,train,किया,4,65,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00103.png
+hi_synth_00078,hi,Devanagari,synthetic,train,माध्यम,6,69,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00078.png
+hi_synth_00065,hi,Devanagari,synthetic,train,जाती हैं।,9,75,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00065.png
+hi_synth_00030,hi,Devanagari,synthetic,train,अनुसंधान,8,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00030.png
+hi_synth_00028,hi,Devanagari,synthetic,train,लक्ष्मी,7,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00028.png
+hi_synth_00107,hi,Devanagari,synthetic,train,सड़क परिवहन और रेलवे का आधुनिकीकरण तीव्र गति से जारी है।,56,277,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00107.png
+hi_synth_00118,hi,Devanagari,synthetic,train,राष्ट्र,7,63,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00118.png
+hi_synth_00005,hi,Devanagari,synthetic,train,आवश्यकता है।,12,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00005.png
+hi_synth_00055,hi,Devanagari,synthetic,train,सरकारी,6,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00055.png
+hi_synth_00076,hi,Devanagari,synthetic,val,रहा,3,59,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00076.png
+hi_synth_00012,hi,Devanagari,synthetic,val,भारत एक,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00012.png
+hi_synth_00070,hi,Devanagari,synthetic,val,लिपि,4,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00070.png
+hi_synth_00112,hi,Devanagari,synthetic,val,न्याय,5,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00112.png
+hi_synth_00087,hi,Devanagari,synthetic,val,त्य्र,5,60,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00087.png
+hi_synth_00014,hi,Devanagari,synthetic,val,रहा है।,7,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00014.png
+hi_synth_00117,hi,Devanagari,synthetic,val,अलग,3,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00117.png
+hi_synth_00018,hi,Devanagari,synthetic,val,शिक्षा,6,63,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00018.png
+hi_synth_00029,hi,Devanagari,synthetic,val,शिक्षा और स्वास्थ्य समाज के संतुलित विकास के लिए अत्यंत महत्वपूर्ण हैं।,71,604,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00029.png
+hi_synth_00032,hi,Devanagari,synthetic,val,हुआ,3,43,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00032.png
+hi_synth_00036,hi,Devanagari,synthetic,val,संरक्षण,7,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00036.png
+hi_synth_00095,hi,Devanagari,synthetic,val,नहीं,4,40,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00095.png
+hi_synth_00004,hi,Devanagari,synthetic,val,लिए,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00004.png
+hi_synth_00015,hi,Devanagari,synthetic,val,जहां,4,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00015.png
+hi_synth_00082,hi,Devanagari,synthetic,val,जाती,4,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00082.png
+ta_01,ta,Tamil,real,test,வணக்கம் தமிழ்நாடு மற்றும் தமிழ் மொழி,36,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ta\images\ta_01.png
+ta_02,ta,Tamil,real,test,பல்கலைக்கழகம் ஆய்வு மையம் சென்னை,32,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ta\images\ta_02.png
+ta_synth_00094,ta,Tamil,synthetic,train,விரிவடைகின்றன.,14,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00094.png
+ta_synth_00067,ta,Tamil,synthetic,train,விவசாயத்தில் நவீன,17,266,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00067.png
+ta_synth_00095,ta,Tamil,synthetic,train,பெருமையை உணர்த்துகின்றன.,24,227,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00095.png
+ta_synth_00035,ta,Tamil,synthetic,train,மூலம்,5,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00035.png
+ta_synth_00017,ta,Tamil,synthetic,train,சூரியோதயம்,10,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00017.png
+ta_synth_00033,ta,Tamil,synthetic,train,மற்றும்,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00033.png
+ta_synth_00080,ta,Tamil,synthetic,train,கண்டுள்ளது.,11,150,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00080.png
+ta_synth_00060,ta,Tamil,synthetic,train,தானியங்கி,9,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00060.png
+ta_synth_00120,ta,Tamil,synthetic,train,தமிழ்நாடு மற்றும் புதுச்சேரியில் தமிழ் உத்தியோகபூர்வ மொழியாக விளங்கும்.,71,656,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00120.png
+ta_synth_00098,ta,Tamil,synthetic,train,பல்கலைக்கழகம் தமிழ் மொழி உலகிலேயே மிகத் தொன்மையான செம்மொழிகளில் ஒன்றாகும்.,74,554,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00098.png
+ta_synth_00031,ta,Tamil,synthetic,train,மின்னாளுமை சேவைகள் மூலம் பொதுமக்கள் விரைவான பலன்களை பெறுகின்றனர்.,65,748,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00031.png
+ta_synth_00048,ta,Tamil,synthetic,train,முக்கிய,7,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00048.png
+ta_synth_00076,ta,Tamil,synthetic,train,செயற்கை,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00076.png
+ta_synth_00010,ta,Tamil,synthetic,train,பலன்களை,7,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00010.png
+ta_synth_00097,ta,Tamil,synthetic,train,மின்னாளுமை சேவைகள்,18,327,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00097.png
+ta_synth_00053,ta,Tamil,synthetic,train,புத்தாக்க,9,118,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00053.png
+ta_synth_00089,ta,Tamil,synthetic,train,பண்டைய இலக்கியங்களும் கல்வெட்டுகளும் தமிழரின் பண்பாட்டுப் பெருமையை உணர்த்துகின்றன.,82,414,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00089.png
+ta_synth_00052,ta,Tamil,synthetic,train,முன்னேற்றம்,11,147,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00052.png
+ta_synth_00027,ta,Tamil,synthetic,train,நுண்ணறிவு,9,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00027.png
+ta_synth_00039,ta,Tamil,synthetic,train,ங்க செம்மொழிகளில் ஒன்றாகும்.,28,282,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00039.png
+ta_synth_00072,ta,Tamil,synthetic,train,பெறுகின்றனர்.,13,200,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00072.png
+ta_synth_00002,ta,Tamil,synthetic,train,தொழில்நுட்பம்,13,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00002.png
+ta_synth_00115,ta,Tamil,synthetic,train,ண்ட,3,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00115.png
+ta_synth_00022,ta,Tamil,synthetic,train,முறைகள்,7,95,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00022.png
+ta_synth_00008,ta,Tamil,synthetic,train,பண்டைய இலக்கியங்களும்,21,216,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00008.png
+ta_synth_00081,ta,Tamil,synthetic,train,மாணவர்களிடையே புத்தாக்க,23,354,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00081.png
+ta_synth_00065,ta,Tamil,synthetic,train,வரிவடிவ,7,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00065.png
+ta_synth_00084,ta,Tamil,synthetic,train,மிகத்,5,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00084.png
+ta_synth_00009,ta,Tamil,synthetic,train,மொழியாக விளங்கும்.,18,237,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00009.png
+ta_synth_00069,ta,Tamil,synthetic,train,பல்கலைக்கழகம்,13,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00069.png
+ta_synth_00047,ta,Tamil,synthetic,train,மேலாண்மை அவசியமானது.,20,267,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00047.png
+ta_synth_00092,ta,Tamil,synthetic,train,ட்ட,3,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00092.png
+ta_synth_00068,ta,Tamil,synthetic,train,கிராமப்புற மற்றும்,18,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00068.png
+ta_synth_00061,ta,Tamil,synthetic,train,மேலாண்மை,8,147,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00061.png
+ta_synth_00064,ta,Tamil,synthetic,train,டிஜிட்டல்,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00064.png
+ta_synth_00078,ta,Tamil,synthetic,train,துறையில்,8,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00078.png
+ta_synth_00087,ta,Tamil,synthetic,train,செயலாக்கம்,10,154,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00087.png
+ta_synth_00023,ta,Tamil,synthetic,train,நோய்,4,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00023.png
+ta_synth_00042,ta,Tamil,synthetic,train,செம்மொழிகளில் ஒன்றாகும்.,24,343,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00042.png
+ta_synth_00099,ta,Tamil,synthetic,train,நாட்டின்,8,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00099.png
+ta_synth_00110,ta,Tamil,synthetic,train,இல்லங்கள்,9,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00110.png
+ta_synth_00062,ta,Tamil,synthetic,train,விவசாயத்தில்,12,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00062.png
+ta_synth_00100,ta,Tamil,synthetic,train,பசுமை,5,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00100.png
+ta_synth_00113,ta,Tamil,synthetic,train,மற்றும்,7,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00113.png
+ta_synth_00025,ta,Tamil,synthetic,train,இல்லங்கள் பயன்படுகின்றன.,24,289,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00025.png
+ta_synth_00007,ta,Tamil,synthetic,train,லக்ஷ்மி மொழி,12,188,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00007.png
+ta_synth_00051,ta,Tamil,synthetic,train,மற்றும்,7,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00051.png
+ta_synth_00070,ta,Tamil,synthetic,train,பொதுமக்கள்,10,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00070.png
+ta_synth_00019,ta,Tamil,synthetic,train,ஒன்றாகும்.,10,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00019.png
+ta_synth_00050,ta,Tamil,synthetic,train,தமிழ் மொழி,10,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00050.png
+ta_synth_00119,ta,Tamil,synthetic,train,விளங்கும்.,10,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00119.png
+ta_synth_00043,ta,Tamil,synthetic,train,கல்வி மற்றும்,13,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00043.png
+ta_synth_00003,ta,Tamil,synthetic,train,அவசியமான,8,142,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00003.png
+ta_synth_00104,ta,Tamil,synthetic,train,கல்வி,5,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00104.png
+ta_synth_00109,ta,Tamil,synthetic,train,மொழி,4,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00109.png
+ta_synth_00074,ta,Tamil,synthetic,train,டிஜிட்டல் ஆவணமாக்கல்,20,280,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00074.png
+ta_synth_00037,ta,Tamil,synthetic,train,அறிவியல்,8,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00037.png
+ta_synth_00024,ta,Tamil,synthetic,train,கிராமப்புற மற்றும் நகர்ப்புற வளர்ச்சியில் தொழில்நுட்பம் முக்கிய பங்கு வகிக்கிறது.,81,1026,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00024.png
+ta_synth_00056,ta,Tamil,synthetic,train,வளர்ப்பது,9,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00056.png
+ta_synth_00057,ta,Tamil,synthetic,train,நீர்ப்பாசன,10,122,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00057.png
+ta_synth_00040,ta,Tamil,synthetic,train,ம்ப,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00040.png
+ta_synth_00041,ta,Tamil,synthetic,train,சிந்தனையை,9,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00041.png
+ta_synth_00090,ta,Tamil,synthetic,train,தாக்கத்தை,9,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00090.png
+ta_synth_00038,ta,Tamil,synthetic,train,பங்கு வகிக்கிறது.,17,194,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00038.png
+ta_synth_00011,ta,Tamil,synthetic,train,மற்றும்,7,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00011.png
+ta_synth_00075,ta,Tamil,synthetic,train,மின்னாளுமை,10,222,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00075.png
+ta_synth_00016,ta,Tamil,synthetic,train,ற்க,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00016.png
+ta_synth_00059,ta,Tamil,synthetic,train,மற்றும்,7,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00059.png
+ta_synth_00006,ta,Tamil,synthetic,train,கணிப்பொறி,9,196,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00006.png
+ta_synth_00034,ta,Tamil,synthetic,train,புதுச்சேரியில்,14,156,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00034.png
+ta_synth_00045,ta,Tamil,synthetic,train,பண்டைய,6,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00045.png
+ta_synth_00046,ta,Tamil,synthetic,train,தமிழ்,5,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00046.png
+ta_synth_00013,ta,Tamil,synthetic,train,நூல்கள்,7,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00013.png
+ta_synth_00049,ta,Tamil,synthetic,train,தமிழ்,5,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00049.png
+ta_synth_00102,ta,Tamil,synthetic,train,பயன்படுகின்றன.,14,162,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00102.png
+ta_synth_00111,ta,Tamil,synthetic,train,ஆராய்ச்சி,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00111.png
+ta_synth_00082,ta,Tamil,synthetic,train,தமிழ் எழுத்துக்களின் வடிவம் மற்றும் வரிவடிவ அமைப்பு தனித்துவம் வாய்ந்தது.,73,577,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00082.png
+ta_synth_00101,ta,Tamil,synthetic,train,தமிழ்நாடு,9,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00101.png
+ta_synth_00020,ta,Tamil,synthetic,train,பயன்பாடுகள் விரிவடைகின்றன.,26,226,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00020.png
+ta_synth_00086,ta,Tamil,synthetic,train,மற்றும்,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00086.png
+ta_synth_00044,ta,Tamil,synthetic,train,செம்மொழிகளில்,13,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00044.png
+ta_synth_00105,ta,Tamil,synthetic,train,பாதுகாப்பு,10,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00105.png
+ta_synth_00021,ta,Tamil,synthetic,train,விண்வெளி ஆராய்ச்சியில் இந்தியாவின் சாதனைகள் போற்றத்தக்கவை.,58,661,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00021.png
+ta_synth_00001,ta,Tamil,synthetic,train,செயற்கை நுண்ணறிவு தொழில்நுட்பம் உலகளாவிய ரீதியில் பெரும் தாக்கத்தை ஏற்படுத்துகிறது.,83,1127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00001.png
+ta_synth_00116,ta,Tamil,synthetic,train,பங்கு,5,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00116.png
+ta_synth_00106,ta,Tamil,synthetic,train,மொழி,4,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00106.png
+ta_synth_00058,ta,Tamil,synthetic,train,ரீதியில்,8,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00058.png
+ta_synth_00114,ta,Tamil,synthetic,train,விவசாயத்தில் நவீன நீர்ப்பாசன முறைகள் மற்றும் பசுமை இல்லங்கள் பயன்படுகின்றன.,75,1090,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00114.png
+ta_synth_00054,ta,Tamil,synthetic,train,எதிர்காலத்திற்கு,16,175,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00054.png
+ta_synth_00108,ta,Tamil,synthetic,train,இயற்கை மொழி,11,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00108.png
+ta_synth_00091,ta,Tamil,synthetic,train,ற்ற தமிழ் மொழி உலகிலேயே மிகத் தொன்மையான செம்மொழிகளில் ஒன்றாகும்.,64,906,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00091.png
+ta_synth_00085,ta,Tamil,synthetic,train,பாதுகாக்கப்பட்டு,16,228,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00085.png
+ta_synth_00093,ta,Tamil,synthetic,train,எதிர்காலத்திற்கு அடிப்படையானவை.,31,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00093.png
+ta_synth_00026,ta,Tamil,synthetic,train,வளங்கள்,7,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00026.png
+ta_synth_00073,ta,Tamil,synthetic,train,மாணவர்களிடையே புத்தாக்க சிந்தனையை வளர்ப்பது அவசியமான ஒன்றாகும்.,63,339,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00073.png
+ta_synth_00103,ta,Tamil,synthetic,train,ற்க செம்மொழிகளில் ஒன்றாகும்.,28,303,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00103.png
+ta_synth_00079,ta,Tamil,synthetic,train,தனித்துவம் வாய்ந்தது.,21,242,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00079.png
+ta_synth_00066,ta,Tamil,synthetic,train,அடிப்படையானவை.,14,244,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00066.png
+ta_synth_00030,ta,Tamil,synthetic,train,பயன்பாடுகள்,11,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00030.png
+ta_synth_00028,ta,Tamil,synthetic,train,தமிழ்,5,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00028.png
+ta_synth_00107,ta,Tamil,synthetic,train,அவசியமான ஒன்றாகும்.,19,173,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00107.png
+ta_synth_00118,ta,Tamil,synthetic,train,பண்பாட்டுப்,11,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00118.png
+ta_synth_00005,ta,Tamil,synthetic,train,தாக்கத்தை ஏற்படுத்துகிறது.,26,367,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00005.png
+ta_synth_00055,ta,Tamil,synthetic,train,எழுத்துக்களின்,14,198,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00055.png
+ta_synth_00077,ta,Tamil,synthetic,val,போற்றத்தக்கவை.,14,229,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00077.png
+ta_synth_00012,ta,Tamil,synthetic,val,ண்ட மொழி,8,107,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00012.png
+ta_synth_00071,ta,Tamil,synthetic,val,அவசியமானது.,11,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00071.png
+ta_synth_00112,ta,Tamil,synthetic,val,வாய்ந்தது.,10,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00112.png
+ta_synth_00088,ta,Tamil,synthetic,val,உணர்த்துகின்றன.,15,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00088.png
+ta_synth_00014,ta,Tamil,synthetic,val,விண்வெளி ஆராய்ச்சியில்,22,264,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00014.png
+ta_synth_00117,ta,Tamil,synthetic,val,செயற்கை நுண்ணறிவு,17,205,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00117.png
+ta_synth_00018,ta,Tamil,synthetic,val,மாணவர்களிடையே,13,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00018.png
+ta_synth_00029,ta,Tamil,synthetic,val,இயற்கை,6,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00029.png
+ta_synth_00032,ta,Tamil,synthetic,val,வளர்ச்சியில்,12,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00032.png
+ta_synth_00036,ta,Tamil,synthetic,val,உத்தியோகபூர்வ,13,190,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00036.png
+ta_synth_00096,ta,Tamil,synthetic,val,ஆராய்ச்சியில்,13,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00096.png
+ta_synth_00004,ta,Tamil,synthetic,val,பெருமையை,8,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00004.png
+ta_synth_00015,ta,Tamil,synthetic,val,இயற்கை,6,100,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00015.png
+ta_synth_00083,ta,Tamil,synthetic,val,கல்வி மற்றும் அறிவியல் ஆராய்ச்சி நாட்டின் எதிர்காலத்திற்கு அடிப்படையானவை.,73,775,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00083.png
+kn_01,kn,Kannada,real,test,ನಮಸ್ಕಾರ ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ಭಾಷೆ,32,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\kn\images\kn_01.png
+kn_02,kn,Kannada,real,test,ವಿಶ್ವವಿದ್ಯಾಲಯ ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಬೆಂಗಳೂರು,37,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\kn\images\kn_02.png
+kn_synth_00010,kn,Kannada,synthetic,train,ಭಾಷಾ ತಂತ್ರಜ್ಞಾನದ,16,193,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00010.png
+kn_synth_00085,kn,Kannada,synthetic,train,ಹಸಿರು,5,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00085.png
+kn_synth_00096,kn,Kannada,synthetic,train,ಆರ್ಥಿಕತೆ,8,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00096.png
+kn_synth_00115,kn,Kannada,synthetic,train,ವಿಜ್ಞಾನ,7,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00115.png
+kn_synth_00093,kn,Kannada,synthetic,train,ಷ್ಠ,3,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00093.png
+kn_synth_00031,kn,Kannada,synthetic,train,ತ್ಯ್ರ,5,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00031.png
+kn_synth_00094,kn,Kannada,synthetic,train,ಸುಧಾರಿಸುತ್ತಿವೆ.,15,192,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00094.png
+kn_synth_00088,kn,Kannada,synthetic,train,ಡಿಜಿಟಲೀಕರಣದಿಂದ,14,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00088.png
+kn_synth_00097,kn,Kannada,synthetic,train,ಆದ್ಯತೆ,6,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00097.png
+kn_synth_00110,kn,Kannada,synthetic,train,ಲಕ್ಷ್ಮಿ,7,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00110.png
+kn_synth_00048,kn,Kannada,synthetic,train,ವಿನ್ಯಾಸ,7,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00048.png
+kn_synth_00080,kn,Kannada,synthetic,train,ಙ್ಖ ಕರ್ನಾಟಕ,11,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00080.png
+kn_synth_00089,kn,Kannada,synthetic,train,ಗ್ರಾಮೀಣ,7,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00089.png
+kn_synth_00033,kn,Kannada,synthetic,train,ಸರ್ವಾಂಗೀಣ,9,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00033.png
+kn_synth_00017,kn,Kannada,synthetic,train,ಙ್ಕ,3,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00017.png
+kn_synth_00063,kn,Kannada,synthetic,train,ತ್ತ ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,26,268,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00063.png
+kn_synth_00083,kn,Kannada,synthetic,train,ಬಳಕೆ ಹೆಚ್ಚುತ್ತಿದೆ.,18,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00083.png
+kn_synth_00098,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ,7,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00098.png
+kn_synth_00052,kn,Kannada,synthetic,train,ಸಂಸ್ಕೃತಿಯನ್ನು,13,155,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00052.png
+kn_synth_00069,kn,Kannada,synthetic,train,ಪ್ರಜಾಪ್ರಭುತ್ವದ,14,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00069.png
+kn_synth_00009,kn,Kannada,synthetic,train,ಅಭಿವೃದ್ಧಿಗೆ,11,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00009.png
+kn_synth_00062,kn,Kannada,synthetic,train,ಪೂರಕವಾಗಿದೆ.,11,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00062.png
+kn_synth_00099,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನದ,11,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00099.png
+kn_synth_00109,kn,Kannada,synthetic,train,ಕಲಿಕೆ,5,59,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00109.png
+kn_synth_00008,kn,Kannada,synthetic,train,ದಿಕ್ಕಿನಲ್ಲಿ ಕೊಂಡೊಯ್ಯುತ್ತಿವೆ.,28,228,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00008.png
+kn_synth_00002,kn,Kannada,synthetic,train,ಹೊಣೆಗಾರಿಕೆ.,11,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00002.png
+kn_synth_00079,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನಗಳ,12,192,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00079.png
+kn_synth_00071,kn,Kannada,synthetic,train,ಞ್ಜ,3,60,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00071.png
+kn_synth_00027,kn,Kannada,synthetic,train,ಜಾಲಗಳ,5,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00027.png
+kn_synth_00081,kn,Kannada,synthetic,train,ಶಿಕ್ಷಣ,6,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00081.png
+kn_synth_00022,kn,Kannada,synthetic,train,ಪರಿಚಯಿಸಲಾಗುತ್ತಿದೆ.,18,172,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00022.png
+kn_synth_00053,kn,Kannada,synthetic,train,ನ್ಯಾಯ,5,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00053.png
+kn_synth_00042,kn,Kannada,synthetic,train,ಆರ್ಥಿಕತೆ ಬಲವರ್ಧನೆಗೊಳ್ಳುತ್ತಿದೆ.,30,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00042.png
+kn_synth_00051,kn,Kannada,synthetic,train,ಕೃಷಿಯಲ್ಲಿ ಆಧುನಿಕ ಉಪಕರಣಗಳು ಮತ್ತು ಸಾವಯವ ಕೃಷಿ ಪದ್ಧತಿಗೆ ಆದ್ಯತೆ ನೀಡಲಾಗಿದೆ.,69,506,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00051.png
+kn_synth_00067,kn,Kannada,synthetic,train,ಒತ್ತಕ್ಷರಗಳ,10,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00067.png
+kn_synth_00040,kn,Kannada,synthetic,train,ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,22,157,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00040.png
+kn_synth_00068,kn,Kannada,synthetic,train,ಕಾರ್ಯಕ್ರಮ ರಾಜ್ಯವು,17,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00068.png
+kn_synth_00035,kn,Kannada,synthetic,train,ತ್ಯ್ರ ರಾಜ್ಯವು,13,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00035.png
+kn_synth_00061,kn,Kannada,synthetic,train,ಸಂಪನ್ಮೂಲಗಳ,10,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00061.png
+kn_synth_00039,kn,Kannada,synthetic,train,ದ್ಧ ರಾಜ್ಯವು,11,171,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00039.png
+kn_synth_00060,kn,Kannada,synthetic,train,ಪ್ರಗತಿಯು,8,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00060.png
+kn_synth_00056,kn,Kannada,synthetic,train,ಭಾಷಾ,4,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00056.png
+kn_synth_00077,kn,Kannada,synthetic,train,ವಿಜ್ಞಾನಿ ಕರ್ನಾಟಕ ರಾಜ್ಯವು ಶ್ರೀಮಂತ ಇತಿಹಾಸ ಮತ್ತು ಸಂಸ್ಕೃತಿಯನ್ನು ಹೊಂದಿದೆ.,68,576,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00077.png
+kn_synth_00023,kn,Kannada,synthetic,train,ಕೃತಕ,4,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00023.png
+kn_synth_00064,kn,Kannada,synthetic,train,ಭಾರತದ,5,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00064.png
+kn_synth_00066,kn,Kannada,synthetic,train,ಜಗತ್ತಿಗೆ,8,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00066.png
+kn_synth_00024,kn,Kannada,synthetic,train,ಣ್ಣ,3,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00024.png
+kn_synth_00041,kn,Kannada,synthetic,train,ಡಿಜಿಟಲ್,7,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00041.png
+kn_synth_00100,kn,Kannada,synthetic,train,ಲಿಪಿಯ,5,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00100.png
+kn_synth_00113,kn,Kannada,synthetic,train,ಆಧುನೀಕರಣದಿಂದ,12,185,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00113.png
+kn_synth_00025,kn,Kannada,synthetic,train,ವಿದ್ಯಾಪೀಠ,9,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00025.png
+kn_synth_00007,kn,Kannada,synthetic,train,ಆಲೋಚನೆಗಳನ್ನು,12,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00007.png
+kn_synth_00057,kn,Kannada,synthetic,train,ಮತ್ತು,5,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00057.png
+kn_synth_00091,kn,Kannada,synthetic,train,ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ.,17,204,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00091.png
+kn_synth_00019,kn,Kannada,synthetic,train,ಙ್ಖ,3,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00019.png
+kn_synth_00050,kn,Kannada,synthetic,train,ಆರೋಗ್ಯ,6,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00050.png
+kn_synth_00119,kn,Kannada,synthetic,train,ಮತ್ತು,5,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00119.png
+kn_synth_00043,kn,Kannada,synthetic,train,ಯುವಜನರಲ್ಲಿ,10,145,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00043.png
+kn_synth_00003,kn,Kannada,synthetic,train,ಉಪಕರಣಗಳು,8,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00003.png
+kn_synth_00104,kn,Kannada,synthetic,train,ಞ್ಜ ಕರ್ನಾಟಕ,11,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00104.png
+kn_synth_00073,kn,Kannada,synthetic,train,ಕನ್ನಡ ಲಿಪಿಯ ವಿನ್ಯಾಸ ಮತ್ತು ಒತ್ತಕ್ಷರಗಳ ರಚನೆ ಅತ್ಯಂತ ವೈಶಿಷ್ಟ್ಯಪೂರ್ಣವಾಗಿದೆ.,70,412,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00073.png
+kn_synth_00074,kn,Kannada,synthetic,train,ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ಆಧುನಿಕ ಜಗತ್ತನ್ನು ಹೊಸ ದಿಕ್ಕಿನಲ್ಲಿ ಕೊಂಡೊಯ್ಯುತ್ತಿವೆ.,84,748,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00074.png
+kn_synth_00037,kn,Kannada,synthetic,train,ವೈಶಿಷ್ಟ್ಯಪೂರ್ಣವಾಗಿದೆ.,21,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00037.png
+kn_synth_00047,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ ಮತ್ತು ನಾವೀನ್ಯತೆ ಯುವಜನರಲ್ಲಿ ಹೊಸ ಆಲೋಚನೆಗಳನ್ನು ಹುಟ್ಟುಹಾಕುತ್ತವೆ.,68,378,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00047.png
+kn_synth_00038,kn,Kannada,synthetic,train,ನ್ಯಾಯ ಮತ್ತು,11,176,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00038.png
+kn_synth_00011,kn,Kannada,synthetic,train,ನಮ್ಮ,4,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00011.png
+kn_synth_00075,kn,Kannada,synthetic,train,ಮತ್ತು,5,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00075.png
+kn_synth_00016,kn,Kannada,synthetic,train,ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ,16,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00016.png
+kn_synth_00059,kn,Kannada,synthetic,train,ಸೂರ್ಯೋದಯ,8,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00059.png
+kn_synth_00006,kn,Kannada,synthetic,train,ಕೃಷಿಯಲ್ಲಿ,9,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00006.png
+kn_synth_00034,kn,Kannada,synthetic,train,ಲಕ್ಷ್ಮಿ ಕರ್ನಾಟಕ ರಾಜ್ಯವು,23,314,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00034.png
+kn_synth_00045,kn,Kannada,synthetic,train,ಸಂಶೋಧನಾ,7,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00045.png
+kn_synth_00046,kn,Kannada,synthetic,train,ಪರಿಸರದ,6,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00046.png
+kn_synth_00013,kn,Kannada,synthetic,train,ಞ್ಚ,3,69,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00013.png
+kn_synth_00049,kn,Kannada,synthetic,train,ಪ್ರಾಕೃತಿಕ ಸಂಪನ್ಮೂಲಗಳ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಹಸಿರು ಪರಿಸರದ ನಿರ್ಮಾಣ ನಮ್ಮ ಹೊಣೆಗಾರಿಕೆ.,73,294,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00049.png
+kn_synth_00102,kn,Kannada,synthetic,train,ಸಂಶೋಧನೆ ಮತ್ತು,13,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00102.png
+kn_synth_00111,kn,Kannada,synthetic,train,ರಚನೆ,4,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00111.png
+kn_synth_00120,kn,Kannada,synthetic,train,ಮತ್ತು,5,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00120.png
+kn_synth_00101,kn,Kannada,synthetic,train,ಪ್ರಾಚೀನ,7,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00101.png
+kn_synth_00020,kn,Kannada,synthetic,train,ಕನ್ನಡ,5,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00020.png
+kn_synth_00086,kn,Kannada,synthetic,train,ಸಂಪರ್ಕ,6,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00086.png
+kn_synth_00044,kn,Kannada,synthetic,train,ಮತ್ತು,5,77,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00044.png
+kn_synth_00105,kn,Kannada,synthetic,train,ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರಮುಖವಾಗಿದೆ.,24,240,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00105.png
+kn_synth_00021,kn,Kannada,synthetic,train,ಮತ್ತು,5,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00021.png
+kn_synth_00001,kn,Kannada,synthetic,train,ಮತ್ತು,5,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00001.png
+kn_synth_00116,kn,Kannada,synthetic,train,ತ್ತ,3,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00116.png
+kn_synth_00106,kn,Kannada,synthetic,train,ಅತ್ಯಂತ,6,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00106.png
+kn_synth_00058,kn,Kannada,synthetic,train,ವಿದ್ಯಾಪೀಠ ಕರ್ನಾಟಕ ರಾಜ್ಯವು,25,273,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00058.png
+kn_synth_00114,kn,Kannada,synthetic,train,ಗುಣಮಟ್ಟದ,8,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00114.png
+kn_synth_00054,kn,Kannada,synthetic,train,ಶಿಕ್ಷಣ ಮತ್ತು,12,133,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00054.png
+kn_synth_00108,kn,Kannada,synthetic,train,ಸೌಕರ್ಯಗಳು,9,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00108.png
+kn_synth_00090,kn,Kannada,synthetic,train,ಮೂಲಭೂತ,6,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00090.png
+kn_synth_00084,kn,Kannada,synthetic,train,ಕ್ಷೇತ್ರಗಳಲ್ಲಿ,13,169,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00084.png
+kn_synth_00092,kn,Kannada,synthetic,train,ಕರ್ನಾಟಕ,7,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00092.png
+kn_synth_00026,kn,Kannada,synthetic,train,ಸಾರಿಗೆ ಮತ್ತು ಸಂಪರ್ಕ ಜಾಲಗಳ ಆಧುನೀಕರಣದಿಂದ ಆರ್ಥಿಕತೆ ಬಲವರ್ಧನೆಗೊಳ್ಳುತ್ತಿದೆ.,69,695,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00026.png
+kn_synth_00072,kn,Kannada,synthetic,train,ಅತ್ಯಂತ,6,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00072.png
+kn_synth_00103,kn,Kannada,synthetic,train,ನೀಡಲಾಗಿದೆ.,10,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00103.png
+kn_synth_00078,kn,Kannada,synthetic,train,ಉನ್ನತ,5,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00078.png
+kn_synth_00065,kn,Kannada,synthetic,train,ತಂತ್ರಜ್ಞಾನದ,11,149,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00065.png
+kn_synth_00030,kn,Kannada,synthetic,train,ಹಸ್ತಪ್ರತಿಗಳ,11,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00030.png
+kn_synth_00028,kn,Kannada,synthetic,train,ಶಾಸ್ತ್ರೀಯ,9,163,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00028.png
+kn_synth_00107,kn,Kannada,synthetic,train,ರ್ಧ್ಯ,5,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00107.png
+kn_synth_00118,kn,Kannada,synthetic,train,ಮೂಲ ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ.,21,251,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00118.png
+kn_synth_00005,kn,Kannada,synthetic,train,ಹೊಂದಿದೆ.,8,75,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00005.png
+kn_synth_00055,kn,Kannada,synthetic,train,ಭಾಷೆಗಳಲ್ಲಿ,10,118,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00055.png
+kn_synth_00076,kn,Kannada,synthetic,val,ಆಧುನಿಕ,6,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00076.png
+kn_synth_00012,kn,Kannada,synthetic,val,ಕೇಂದ್ರಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿವೆ.,31,278,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00012.png
+kn_synth_00070,kn,Kannada,synthetic,val,ಸೂರ್ಯೋದಯ ಕರ್ನಾಟಕ,16,251,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00070.png
+kn_synth_00112,kn,Kannada,synthetic,val,ಉಳಿಸಬಹುದು.,10,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00112.png
+kn_synth_00087,kn,Kannada,synthetic,val,ನಾವೀನ್ಯತೆ,9,141,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00087.png
+kn_synth_00014,kn,Kannada,synthetic,val,ವಿಶ್ವವಿದ್ಯಾಲಯಗಳಲ್ಲಿ,19,263,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00014.png
+kn_synth_00117,kn,Kannada,synthetic,val,ಅಭಿವೃದ್ಧಿಗೆ ಪೂರಕವಾಗಿದೆ.,23,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00117.png
+kn_synth_00018,kn,Kannada,synthetic,val,ಕ್ಷ್ಮ,5,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00018.png
+kn_synth_00029,kn,Kannada,synthetic,val,ಕನ್ನಡವು ಭಾರತದ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಶಾಸ್ತ್ರೀಯ ಭಾಷೆಗಳಲ್ಲಿ ಪ್ರಮುಖವಾಗಿದೆ.,63,959,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00029.png
+kn_synth_00032,kn,Kannada,synthetic,val,ಪರಂಪರೆಯನ್ನು,11,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00032.png
+kn_synth_00036,kn,Kannada,synthetic,val,ಸೌಕರ್ಯಗಳು ಸುಧಾರಿಸುತ್ತಿವೆ.,25,330,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00036.png
+kn_synth_00095,kn,Kannada,synthetic,val,ನವೀನ,4,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00095.png
+kn_synth_00004,kn,Kannada,synthetic,val,ಶಿಕ್ಷಣ ಮತ್ತು ಆರೋಗ್ಯ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ನವೀನ ತಂತ್ರಜ್ಞಾನಗಳ ಬಳಕೆ ಹೆಚ್ಚುತ್ತಿದೆ.,70,812,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00004.png
+kn_synth_00015,kn,Kannada,synthetic,val,ಸಾಹಿತ್ಯವನ್ನು,12,220,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00015.png
+kn_synth_00082,kn,Kannada,synthetic,val,ಸಂರಕ್ಷಣೆ,8,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\kn\synthetic\kn_synth_00082.png
+ml_01,ml,Malayalam,real,test,നമസ്കാരം കേരളം മലയാള ഭാഷ,24,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ml\images\ml_01.png
+ml_02,ml,Malayalam,real,test,സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം,40,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ml\images\ml_02.png
+ml_synth_00010,ml,Malayalam,synthetic,train,വിപ്ലവകരമായ,11,174,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00010.png
+ml_synth_00085,ml,Malayalam,synthetic,train,നിർണ്ണായകമാണ്.,14,216,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00085.png
+ml_synth_00096,ml,Malayalam,synthetic,train,താളിയോല,7,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00096.png
+ml_synth_00115,ml,Malayalam,synthetic,train,ത്ത പേരുകേട്ട സംസ്ഥാനമാണ്.,26,325,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00115.png
+ml_synth_00093,ml,Malayalam,synthetic,train,ഡിജിറ്റലൈസേഷൻ,13,260,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00093.png
+ml_synth_00031,ml,Malayalam,synthetic,train,ഇൻഫർമേഷൻ,8,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00031.png
+ml_synth_00094,ml,Malayalam,synthetic,train,സമ്പന്നമായ,10,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00094.png
+ml_synth_00088,ml,Malayalam,synthetic,train,ജലസ്രോതസ്സുകളുടെ,16,278,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00088.png
+ml_synth_00097,ml,Malayalam,synthetic,train,ബുദ്ധി,6,77,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00097.png
+ml_synth_00110,ml,Malayalam,synthetic,train,പരിപാടി കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,82,504,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00110.png
+ml_synth_00048,ml,Malayalam,synthetic,train,സങ്കീർണ്ണമായ,12,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00048.png
+ml_synth_00080,ml,Malayalam,synthetic,train,ലക്ഷ്മി പേരുകേട്ട സംസ്ഥാനമാണ്.,30,389,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00080.png
+ml_synth_00089,ml,Malayalam,synthetic,train,ഉയർത്തുന്നു.,12,166,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00089.png
+ml_synth_00033,ml,Malayalam,synthetic,train,ഭാഷാ കമ്പ്യൂട്ടിംഗ്,19,140,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00033.png
+ml_synth_00017,ml,Malayalam,synthetic,train,സഹായിക്കുന്നു.,14,174,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00017.png
+ml_synth_00063,ml,Malayalam,synthetic,train,പ്രകൃതി സംരക്ഷണവും ജലസ്രോതസ്സുകളുടെ പുനരുജ്ജീവനവും അത്യന്താപേക്ഷിതമാണ്.,71,484,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00063.png
+ml_synth_00083,ml,Malayalam,synthetic,train,വിദ്യാഭ്യാസവും,14,157,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00083.png
+ml_synth_00098,ml,Malayalam,synthetic,train,പേരുകേട്ട,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00098.png
+ml_synth_00052,ml,Malayalam,synthetic,train,വേഗത കൂട്ടുന്നു.,16,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00052.png
+ml_synth_00069,ml,Malayalam,synthetic,train,മലയാള ലിപിയുടെ കൂട്ടക്ഷരങ്ങളും ചില്ലക്ഷരങ്ങളും സങ്കീർണ്ണമായ സവിശേഷതകളാണ്.,73,512,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00069.png
+ml_synth_00009,ml,Malayalam,synthetic,train,ടെക്നോളജി,9,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00009.png
+ml_synth_00062,ml,Malayalam,synthetic,train,സംരക്ഷണവും,10,166,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00062.png
+ml_synth_00099,ml,Malayalam,synthetic,train,നിർമ്മിത ബുദ്ധി സാങ്കേതികവിദ്യ ആധുനിക ജീവിതത്തിൻ്റെ സമസ്ത മേഖലകളിലും മുന്നേറുന്നു.,82,895,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00099.png
+ml_synth_00109,ml,Malayalam,synthetic,train,ചില്ലക്ഷരങ്ങളും,15,185,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00109.png
+ml_synth_00008,ml,Malayalam,synthetic,train,ഉപയോഗിക്കുന്നു.,15,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00008.png
+ml_synth_00002,ml,Malayalam,synthetic,train,ജീവിത,5,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00002.png
+ml_synth_00079,ml,Malayalam,synthetic,train,ആരോഗ്യ,6,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00079.png
+ml_synth_00071,ml,Malayalam,synthetic,train,വിദ്യാർത്ഥികളിൽ,15,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00071.png
+ml_synth_00027,ml,Malayalam,synthetic,train,ശാസ്ത്രീയ,9,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00027.png
+ml_synth_00081,ml,Malayalam,synthetic,train,ഗ്രാമീണ,7,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00081.png
+ml_synth_00022,ml,Malayalam,synthetic,train,കലകളും,6,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00022.png
+ml_synth_00053,ml,Malayalam,synthetic,train,ഉള്ളടക്കത്തെ സമ്പന്നമാക്കുന്നു.,31,341,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00053.png
+ml_synth_00042,ml,Malayalam,synthetic,train,പുനരുജ്ജീവനവും അത്യന്താപേക്ഷിതമാണ്.,35,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00042.png
+ml_synth_00051,ml,Malayalam,synthetic,train,കൃഷിയിൽ,7,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00051.png
+ml_synth_00067,ml,Malayalam,synthetic,train,മലയാള,5,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00067.png
+ml_synth_00040,ml,Malayalam,synthetic,train,സൂര്യോദയം കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,84,420,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00040.png
+ml_synth_00068,ml,Malayalam,synthetic,train,ലക്ഷ്മി,7,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00068.png
+ml_synth_00035,ml,Malayalam,synthetic,train,ത്ത്യ,5,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00035.png
+ml_synth_00061,ml,Malayalam,synthetic,train,സേവനങ്ങൾ ലഭ്യമാകുന്നു.,22,210,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00061.png
+ml_synth_00039,ml,Malayalam,synthetic,train,പങ്കുവഹിക്കുന്നു.,17,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00039.png
+ml_synth_00060,ml,Malayalam,synthetic,train,മേഖലകളിലും മുന്നേറുന്നു.,24,254,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00060.png
+ml_synth_00056,ml,Malayalam,synthetic,train,മാനവിക,6,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00056.png
+ml_synth_00077,ml,Malayalam,synthetic,train,ലഭ്യമാകുന്നു.,13,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00077.png
+ml_synth_00023,ml,Malayalam,synthetic,train,കൂട്ടുന്നു.,11,95,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00023.png
+ml_synth_00064,ml,Malayalam,synthetic,train,ആധുനിക,6,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00064.png
+ml_synth_00066,ml,Malayalam,synthetic,train,സവിശേഷതകളാണ്.,13,220,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00066.png
+ml_synth_00024,ml,Malayalam,synthetic,train,ശാസ്ത്രീയ,9,151,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00024.png
+ml_synth_00041,ml,Malayalam,synthetic,train,ഗ്രാമീണ വികസനത്തിൽ ഇൻഫർമേഷൻ ടെക്നോളജി വിപ്ലവകരമായ പങ്കുവഹിക്കുന്നു.,67,739,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00041.png
+ml_synth_00100,ml,Malayalam,synthetic,train,രംഗത്തെ,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00100.png
+ml_synth_00113,ml,Malayalam,synthetic,train,അത്യന്താപേക്ഷിതമാണ്.,20,272,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00113.png
+ml_synth_00025,ml,Malayalam,synthetic,train,വിദ്യാഭ്യാസവും ആരോഗ്യ,21,291,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00025.png
+ml_synth_00007,ml,Malayalam,synthetic,train,ശാസ്ത്ര സാങ്കേതിക രംഗത്തെ വളർച്ച സാമൂഹിക പുരോഗതിക്ക് വേഗത കൂട്ടുന്നു.,69,466,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00007.png
+ml_synth_00057,ml,Malayalam,synthetic,train,സാമൂഹിക,7,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00057.png
+ml_synth_00091,ml,Malayalam,synthetic,train,സാങ്കേതിക,9,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00091.png
+ml_synth_00019,ml,Malayalam,synthetic,train,പ്രകൃതിസൗന്ദര്യത്തിനും,22,267,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00019.png
+ml_synth_00050,ml,Malayalam,synthetic,train,ണ്ണ,3,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00050.png
+ml_synth_00119,ml,Malayalam,synthetic,train,പുരാതന,6,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00119.png
+ml_synth_00043,ml,Malayalam,synthetic,train,വളർത്തിയെടുക്കണം.,17,231,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00043.png
+ml_synth_00003,ml,Malayalam,synthetic,train,ലിപിയുടെ,8,100,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00003.png
+ml_synth_00104,ml,Malayalam,synthetic,train,ഡിജിറ്റൽ,8,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00104.png
+ml_synth_00073,ml,Malayalam,synthetic,train,ത്ത്യ അതിൻ്റെ,13,177,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00073.png
+ml_synth_00074,ml,Malayalam,synthetic,train,ണ്ട,3,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00074.png
+ml_synth_00037,ml,Malayalam,synthetic,train,സാഹിത്യവും കലകളും,17,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00037.png
+ml_synth_00047,ml,Malayalam,synthetic,train,തനിമയുമുള്ള,11,173,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00047.png
+ml_synth_00038,ml,Malayalam,synthetic,train,ശാസ്ത്ര,7,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00038.png
+ml_synth_00011,ml,Malayalam,synthetic,train,ഷ്ഠ,3,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00011.png
+ml_synth_00075,ml,Malayalam,synthetic,train,കൂട്ടക്ഷരങ്ങളും,15,193,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00075.png
+ml_synth_00016,ml,Malayalam,synthetic,train,സംരക്ഷണത്തിന്,13,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00016.png
+ml_synth_00059,ml,Malayalam,synthetic,train,ദ്രാവിഡ,7,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00059.png
+ml_synth_00006,ml,Malayalam,synthetic,train,സമസ്ത,5,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00006.png
+ml_synth_00034,ml,Malayalam,synthetic,train,വൈദ്യശാസ്ത്ര ഗവേഷണങ്ങളിൽ,24,454,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00034.png
+ml_synth_00045,ml,Malayalam,synthetic,train,വ്യാപകമായി,10,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00045.png
+ml_synth_00046,ml,Malayalam,synthetic,train,അധിഷ്ഠിത,8,128,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00046.png
+ml_synth_00013,ml,Malayalam,synthetic,train,ശാസ്ത്ര സാങ്കേതിക,17,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00013.png
+ml_synth_00049,ml,Malayalam,synthetic,train,പങ്കുവഹിക്കുന്നു.,17,172,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00049.png
+ml_synth_00102,ml,Malayalam,synthetic,train,പരിപാടി,7,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00102.png
+ml_synth_00111,ml,Malayalam,synthetic,train,മാർഗ്ഗങ്ങളും,12,139,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00111.png
+ml_synth_00120,ml,Malayalam,synthetic,train,പരീക്ഷണങ്ങൾ,11,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00120.png
+ml_synth_00101,ml,Malayalam,synthetic,train,ഭാഷാ കമ്പ്യൂട്ടിംഗ് ഗവേഷണങ്ങൾ മലയാളം ഡിജിറ്റൽ ഉള്ളടക്കത്തെ സമ്പന്നമാക്കുന്നു.,77,921,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00101.png
+ml_synth_00020,ml,Malayalam,synthetic,train,പ്രധാന,6,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00020.png
+ml_synth_00086,ml,Malayalam,synthetic,train,വിപ്ലവകരമായ പങ്കുവഹിക്കുന്നു.,29,281,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00086.png
+ml_synth_00044,ml,Malayalam,synthetic,train,വളർച്ച,6,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00044.png
+ml_synth_00105,ml,Malayalam,synthetic,train,ജനങ്ങളുടെ,9,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00105.png
+ml_synth_00021,ml,Malayalam,synthetic,train,ഭാഷ,3,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00021.png
+ml_synth_00001,ml,Malayalam,synthetic,train,നിർമ്മിത,8,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00001.png
+ml_synth_00116,ml,Malayalam,synthetic,train,ഗവേഷണങ്ങളിൽ,11,186,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00116.png
+ml_synth_00106,ml,Malayalam,synthetic,train,സർവ്വകലാശാല കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,86,909,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00106.png
+ml_synth_00058,ml,Malayalam,synthetic,train,സങ്കീർണ്ണമായ സവിശേഷതകളാണ്.,26,274,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00058.png
+ml_synth_00114,ml,Malayalam,synthetic,train,കേരളം,5,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00114.png
+ml_synth_00054,ml,Malayalam,synthetic,train,വേഗത,4,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00054.png
+ml_synth_00108,ml,Malayalam,synthetic,train,സാഹിത്യ,7,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00108.png
+ml_synth_00090,ml,Malayalam,synthetic,train,ങ്ക കേരളം അതിൻ്റെ,17,226,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00090.png
+ml_synth_00084,ml,Malayalam,synthetic,train,പുരാതന താളിയോല,14,169,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00084.png
+ml_synth_00092,ml,Malayalam,synthetic,train,ഗ്രാമീണ വികസനത്തിൽ,18,300,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00092.png
+ml_synth_00026,ml,Malayalam,synthetic,train,ണ്ട കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,78,929,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00026.png
+ml_synth_00072,ml,Malayalam,synthetic,train,മലയാളം ഭാഷ സമ്പന്നമായ സാഹിത്യ പാരമ്പര്യവും തനിമയുമുള്ള ദ്രാവിഡ ഭാഷയാണ്.,71,782,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00072.png
+ml_synth_00103,ml,Malayalam,synthetic,train,ഭരണ,3,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00103.png
+ml_synth_00078,ml,Malayalam,synthetic,train,സാഹിത്യവും കലകളും മാനവിക മൂല്യങ്ങളെ ഉയർത്തിപ്പിടിക്കുന്നതിൽ പ്രധാന പങ്കുവഹിക്കുന്നു.,84,496,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00078.png
+ml_synth_00065,ml,Malayalam,synthetic,train,മലയാളം,6,127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00065.png
+ml_synth_00030,ml,Malayalam,synthetic,train,ശാസ്ത്രജ്ഞൻ,11,183,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00030.png
+ml_synth_00028,ml,Malayalam,synthetic,train,പരീക്ഷണങ്ങൾ നിർണ്ണായകമാണ്.,26,310,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00028.png
+ml_synth_00107,ml,Malayalam,synthetic,train,ത്ത,3,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00107.png
+ml_synth_00118,ml,Malayalam,synthetic,train,ണ്ണ കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,78,504,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00118.png
+ml_synth_00005,ml,Malayalam,synthetic,train,മുന്നേറുന്നു.,13,178,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00005.png
+ml_synth_00055,ml,Malayalam,synthetic,train,ഷ്ഠ കേരളം,9,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00055.png
+ml_synth_00076,ml,Malayalam,synthetic,val,സാങ്കേതികവിദ്യ,14,171,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00076.png
+ml_synth_00012,ml,Malayalam,synthetic,val,ന്ത,3,55,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00012.png
+ml_synth_00070,ml,Malayalam,synthetic,val,ക്ഷ്മ കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,80,601,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00070.png
+ml_synth_00112,ml,Malayalam,synthetic,val,ഡിജിറ്റൽ ഭരണ,12,182,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00112.png
+ml_synth_00087,ml,Malayalam,synthetic,val,ജനങ്ങൾക്ക്,10,141,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00087.png
+ml_synth_00014,ml,Malayalam,synthetic,val,സമ്പന്നമാക്കുന്നു.,18,245,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00014.png
+ml_synth_00117,ml,Malayalam,synthetic,val,പുരാതന താളിയോല ഗ്രന്ഥങ്ങളുടെ ഡിജിറ്റലൈസേഷൻ ചരിത്ര സംരക്ഷണത്തിന് സഹായിക്കുന്നു.,78,442,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00117.png
+ml_synth_00018,ml,Malayalam,synthetic,val,മ്പ കേരളം,9,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00018.png
+ml_synth_00029,ml,Malayalam,synthetic,val,സംവിധാനങ്ങൾ,11,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00029.png
+ml_synth_00032,ml,Malayalam,synthetic,val,നിർമ്മിത ബുദ്ധി,15,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00032.png
+ml_synth_00036,ml,Malayalam,synthetic,val,നിലവാരം ഉയർത്തുന്നു.,20,295,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00036.png
+ml_synth_00095,ml,Malayalam,synthetic,val,മേഖലകളിലും,10,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00095.png
+ml_synth_00004,ml,Malayalam,synthetic,val,കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,74,359,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00004.png
+ml_synth_00015,ml,Malayalam,synthetic,val,നിലവാരം,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00015.png
+ml_synth_00082,ml,Malayalam,synthetic,val,മലയാളം,6,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00082.png

@@ -1,0 +1,123 @@
+﻿sample_id,language,script,source_type,split,text,char_len,width,height,category,license,image_path
+ml_01,ml,Malayalam,real,test,നമസ്കാരം കേരളം മലയാള ഭാഷ,24,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ml\images\ml_01.png
+ml_02,ml,Malayalam,real,test,സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം,40,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ml\images\ml_02.png
+ml_synth_00010,ml,Malayalam,synthetic,train,വിപ്ലവകരമായ,11,174,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00010.png
+ml_synth_00085,ml,Malayalam,synthetic,train,നിർണ്ണായകമാണ്.,14,216,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00085.png
+ml_synth_00096,ml,Malayalam,synthetic,train,താളിയോല,7,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00096.png
+ml_synth_00115,ml,Malayalam,synthetic,train,ത്ത പേരുകേട്ട സംസ്ഥാനമാണ്.,26,325,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00115.png
+ml_synth_00093,ml,Malayalam,synthetic,train,ഡിജിറ്റലൈസേഷൻ,13,260,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00093.png
+ml_synth_00031,ml,Malayalam,synthetic,train,ഇൻഫർമേഷൻ,8,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00031.png
+ml_synth_00094,ml,Malayalam,synthetic,train,സമ്പന്നമായ,10,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00094.png
+ml_synth_00088,ml,Malayalam,synthetic,train,ജലസ്രോതസ്സുകളുടെ,16,278,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00088.png
+ml_synth_00097,ml,Malayalam,synthetic,train,ബുദ്ധി,6,77,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00097.png
+ml_synth_00110,ml,Malayalam,synthetic,train,പരിപാടി കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,82,504,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00110.png
+ml_synth_00048,ml,Malayalam,synthetic,train,സങ്കീർണ്ണമായ,12,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00048.png
+ml_synth_00080,ml,Malayalam,synthetic,train,ലക്ഷ്മി പേരുകേട്ട സംസ്ഥാനമാണ്.,30,389,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00080.png
+ml_synth_00089,ml,Malayalam,synthetic,train,ഉയർത്തുന്നു.,12,166,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00089.png
+ml_synth_00033,ml,Malayalam,synthetic,train,ഭാഷാ കമ്പ്യൂട്ടിംഗ്,19,140,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00033.png
+ml_synth_00017,ml,Malayalam,synthetic,train,സഹായിക്കുന്നു.,14,174,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00017.png
+ml_synth_00063,ml,Malayalam,synthetic,train,പ്രകൃതി സംരക്ഷണവും ജലസ്രോതസ്സുകളുടെ പുനരുജ്ജീവനവും അത്യന്താപേക്ഷിതമാണ്.,71,484,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00063.png
+ml_synth_00083,ml,Malayalam,synthetic,train,വിദ്യാഭ്യാസവും,14,157,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00083.png
+ml_synth_00098,ml,Malayalam,synthetic,train,പേരുകേട്ട,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00098.png
+ml_synth_00052,ml,Malayalam,synthetic,train,വേഗത കൂട്ടുന്നു.,16,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00052.png
+ml_synth_00069,ml,Malayalam,synthetic,train,മലയാള ലിപിയുടെ കൂട്ടക്ഷരങ്ങളും ചില്ലക്ഷരങ്ങളും സങ്കീർണ്ണമായ സവിശേഷതകളാണ്.,73,512,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00069.png
+ml_synth_00009,ml,Malayalam,synthetic,train,ടെക്നോളജി,9,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00009.png
+ml_synth_00062,ml,Malayalam,synthetic,train,സംരക്ഷണവും,10,166,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00062.png
+ml_synth_00099,ml,Malayalam,synthetic,train,നിർമ്മിത ബുദ്ധി സാങ്കേതികവിദ്യ ആധുനിക ജീവിതത്തിൻ്റെ സമസ്ത മേഖലകളിലും മുന്നേറുന്നു.,82,895,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00099.png
+ml_synth_00109,ml,Malayalam,synthetic,train,ചില്ലക്ഷരങ്ങളും,15,185,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00109.png
+ml_synth_00008,ml,Malayalam,synthetic,train,ഉപയോഗിക്കുന്നു.,15,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00008.png
+ml_synth_00002,ml,Malayalam,synthetic,train,ജീവിത,5,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00002.png
+ml_synth_00079,ml,Malayalam,synthetic,train,ആരോഗ്യ,6,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00079.png
+ml_synth_00071,ml,Malayalam,synthetic,train,വിദ്യാർത്ഥികളിൽ,15,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00071.png
+ml_synth_00027,ml,Malayalam,synthetic,train,ശാസ്ത്രീയ,9,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00027.png
+ml_synth_00081,ml,Malayalam,synthetic,train,ഗ്രാമീണ,7,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00081.png
+ml_synth_00022,ml,Malayalam,synthetic,train,കലകളും,6,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00022.png
+ml_synth_00053,ml,Malayalam,synthetic,train,ഉള്ളടക്കത്തെ സമ്പന്നമാക്കുന്നു.,31,341,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00053.png
+ml_synth_00042,ml,Malayalam,synthetic,train,പുനരുജ്ജീവനവും അത്യന്താപേക്ഷിതമാണ്.,35,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00042.png
+ml_synth_00051,ml,Malayalam,synthetic,train,കൃഷിയിൽ,7,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00051.png
+ml_synth_00067,ml,Malayalam,synthetic,train,മലയാള,5,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00067.png
+ml_synth_00040,ml,Malayalam,synthetic,train,സൂര്യോദയം കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,84,420,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00040.png
+ml_synth_00068,ml,Malayalam,synthetic,train,ലക്ഷ്മി,7,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00068.png
+ml_synth_00035,ml,Malayalam,synthetic,train,ത്ത്യ,5,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00035.png
+ml_synth_00061,ml,Malayalam,synthetic,train,സേവനങ്ങൾ ലഭ്യമാകുന്നു.,22,210,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00061.png
+ml_synth_00039,ml,Malayalam,synthetic,train,പങ്കുവഹിക്കുന്നു.,17,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00039.png
+ml_synth_00060,ml,Malayalam,synthetic,train,മേഖലകളിലും മുന്നേറുന്നു.,24,254,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00060.png
+ml_synth_00056,ml,Malayalam,synthetic,train,മാനവിക,6,109,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00056.png
+ml_synth_00077,ml,Malayalam,synthetic,train,ലഭ്യമാകുന്നു.,13,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00077.png
+ml_synth_00023,ml,Malayalam,synthetic,train,കൂട്ടുന്നു.,11,95,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00023.png
+ml_synth_00064,ml,Malayalam,synthetic,train,ആധുനിക,6,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00064.png
+ml_synth_00066,ml,Malayalam,synthetic,train,സവിശേഷതകളാണ്.,13,220,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00066.png
+ml_synth_00024,ml,Malayalam,synthetic,train,ശാസ്ത്രീയ,9,151,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00024.png
+ml_synth_00041,ml,Malayalam,synthetic,train,ഗ്രാമീണ വികസനത്തിൽ ഇൻഫർമേഷൻ ടെക്നോളജി വിപ്ലവകരമായ പങ്കുവഹിക്കുന്നു.,67,739,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00041.png
+ml_synth_00100,ml,Malayalam,synthetic,train,രംഗത്തെ,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00100.png
+ml_synth_00113,ml,Malayalam,synthetic,train,അത്യന്താപേക്ഷിതമാണ്.,20,272,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00113.png
+ml_synth_00025,ml,Malayalam,synthetic,train,വിദ്യാഭ്യാസവും ആരോഗ്യ,21,291,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00025.png
+ml_synth_00007,ml,Malayalam,synthetic,train,ശാസ്ത്ര സാങ്കേതിക രംഗത്തെ വളർച്ച സാമൂഹിക പുരോഗതിക്ക് വേഗത കൂട്ടുന്നു.,69,466,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00007.png
+ml_synth_00057,ml,Malayalam,synthetic,train,സാമൂഹിക,7,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00057.png
+ml_synth_00091,ml,Malayalam,synthetic,train,സാങ്കേതിക,9,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00091.png
+ml_synth_00019,ml,Malayalam,synthetic,train,പ്രകൃതിസൗന്ദര്യത്തിനും,22,267,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00019.png
+ml_synth_00050,ml,Malayalam,synthetic,train,ണ്ണ,3,98,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00050.png
+ml_synth_00119,ml,Malayalam,synthetic,train,പുരാതന,6,93,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00119.png
+ml_synth_00043,ml,Malayalam,synthetic,train,വളർത്തിയെടുക്കണം.,17,231,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00043.png
+ml_synth_00003,ml,Malayalam,synthetic,train,ലിപിയുടെ,8,100,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00003.png
+ml_synth_00104,ml,Malayalam,synthetic,train,ഡിജിറ്റൽ,8,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00104.png
+ml_synth_00073,ml,Malayalam,synthetic,train,ത്ത്യ അതിൻ്റെ,13,177,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00073.png
+ml_synth_00074,ml,Malayalam,synthetic,train,ണ്ട,3,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00074.png
+ml_synth_00037,ml,Malayalam,synthetic,train,സാഹിത്യവും കലകളും,17,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00037.png
+ml_synth_00047,ml,Malayalam,synthetic,train,തനിമയുമുള്ള,11,173,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00047.png
+ml_synth_00038,ml,Malayalam,synthetic,train,ശാസ്ത്ര,7,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00038.png
+ml_synth_00011,ml,Malayalam,synthetic,train,ഷ്ഠ,3,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00011.png
+ml_synth_00075,ml,Malayalam,synthetic,train,കൂട്ടക്ഷരങ്ങളും,15,193,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00075.png
+ml_synth_00016,ml,Malayalam,synthetic,train,സംരക്ഷണത്തിന്,13,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00016.png
+ml_synth_00059,ml,Malayalam,synthetic,train,ദ്രാവിഡ,7,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00059.png
+ml_synth_00006,ml,Malayalam,synthetic,train,സമസ്ത,5,103,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00006.png
+ml_synth_00034,ml,Malayalam,synthetic,train,വൈദ്യശാസ്ത്ര ഗവേഷണങ്ങളിൽ,24,454,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00034.png
+ml_synth_00045,ml,Malayalam,synthetic,train,വ്യാപകമായി,10,168,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00045.png
+ml_synth_00046,ml,Malayalam,synthetic,train,അധിഷ്ഠിത,8,128,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00046.png
+ml_synth_00013,ml,Malayalam,synthetic,train,ശാസ്ത്ര സാങ്കേതിക,17,208,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00013.png
+ml_synth_00049,ml,Malayalam,synthetic,train,പങ്കുവഹിക്കുന്നു.,17,172,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00049.png
+ml_synth_00102,ml,Malayalam,synthetic,train,പരിപാടി,7,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00102.png
+ml_synth_00111,ml,Malayalam,synthetic,train,മാർഗ്ഗങ്ങളും,12,139,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00111.png
+ml_synth_00120,ml,Malayalam,synthetic,train,പരീക്ഷണങ്ങൾ,11,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00120.png
+ml_synth_00101,ml,Malayalam,synthetic,train,ഭാഷാ കമ്പ്യൂട്ടിംഗ് ഗവേഷണങ്ങൾ മലയാളം ഡിജിറ്റൽ ഉള്ളടക്കത്തെ സമ്പന്നമാക്കുന്നു.,77,921,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00101.png
+ml_synth_00020,ml,Malayalam,synthetic,train,പ്രധാന,6,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00020.png
+ml_synth_00086,ml,Malayalam,synthetic,train,വിപ്ലവകരമായ പങ്കുവഹിക്കുന്നു.,29,281,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00086.png
+ml_synth_00044,ml,Malayalam,synthetic,train,വളർച്ച,6,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00044.png
+ml_synth_00105,ml,Malayalam,synthetic,train,ജനങ്ങളുടെ,9,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00105.png
+ml_synth_00021,ml,Malayalam,synthetic,train,ഭാഷ,3,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00021.png
+ml_synth_00001,ml,Malayalam,synthetic,train,നിർമ്മിത,8,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00001.png
+ml_synth_00116,ml,Malayalam,synthetic,train,ഗവേഷണങ്ങളിൽ,11,186,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00116.png
+ml_synth_00106,ml,Malayalam,synthetic,train,സർവ്വകലാശാല കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,86,909,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00106.png
+ml_synth_00058,ml,Malayalam,synthetic,train,സങ്കീർണ്ണമായ സവിശേഷതകളാണ്.,26,274,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00058.png
+ml_synth_00114,ml,Malayalam,synthetic,train,കേരളം,5,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00114.png
+ml_synth_00054,ml,Malayalam,synthetic,train,വേഗത,4,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00054.png
+ml_synth_00108,ml,Malayalam,synthetic,train,സാഹിത്യ,7,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00108.png
+ml_synth_00090,ml,Malayalam,synthetic,train,ങ്ക കേരളം അതിൻ്റെ,17,226,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00090.png
+ml_synth_00084,ml,Malayalam,synthetic,train,പുരാതന താളിയോല,14,169,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00084.png
+ml_synth_00092,ml,Malayalam,synthetic,train,ഗ്രാമീണ വികസനത്തിൽ,18,300,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00092.png
+ml_synth_00026,ml,Malayalam,synthetic,train,ണ്ട കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,78,929,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00026.png
+ml_synth_00072,ml,Malayalam,synthetic,train,മലയാളം ഭാഷ സമ്പന്നമായ സാഹിത്യ പാരമ്പര്യവും തനിമയുമുള്ള ദ്രാവിഡ ഭാഷയാണ്.,71,782,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00072.png
+ml_synth_00103,ml,Malayalam,synthetic,train,ഭരണ,3,82,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00103.png
+ml_synth_00078,ml,Malayalam,synthetic,train,സാഹിത്യവും കലകളും മാനവിക മൂല്യങ്ങളെ ഉയർത്തിപ്പിടിക്കുന്നതിൽ പ്രധാന പങ്കുവഹിക്കുന്നു.,84,496,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00078.png
+ml_synth_00065,ml,Malayalam,synthetic,train,മലയാളം,6,127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00065.png
+ml_synth_00030,ml,Malayalam,synthetic,train,ശാസ്ത്രജ്ഞൻ,11,183,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00030.png
+ml_synth_00028,ml,Malayalam,synthetic,train,പരീക്ഷണങ്ങൾ നിർണ്ണായകമാണ്.,26,310,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00028.png
+ml_synth_00107,ml,Malayalam,synthetic,train,ത്ത,3,53,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00107.png
+ml_synth_00118,ml,Malayalam,synthetic,train,ണ്ണ കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,78,504,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00118.png
+ml_synth_00005,ml,Malayalam,synthetic,train,മുന്നേറുന്നു.,13,178,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00005.png
+ml_synth_00055,ml,Malayalam,synthetic,train,ഷ്ഠ കേരളം,9,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00055.png
+ml_synth_00076,ml,Malayalam,synthetic,val,സാങ്കേതികവിദ്യ,14,171,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00076.png
+ml_synth_00012,ml,Malayalam,synthetic,val,ന്ത,3,55,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00012.png
+ml_synth_00070,ml,Malayalam,synthetic,val,ക്ഷ്മ കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,80,601,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00070.png
+ml_synth_00112,ml,Malayalam,synthetic,val,ഡിജിറ്റൽ ഭരണ,12,182,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00112.png
+ml_synth_00087,ml,Malayalam,synthetic,val,ജനങ്ങൾക്ക്,10,141,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00087.png
+ml_synth_00014,ml,Malayalam,synthetic,val,സമ്പന്നമാക്കുന്നു.,18,245,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00014.png
+ml_synth_00117,ml,Malayalam,synthetic,val,പുരാതന താളിയോല ഗ്രന്ഥങ്ങളുടെ ഡിജിറ്റലൈസേഷൻ ചരിത്ര സംരക്ഷണത്തിന് സഹായിക്കുന്നു.,78,442,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00117.png
+ml_synth_00018,ml,Malayalam,synthetic,val,മ്പ കേരളം,9,112,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00018.png
+ml_synth_00029,ml,Malayalam,synthetic,val,സംവിധാനങ്ങൾ,11,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00029.png
+ml_synth_00032,ml,Malayalam,synthetic,val,നിർമ്മിത ബുദ്ധി,15,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00032.png
+ml_synth_00036,ml,Malayalam,synthetic,val,നിലവാരം ഉയർത്തുന്നു.,20,295,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00036.png
+ml_synth_00095,ml,Malayalam,synthetic,val,മേഖലകളിലും,10,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00095.png
+ml_synth_00004,ml,Malayalam,synthetic,val,കേരളം അതിൻ്റെ പ്രകൃതിസൗന്ദര്യത്തിനും സാക്ഷരതയ്ക്കും പേരുകേട്ട സംസ്ഥാനമാണ്.,74,359,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00004.png
+ml_synth_00015,ml,Malayalam,synthetic,val,നിലവാരം,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00015.png
+ml_synth_00082,ml,Malayalam,synthetic,val,മലയാളം,6,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ml\synthetic\ml_synth_00082.png

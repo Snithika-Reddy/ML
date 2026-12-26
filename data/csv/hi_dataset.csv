@@ -1,0 +1,123 @@
+﻿sample_id,language,script,source_type,split,text,char_len,width,height,category,license,image_path
+hi_01,hi,Devanagari,real,test,नमस्ते भारत और भारतीय भाषाएं,28,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\hi\images\hi_01.png
+hi_02,hi,Devanagari,real,test,विश्वविद्यालय अनुसंधान केंद्र नई दिल्ली,39,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\hi\images\hi_02.png
+hi_synth_00010,hi,Devanagari,synthetic,train,देवनागरी लिपि अपनी वैज्ञानिक संरचना और स्पष्ट ध्वनि-विज्ञान के लिए प्रसिद्ध है।,79,540,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00010.png
+hi_synth_00085,hi,Devanagari,synthetic,train,भारतीय संविधान सभी नागरिकों को समानता और न्याय का अधिकार देता है।,65,281,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00085.png
+hi_synth_00096,hi,Devanagari,synthetic,train,विज्ञान और प्रौद्योगिकी के क्षेत्र में देश निरंतर प्रगति कर रहा है।,67,523,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00096.png
+hi_synth_00115,hi,Devanagari,synthetic,train,कृषि क्षेत्र,12,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00115.png
+hi_synth_00093,hi,Devanagari,synthetic,train,पुस्तकालयों में,15,107,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00093.png
+hi_synth_00031,hi,Devanagari,synthetic,train,बढ़,3,41,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00031.png
+hi_synth_00094,hi,Devanagari,synthetic,train,स्तर,4,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00094.png
+hi_synth_00088,hi,Devanagari,synthetic,train,सूत्रपात,8,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00088.png
+hi_synth_00097,hi,Devanagari,synthetic,train,ध्वनि-विज्ञान,13,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00097.png
+hi_synth_00110,hi,Devanagari,synthetic,train,पर्यावरण संरक्षण और वृक्षारोपण आज के समय की प्रमुख आवश्यकता है।,63,580,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00110.png
+hi_synth_00048,hi,Devanagari,synthetic,train,अपनी,4,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00048.png
+hi_synth_00080,hi,Devanagari,synthetic,train,र्ध्य जाती हैं।,15,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00080.png
+hi_synth_00089,hi,Devanagari,synthetic,train,है।,3,32,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00089.png
+hi_synth_00033,hi,Devanagari,synthetic,train,सर्वाधिक,8,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00033.png
+hi_synth_00017,hi,Devanagari,synthetic,train,सड़क,4,56,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00017.png
+hi_synth_00063,hi,Devanagari,synthetic,train,बन सकता।,8,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00063.png
+hi_synth_00083,hi,Devanagari,synthetic,train,संविधान,7,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00083.png
+hi_synth_00098,hi,Devanagari,synthetic,train,प्रौद्योगिकी,12,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00098.png
+hi_synth_00052,hi,Devanagari,synthetic,train,ष्ठ भारत,8,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00052.png
+hi_synth_00069,hi,Devanagari,synthetic,train,विज्ञान और,10,115,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00069.png
+hi_synth_00009,hi,Devanagari,synthetic,train,जैविक,5,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00009.png
+hi_synth_00062,hi,Devanagari,synthetic,train,नवाचार,6,88,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00062.png
+hi_synth_00099,hi,Devanagari,synthetic,train,भाषा,4,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00099.png
+hi_synth_00109,hi,Devanagari,synthetic,train,विज्ञान,7,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00109.png
+hi_synth_00008,hi,Devanagari,synthetic,train,आधिकारिक,8,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00008.png
+hi_synth_00002,hi,Devanagari,synthetic,train,भारतीय संविधान,14,127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00002.png
+hi_synth_00079,hi,Devanagari,synthetic,train,ङ्क विशाल,9,92,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00079.png
+hi_synth_00071,hi,Devanagari,synthetic,train,हिंदी भारत की सर्वाधिक बोली जाने वाली आधिकारिक भाषाओं में से एक है।,67,276,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00071.png
+hi_synth_00027,hi,Devanagari,synthetic,train,है।,3,34,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00027.png
+hi_synth_00081,hi,Devanagari,synthetic,train,तकनीक,5,71,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00081.png
+hi_synth_00022,hi,Devanagari,synthetic,train,आधुनिकीकरण,10,96,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00022.png
+hi_synth_00053,hi,Devanagari,synthetic,train,प्रसंस्करण,10,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00053.png
+hi_synth_00042,hi,Devanagari,synthetic,train,एक है।,6,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00042.png
+hi_synth_00051,hi,Devanagari,synthetic,train,शिक्षा और,9,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00051.png
+hi_synth_00067,hi,Devanagari,synthetic,train,कृषि क्षेत्र में आधुनिक उपकरणों और जैविक खाद का उपयोग बढ़ रहा है।,65,433,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00067.png
+hi_synth_00040,hi,Devanagari,synthetic,train,जारी,4,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00040.png
+hi_synth_00068,hi,Devanagari,synthetic,train,पहचान,5,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00068.png
+hi_synth_00035,hi,Devanagari,synthetic,train,हिंदी भारत,10,90,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00035.png
+hi_synth_00061,hi,Devanagari,synthetic,train,विद्यापीठ,9,84,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00061.png
+hi_synth_00039,hi,Devanagari,synthetic,train,निरंतर,6,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00039.png
+hi_synth_00060,hi,Devanagari,synthetic,train,आवश्यकता,8,132,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00060.png
+hi_synth_00056,hi,Devanagari,synthetic,train,भारत एक विशाल और विविधतापूर्ण राष्ट्र है जहां अनेक भाषाएं बोली जाती हैं।,72,581,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00056.png
+hi_synth_00077,hi,Devanagari,synthetic,train,संतुलित,7,62,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00077.png
+hi_synth_00023,hi,Devanagari,synthetic,train,अनुसंधान और नवाचार के बिना कोई भी देश आत्मनिर्भर नहीं बन सकता।,62,395,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00023.png
+hi_synth_00064,hi,Devanagari,synthetic,train,वृक्षारोपण,10,76,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00064.png
+hi_synth_00066,hi,Devanagari,synthetic,train,सूर्योदय,8,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00066.png
+hi_synth_00024,hi,Devanagari,synthetic,train,कृत्रिम,7,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00024.png
+hi_synth_00041,hi,Devanagari,synthetic,train,भारतीय,6,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00041.png
+hi_synth_00100,hi,Devanagari,synthetic,train,अनेक,4,64,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00100.png
+hi_synth_00113,hi,Devanagari,synthetic,train,अनुसंधान,8,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00113.png
+hi_synth_00025,hi,Devanagari,synthetic,train,लाभ,3,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00025.png
+hi_synth_00007,hi,Devanagari,synthetic,train,प्रसिद्ध है।,12,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00007.png
+hi_synth_00057,hi,Devanagari,synthetic,train,है।,3,39,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00057.png
+hi_synth_00091,hi,Devanagari,synthetic,train,अत्यंत,6,56,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00091.png
+hi_synth_00019,hi,Devanagari,synthetic,train,बोली,4,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00019.png
+hi_synth_00050,hi,Devanagari,synthetic,train,ङ्क,3,46,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00050.png
+hi_synth_00119,hi,Devanagari,synthetic,train,देता,4,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00119.png
+hi_synth_00043,hi,Devanagari,synthetic,train,संगठन,5,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00043.png
+hi_synth_00003,hi,Devanagari,synthetic,train,स्वास्थ्य,9,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00003.png
+hi_synth_00104,hi,Devanagari,synthetic,train,पुस्तकालयों में दुर्लभ पांडुलिपियों का डिजिटलीकरण किया जा रहा है।,65,421,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00104.png
+hi_synth_00073,hi,Devanagari,synthetic,train,डिजिटल इंडिया,13,138,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00073.png
+hi_synth_00074,hi,Devanagari,synthetic,train,लिए,3,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00074.png
+hi_synth_00037,hi,Devanagari,synthetic,train,सभी,3,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00037.png
+hi_synth_00047,hi,Devanagari,synthetic,train,भारतीय अंतरिक्ष अनुसंधान संगठन ने विश्व स्तर पर अपनी अलग पहचान बनाई है।,71,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00047.png
+hi_synth_00038,hi,Devanagari,synthetic,train,आत्मनिर्भर,10,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00038.png
+hi_synth_00011,hi,Devanagari,synthetic,train,विश्व,5,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00011.png
+hi_synth_00075,hi,Devanagari,synthetic,train,वैज्ञानिक,9,72,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00075.png
+hi_synth_00016,hi,Devanagari,synthetic,train,परिवहन,6,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00016.png
+hi_synth_00059,hi,Devanagari,synthetic,train,मशीन,4,81,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00059.png
+hi_synth_00006,hi,Devanagari,synthetic,train,क्षेत्र,7,52,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00006.png
+hi_synth_00034,hi,Devanagari,synthetic,train,सकता।,5,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00034.png
+hi_synth_00045,hi,Devanagari,synthetic,train,अपनी,4,66,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00045.png
+hi_synth_00046,hi,Devanagari,synthetic,train,विकास,5,65,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00046.png
+hi_synth_00013,hi,Devanagari,synthetic,train,कार्यक्रम,9,106,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00013.png
+hi_synth_00049,hi,Devanagari,synthetic,train,बुद्धिमत्ता,11,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00049.png
+hi_synth_00102,hi,Devanagari,synthetic,train,रहा है।,7,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00102.png
+hi_synth_00111,hi,Devanagari,synthetic,train,रहा है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00111.png
+hi_synth_00120,hi,Devanagari,synthetic,train,रहा है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00120.png
+hi_synth_00101,hi,Devanagari,synthetic,train,ण्ण,3,42,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00101.png
+hi_synth_00020,hi,Devanagari,synthetic,train,रहा,3,49,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00020.png
+hi_synth_00086,hi,Devanagari,synthetic,train,सूर्योदय विशाल,14,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00086.png
+hi_synth_00044,hi,Devanagari,synthetic,train,क्षेत्र,7,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00044.png
+hi_synth_00105,hi,Devanagari,synthetic,train,है।,3,33,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00105.png
+hi_synth_00021,hi,Devanagari,synthetic,train,प्रसिद्ध,8,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00021.png
+hi_synth_00001,hi,Devanagari,synthetic,train,देश,3,41,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00001.png
+hi_synth_00116,hi,Devanagari,synthetic,train,ङ्ख जाती हैं।,13,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00116.png
+hi_synth_00106,hi,Devanagari,synthetic,train,अनुसंधान और,11,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00106.png
+hi_synth_00058,hi,Devanagari,synthetic,train,त्य्र भारत एक विशाल और विविधतापूर्ण राष्ट्र है जहां अनेक भाषाएं बोली जाती हैं।,78,518,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00058.png
+hi_synth_00114,hi,Devanagari,synthetic,train,कृषि,4,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00114.png
+hi_synth_00054,hi,Devanagari,synthetic,train,द्ध भारत एक,11,114,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00054.png
+hi_synth_00108,hi,Devanagari,synthetic,train,है।,3,44,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00108.png
+hi_synth_00090,hi,Devanagari,synthetic,train,कार्यक्रम भारत,14,122,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00090.png
+hi_synth_00084,hi,Devanagari,synthetic,train,हुआ है।,7,61,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00084.png
+hi_synth_00092,hi,Devanagari,synthetic,train,हैं।,4,45,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00092.png
+hi_synth_00026,hi,Devanagari,synthetic,train,क्ष्म,5,51,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00026.png
+hi_synth_00072,hi,Devanagari,synthetic,train,संरचना,6,74,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00072.png
+hi_synth_00103,hi,Devanagari,synthetic,train,किया,4,65,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00103.png
+hi_synth_00078,hi,Devanagari,synthetic,train,माध्यम,6,69,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00078.png
+hi_synth_00065,hi,Devanagari,synthetic,train,जाती हैं।,9,75,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00065.png
+hi_synth_00030,hi,Devanagari,synthetic,train,अनुसंधान,8,89,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00030.png
+hi_synth_00028,hi,Devanagari,synthetic,train,लक्ष्मी,7,57,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00028.png
+hi_synth_00107,hi,Devanagari,synthetic,train,सड़क परिवहन और रेलवे का आधुनिकीकरण तीव्र गति से जारी है।,56,277,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00107.png
+hi_synth_00118,hi,Devanagari,synthetic,train,राष्ट्र,7,63,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00118.png
+hi_synth_00005,hi,Devanagari,synthetic,train,आवश्यकता है।,12,124,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00005.png
+hi_synth_00055,hi,Devanagari,synthetic,train,सरकारी,6,78,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00055.png
+hi_synth_00076,hi,Devanagari,synthetic,val,रहा,3,59,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00076.png
+hi_synth_00012,hi,Devanagari,synthetic,val,भारत एक,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00012.png
+hi_synth_00070,hi,Devanagari,synthetic,val,लिपि,4,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00070.png
+hi_synth_00112,hi,Devanagari,synthetic,val,न्याय,5,54,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00112.png
+hi_synth_00087,hi,Devanagari,synthetic,val,त्य्र,5,60,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00087.png
+hi_synth_00014,hi,Devanagari,synthetic,val,रहा है।,7,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00014.png
+hi_synth_00117,hi,Devanagari,synthetic,val,अलग,3,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00117.png
+hi_synth_00018,hi,Devanagari,synthetic,val,शिक्षा,6,63,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00018.png
+hi_synth_00029,hi,Devanagari,synthetic,val,शिक्षा और स्वास्थ्य समाज के संतुलित विकास के लिए अत्यंत महत्वपूर्ण हैं।,71,604,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00029.png
+hi_synth_00032,hi,Devanagari,synthetic,val,हुआ,3,43,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00032.png
+hi_synth_00036,hi,Devanagari,synthetic,val,संरक्षण,7,67,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00036.png
+hi_synth_00095,hi,Devanagari,synthetic,val,नहीं,4,40,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00095.png
+hi_synth_00004,hi,Devanagari,synthetic,val,लिए,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00004.png
+hi_synth_00015,hi,Devanagari,synthetic,val,जहां,4,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00015.png
+hi_synth_00082,hi,Devanagari,synthetic,val,जाती,4,73,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\hi\synthetic\hi_synth_00082.png

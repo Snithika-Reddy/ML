@@ -1,0 +1,112 @@
+{
+  "dataset_catalog_found": true,
+  "official_source": "IIIT-Indic-HW-Words Unconstrained Handwriting Dataset",
+  "languages": {
+    "te": {
+      "language": "te",
+      "language_name": "Telugu",
+      "status": "UNAVAILABLE",
+      "local_samples": 0,
+      "required_minimum_samples": 2500,
+      "augmentation_strategy": [
+        "Random affine shear (-15 deg to +15 deg)",
+        "Elastic displacement for stroke variability",
+        "Morphological dilation/erosion for stroke width simulation",
+        "Photometric noise and illumination gradients"
+      ],
+      "fine_tuning_strategy": {
+        "base_model": "backend/models/checkpoints/te/model.pt",
+        "learning_rate": 0.0001,
+        "freeze_cnn_epochs": 2,
+        "unfreeze_all_epochs": 8,
+        "loss": "CTCLoss(blank=0, zero_infinity=True)"
+      },
+      "recommendation": "Local raw handwriting samples not downloaded (5GB+ dataset requires external download)"
+    },
+    "hi": {
+      "language": "hi",
+      "language_name": "Hindi",
+      "status": "UNAVAILABLE",
+      "local_samples": 0,
+      "required_minimum_samples": 2500,
+      "augmentation_strategy": [
+        "Random affine shear (-15 deg to +15 deg)",
+        "Elastic displacement for stroke variability",
+        "Morphological dilation/erosion for stroke width simulation",
+        "Photometric noise and illumination gradients"
+      ],
+      "fine_tuning_strategy": {
+        "base_model": "backend/models/checkpoints/hi/model.pt",
+        "learning_rate": 0.0001,
+        "freeze_cnn_epochs": 2,
+        "unfreeze_all_epochs": 8,
+        "loss": "CTCLoss(blank=0, zero_infinity=True)"
+      },
+      "recommendation": "Local raw handwriting samples not downloaded (5GB+ dataset requires external download)"
+    },
+    "ta": {
+      "language": "ta",
+      "language_name": "Tamil",
+      "status": "UNAVAILABLE",
+      "local_samples": 0,
+      "required_minimum_samples": 2500,
+      "augmentation_strategy": [
+        "Random affine shear (-15 deg to +15 deg)",
+        "Elastic displacement for stroke variability",
+        "Morphological dilation/erosion for stroke width simulation",
+        "Photometric noise and illumination gradients"
+      ],
+      "fine_tuning_strategy": {
+        "base_model": "backend/models/checkpoints/ta/model.pt",
+        "learning_rate": 0.0001,
+        "freeze_cnn_epochs": 2,
+        "unfreeze_all_epochs": 8,
+        "loss": "CTCLoss(blank=0, zero_infinity=True)"
+      },
+      "recommendation": "Local raw handwriting samples not downloaded (5GB+ dataset requires external download)"
+    },
+    "kn": {
+      "language": "kn",
+      "language_name": "Kannada",
+      "status": "UNAVAILABLE",
+      "local_samples": 0,
+      "required_minimum_samples": 2500,
+      "augmentation_strategy": [
+        "Random affine shear (-15 deg to +15 deg)",
+        "Elastic displacement for stroke variability",
+        "Morphological dilation/erosion for stroke width simulation",
+        "Photometric noise and illumination gradients"
+      ],
+      "fine_tuning_strategy": {
+        "base_model": "backend/models/checkpoints/kn/model.pt",
+        "learning_rate": 0.0001,
+        "freeze_cnn_epochs": 2,
+        "unfreeze_all_epochs": 8,
+        "loss": "CTCLoss(blank=0, zero_infinity=True)"
+      },
+      "recommendation": "Local raw handwriting samples not downloaded (5GB+ dataset requires external download)"
+    },
+    "ml": {
+      "language": "ml",
+      "language_name": "Malayalam",
+      "status": "UNAVAILABLE",
+      "local_samples": 0,
+      "required_minimum_samples": 2500,
+      "augmentation_strategy": [
+        "Random affine shear (-15 deg to +15 deg)",
+        "Elastic displacement for stroke variability",
+        "Morphological dilation/erosion for stroke width simulation",
+        "Photometric noise and illumination gradients"
+      ],
+      "fine_tuning_strategy": {
+        "base_model": "backend/models/checkpoints/ml/model.pt",
+        "learning_rate": 0.0001,
+        "freeze_cnn_epochs": 2,
+        "unfreeze_all_epochs": 8,
+        "loss": "CTCLoss(blank=0, zero_infinity=True)"
+      },
+      "recommendation": "Local raw handwriting samples not downloaded (5GB+ dataset requires external download)"
+    }
+  },
+  "overall_summary": "Handwriting recognition across all 5 languages is currently marked EXPERIMENTAL / UNAVAILABLE because the 5GB IIIT-Indic-HW-Words unconstrained offline handwriting dataset has not been downloaded locally. Printed OCR models MUST NOT be claimed as handwritten-capable without dedicated offline evaluation."
+}

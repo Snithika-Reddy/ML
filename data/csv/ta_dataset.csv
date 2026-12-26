@@ -1,0 +1,122 @@
+﻿sample_id,language,script,source_type,split,text,char_len,width,height,category,license,image_path
+ta_01,ta,Tamil,real,test,வணக்கம் தமிழ்நாடு மற்றும் தமிழ் மொழி,36,320,48,printed_book,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ta\images\ta_01.png
+ta_02,ta,Tamil,real,test,பல்கலைக்கழகம் ஆய்வு மையம் சென்னை,32,320,48,document,CC-BY 4.0,C:\PROJECTS\ML\data\ground_truth\ta\images\ta_02.png
+ta_synth_00094,ta,Tamil,synthetic,train,விரிவடைகின்றன.,14,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00094.png
+ta_synth_00067,ta,Tamil,synthetic,train,விவசாயத்தில் நவீன,17,266,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00067.png
+ta_synth_00095,ta,Tamil,synthetic,train,பெருமையை உணர்த்துகின்றன.,24,227,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00095.png
+ta_synth_00035,ta,Tamil,synthetic,train,மூலம்,5,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00035.png
+ta_synth_00017,ta,Tamil,synthetic,train,சூரியோதயம்,10,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00017.png
+ta_synth_00033,ta,Tamil,synthetic,train,மற்றும்,7,102,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00033.png
+ta_synth_00080,ta,Tamil,synthetic,train,கண்டுள்ளது.,11,150,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00080.png
+ta_synth_00060,ta,Tamil,synthetic,train,தானியங்கி,9,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00060.png
+ta_synth_00120,ta,Tamil,synthetic,train,தமிழ்நாடு மற்றும் புதுச்சேரியில் தமிழ் உத்தியோகபூர்வ மொழியாக விளங்கும்.,71,656,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00120.png
+ta_synth_00098,ta,Tamil,synthetic,train,பல்கலைக்கழகம் தமிழ் மொழி உலகிலேயே மிகத் தொன்மையான செம்மொழிகளில் ஒன்றாகும்.,74,554,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00098.png
+ta_synth_00031,ta,Tamil,synthetic,train,மின்னாளுமை சேவைகள் மூலம் பொதுமக்கள் விரைவான பலன்களை பெறுகின்றனர்.,65,748,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00031.png
+ta_synth_00048,ta,Tamil,synthetic,train,முக்கிய,7,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00048.png
+ta_synth_00076,ta,Tamil,synthetic,train,செயற்கை,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00076.png
+ta_synth_00010,ta,Tamil,synthetic,train,பலன்களை,7,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00010.png
+ta_synth_00097,ta,Tamil,synthetic,train,மின்னாளுமை சேவைகள்,18,327,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00097.png
+ta_synth_00053,ta,Tamil,synthetic,train,புத்தாக்க,9,118,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00053.png
+ta_synth_00089,ta,Tamil,synthetic,train,பண்டைய இலக்கியங்களும் கல்வெட்டுகளும் தமிழரின் பண்பாட்டுப் பெருமையை உணர்த்துகின்றன.,82,414,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00089.png
+ta_synth_00052,ta,Tamil,synthetic,train,முன்னேற்றம்,11,147,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00052.png
+ta_synth_00027,ta,Tamil,synthetic,train,நுண்ணறிவு,9,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00027.png
+ta_synth_00039,ta,Tamil,synthetic,train,ங்க செம்மொழிகளில் ஒன்றாகும்.,28,282,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00039.png
+ta_synth_00072,ta,Tamil,synthetic,train,பெறுகின்றனர்.,13,200,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00072.png
+ta_synth_00002,ta,Tamil,synthetic,train,தொழில்நுட்பம்,13,125,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00002.png
+ta_synth_00115,ta,Tamil,synthetic,train,ண்ட,3,97,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00115.png
+ta_synth_00022,ta,Tamil,synthetic,train,முறைகள்,7,95,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00022.png
+ta_synth_00008,ta,Tamil,synthetic,train,பண்டைய இலக்கியங்களும்,21,216,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00008.png
+ta_synth_00081,ta,Tamil,synthetic,train,மாணவர்களிடையே புத்தாக்க,23,354,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00081.png
+ta_synth_00065,ta,Tamil,synthetic,train,வரிவடிவ,7,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00065.png
+ta_synth_00084,ta,Tamil,synthetic,train,மிகத்,5,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00084.png
+ta_synth_00009,ta,Tamil,synthetic,train,மொழியாக விளங்கும்.,18,237,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00009.png
+ta_synth_00069,ta,Tamil,synthetic,train,பல்கலைக்கழகம்,13,165,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00069.png
+ta_synth_00047,ta,Tamil,synthetic,train,மேலாண்மை அவசியமானது.,20,267,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00047.png
+ta_synth_00092,ta,Tamil,synthetic,train,ட்ட,3,70,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00092.png
+ta_synth_00068,ta,Tamil,synthetic,train,கிராமப்புற மற்றும்,18,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00068.png
+ta_synth_00061,ta,Tamil,synthetic,train,மேலாண்மை,8,147,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00061.png
+ta_synth_00064,ta,Tamil,synthetic,train,டிஜிட்டல்,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00064.png
+ta_synth_00078,ta,Tamil,synthetic,train,துறையில்,8,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00078.png
+ta_synth_00087,ta,Tamil,synthetic,train,செயலாக்கம்,10,154,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00087.png
+ta_synth_00023,ta,Tamil,synthetic,train,நோய்,4,91,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00023.png
+ta_synth_00042,ta,Tamil,synthetic,train,செம்மொழிகளில் ஒன்றாகும்.,24,343,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00042.png
+ta_synth_00099,ta,Tamil,synthetic,train,நாட்டின்,8,116,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00099.png
+ta_synth_00110,ta,Tamil,synthetic,train,இல்லங்கள்,9,123,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00110.png
+ta_synth_00062,ta,Tamil,synthetic,train,விவசாயத்தில்,12,131,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00062.png
+ta_synth_00100,ta,Tamil,synthetic,train,பசுமை,5,164,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00100.png
+ta_synth_00113,ta,Tamil,synthetic,train,மற்றும்,7,85,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00113.png
+ta_synth_00025,ta,Tamil,synthetic,train,இல்லங்கள் பயன்படுகின்றன.,24,289,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00025.png
+ta_synth_00007,ta,Tamil,synthetic,train,லக்ஷ்மி மொழி,12,188,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00007.png
+ta_synth_00051,ta,Tamil,synthetic,train,மற்றும்,7,87,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00051.png
+ta_synth_00070,ta,Tamil,synthetic,train,பொதுமக்கள்,10,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00070.png
+ta_synth_00019,ta,Tamil,synthetic,train,ஒன்றாகும்.,10,130,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00019.png
+ta_synth_00050,ta,Tamil,synthetic,train,தமிழ் மொழி,10,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00050.png
+ta_synth_00119,ta,Tamil,synthetic,train,விளங்கும்.,10,146,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00119.png
+ta_synth_00043,ta,Tamil,synthetic,train,கல்வி மற்றும்,13,135,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00043.png
+ta_synth_00003,ta,Tamil,synthetic,train,அவசியமான,8,142,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00003.png
+ta_synth_00104,ta,Tamil,synthetic,train,கல்வி,5,83,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00104.png
+ta_synth_00109,ta,Tamil,synthetic,train,மொழி,4,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00109.png
+ta_synth_00074,ta,Tamil,synthetic,train,டிஜிட்டல் ஆவணமாக்கல்,20,280,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00074.png
+ta_synth_00037,ta,Tamil,synthetic,train,அறிவியல்,8,121,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00037.png
+ta_synth_00024,ta,Tamil,synthetic,train,கிராமப்புற மற்றும் நகர்ப்புற வளர்ச்சியில் தொழில்நுட்பம் முக்கிய பங்கு வகிக்கிறது.,81,1026,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00024.png
+ta_synth_00056,ta,Tamil,synthetic,train,வளர்ப்பது,9,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00056.png
+ta_synth_00057,ta,Tamil,synthetic,train,நீர்ப்பாசன,10,122,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00057.png
+ta_synth_00040,ta,Tamil,synthetic,train,ம்ப,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00040.png
+ta_synth_00041,ta,Tamil,synthetic,train,சிந்தனையை,9,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00041.png
+ta_synth_00090,ta,Tamil,synthetic,train,தாக்கத்தை,9,136,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00090.png
+ta_synth_00038,ta,Tamil,synthetic,train,பங்கு வகிக்கிறது.,17,194,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00038.png
+ta_synth_00011,ta,Tamil,synthetic,train,மற்றும்,7,101,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00011.png
+ta_synth_00075,ta,Tamil,synthetic,train,மின்னாளுமை,10,222,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00075.png
+ta_synth_00016,ta,Tamil,synthetic,train,ற்க,3,48,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00016.png
+ta_synth_00059,ta,Tamil,synthetic,train,மற்றும்,7,119,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00059.png
+ta_synth_00006,ta,Tamil,synthetic,train,கணிப்பொறி,9,196,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00006.png
+ta_synth_00034,ta,Tamil,synthetic,train,புதுச்சேரியில்,14,156,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00034.png
+ta_synth_00045,ta,Tamil,synthetic,train,பண்டைய,6,111,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00045.png
+ta_synth_00046,ta,Tamil,synthetic,train,தமிழ்,5,79,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00046.png
+ta_synth_00013,ta,Tamil,synthetic,train,நூல்கள்,7,86,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00013.png
+ta_synth_00049,ta,Tamil,synthetic,train,தமிழ்,5,58,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00049.png
+ta_synth_00102,ta,Tamil,synthetic,train,பயன்படுகின்றன.,14,162,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00102.png
+ta_synth_00111,ta,Tamil,synthetic,train,ஆராய்ச்சி,9,105,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00111.png
+ta_synth_00082,ta,Tamil,synthetic,train,தமிழ் எழுத்துக்களின் வடிவம் மற்றும் வரிவடிவ அமைப்பு தனித்துவம் வாய்ந்தது.,73,577,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00082.png
+ta_synth_00101,ta,Tamil,synthetic,train,தமிழ்நாடு,9,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00101.png
+ta_synth_00020,ta,Tamil,synthetic,train,பயன்பாடுகள் விரிவடைகின்றன.,26,226,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00020.png
+ta_synth_00086,ta,Tamil,synthetic,train,மற்றும்,7,120,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00086.png
+ta_synth_00044,ta,Tamil,synthetic,train,செம்மொழிகளில்,13,161,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00044.png
+ta_synth_00105,ta,Tamil,synthetic,train,பாதுகாப்பு,10,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00105.png
+ta_synth_00021,ta,Tamil,synthetic,train,விண்வெளி ஆராய்ச்சியில் இந்தியாவின் சாதனைகள் போற்றத்தக்கவை.,58,661,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00021.png
+ta_synth_00001,ta,Tamil,synthetic,train,செயற்கை நுண்ணறிவு தொழில்நுட்பம் உலகளாவிய ரீதியில் பெரும் தாக்கத்தை ஏற்படுத்துகிறது.,83,1127,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00001.png
+ta_synth_00116,ta,Tamil,synthetic,train,பங்கு,5,110,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00116.png
+ta_synth_00106,ta,Tamil,synthetic,train,மொழி,4,94,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00106.png
+ta_synth_00058,ta,Tamil,synthetic,train,ரீதியில்,8,80,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00058.png
+ta_synth_00114,ta,Tamil,synthetic,train,விவசாயத்தில் நவீன நீர்ப்பாசன முறைகள் மற்றும் பசுமை இல்லங்கள் பயன்படுகின்றன.,75,1090,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00114.png
+ta_synth_00054,ta,Tamil,synthetic,train,எதிர்காலத்திற்கு,16,175,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00054.png
+ta_synth_00108,ta,Tamil,synthetic,train,இயற்கை மொழி,11,181,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00108.png
+ta_synth_00091,ta,Tamil,synthetic,train,ற்ற தமிழ் மொழி உலகிலேயே மிகத் தொன்மையான செம்மொழிகளில் ஒன்றாகும்.,64,906,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00091.png
+ta_synth_00085,ta,Tamil,synthetic,train,பாதுகாக்கப்பட்டு,16,228,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00085.png
+ta_synth_00093,ta,Tamil,synthetic,train,எதிர்காலத்திற்கு அடிப்படையானவை.,31,458,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00093.png
+ta_synth_00026,ta,Tamil,synthetic,train,வளங்கள்,7,134,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00026.png
+ta_synth_00073,ta,Tamil,synthetic,train,மாணவர்களிடையே புத்தாக்க சிந்தனையை வளர்ப்பது அவசியமான ஒன்றாகும்.,63,339,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00073.png
+ta_synth_00103,ta,Tamil,synthetic,train,ற்க செம்மொழிகளில் ஒன்றாகும்.,28,303,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00103.png
+ta_synth_00079,ta,Tamil,synthetic,train,தனித்துவம் வாய்ந்தது.,21,242,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00079.png
+ta_synth_00066,ta,Tamil,synthetic,train,அடிப்படையானவை.,14,244,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00066.png
+ta_synth_00030,ta,Tamil,synthetic,train,பயன்பாடுகள்,11,214,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00030.png
+ta_synth_00028,ta,Tamil,synthetic,train,தமிழ்,5,68,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00028.png
+ta_synth_00107,ta,Tamil,synthetic,train,அவசியமான ஒன்றாகும்.,19,173,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00107.png
+ta_synth_00118,ta,Tamil,synthetic,train,பண்பாட்டுப்,11,126,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00118.png
+ta_synth_00005,ta,Tamil,synthetic,train,தாக்கத்தை ஏற்படுத்துகிறது.,26,367,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00005.png
+ta_synth_00055,ta,Tamil,synthetic,train,எழுத்துக்களின்,14,198,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00055.png
+ta_synth_00077,ta,Tamil,synthetic,val,போற்றத்தக்கவை.,14,229,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00077.png
+ta_synth_00012,ta,Tamil,synthetic,val,ண்ட மொழி,8,107,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00012.png
+ta_synth_00071,ta,Tamil,synthetic,val,அவசியமானது.,11,137,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00071.png
+ta_synth_00112,ta,Tamil,synthetic,val,வாய்ந்தது.,10,104,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00112.png
+ta_synth_00088,ta,Tamil,synthetic,val,உணர்த்துகின்றன.,15,203,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00088.png
+ta_synth_00014,ta,Tamil,synthetic,val,விண்வெளி ஆராய்ச்சியில்,22,264,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00014.png
+ta_synth_00117,ta,Tamil,synthetic,val,செயற்கை நுண்ணறிவு,17,205,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00117.png
+ta_synth_00018,ta,Tamil,synthetic,val,மாணவர்களிடையே,13,179,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00018.png
+ta_synth_00029,ta,Tamil,synthetic,val,இயற்கை,6,99,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00029.png
+ta_synth_00032,ta,Tamil,synthetic,val,வளர்ச்சியில்,12,129,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00032.png
+ta_synth_00036,ta,Tamil,synthetic,val,உத்தியோகபூர்வ,13,190,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00036.png
+ta_synth_00096,ta,Tamil,synthetic,val,ஆராய்ச்சியில்,13,143,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00096.png
+ta_synth_00004,ta,Tamil,synthetic,val,பெருமையை,8,113,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00004.png
+ta_synth_00015,ta,Tamil,synthetic,val,இயற்கை,6,100,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00015.png
+ta_synth_00083,ta,Tamil,synthetic,val,கல்வி மற்றும் அறிவியல் ஆராய்ச்சி நாட்டின் எதிர்காலத்திற்கு அடிப்படையானவை.,73,775,32,,SIL OFL 1.1 / CC-BY 4.0,C:\PROJECTS\ML\data\prepared\ta\synthetic\ta_synth_00083.png

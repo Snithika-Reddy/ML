@@ -1,0 +1,38 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Secrets / Environment
+.env
+backend/.env
+*.key
+
+# Local runtime DBs & uploads
+backend/data/database/*.db
+backend/data/database/*.db-*
+backend/data/indicvision.db
+backend/data/uploads/
+
+# Large model checkpoints (>1.1 GB total; re-trainable or shareable via Git LFS / Drive)
+*.pt
+*.pth
+
+# Temp / scratch files
+scratch/
+scratch_*.txt
+crop_*.jpg
+test_*.png
+
+# OS files
+.DS_Store
+Thumbs.db

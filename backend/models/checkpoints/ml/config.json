@@ -1,0 +1,15 @@
+{
+  "language": "ml",
+  "language_name": "Malayalam",
+  "script": "Malayalam",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "version": "1.0.0",
+  "epochs": 3,
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "dataset_mode": "combined",
+  "best_val_cer": 1.0,
+  "device": "CPU (x86_64)",
+  "checkpoint_file": "model.pt",
+  "checkpoint_sha256": "16cbad8be9bd12c90dc3a31a1a5d232c6b7b974b55434661bf1d99f82397ba1b"
+}

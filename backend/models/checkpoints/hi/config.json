@@ -1,0 +1,10 @@
+{
+  "language": "hi",
+  "architecture": "CRNN (CNN + 2xBiLSTM + CTC)",
+  "num_classes": 174,
+  "hidden_size": 256,
+  "epochs": 5,
+  "final_loss": 3.1642,
+  "status": "ready",
+  "model_version": "1.2.0"
+}

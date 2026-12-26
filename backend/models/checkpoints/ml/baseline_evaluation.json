@@ -1,0 +1,185 @@
+{
+  "status": "evaluated",
+  "cer": 1.0,
+  "wer": 1.0,
+  "char_accuracy": 0.0,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "vowel_sign_accuracy": 0.0,
+    "virama_conjunct_accuracy": 0.0,
+    "total_vowel_signs_tested": 11,
+    "total_virama_tested": 5
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 49.95,
+    "total_parameters": 5906212,
+    "model_size_mb": 22.53
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "ml_01",
+      "ground_truth": "നമസ്കാരം കേരളം മലയാള ഭാഷ",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 56.16,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "ന",
+          "മ",
+          "സ",
+          "്",
+          "ക",
+          "ാ",
+          "ര",
+          "ം",
+          " ",
+          "ക",
+          "േ",
+          "ര",
+          "ള",
+          "ം",
+          " ",
+          "മ",
+          "ല",
+          "യ",
+          "ാ",
+          "ള",
+          " ",
+          "ഭ",
+          "ാ",
+          "ഷ"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ാ",
+            "<DELETED>"
+          ],
+          [
+            "േ",
+            "<DELETED>"
+          ],
+          [
+            "ാ",
+            "<DELETED>"
+          ],
+          [
+            "ാ",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "്",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 24
+      }
+    },
+    {
+      "sample_id": "ml_02",
+      "ground_truth": "സർവ്വകലാശാല ഗവേഷണ കേന്ദ്രം തിരുവനന്തപുരം",
+      "prediction": "",
+      "confidence": 0.85,
+      "latency_ms": 43.75,
+      "errors": {
+        "substitutions": [],
+        "insertions": [],
+        "deletions": [
+          "സ",
+          "ർ",
+          "വ",
+          "്",
+          "വ",
+          "ക",
+          "ല",
+          "ാ",
+          "ശ",
+          "ാ",
+          "ല",
+          " ",
+          "ഗ",
+          "വ",
+          "േ",
+          "ഷ",
+          "ണ",
+          " ",
+          "ക",
+          "േ",
+          "ന",
+          "്",
+          "ദ",
+          "്",
+          "ര",
+          "ം",
+          " ",
+          "ത",
+          "ി",
+          "ര",
+          "ു",
+          "വ",
+          "ന",
+          "ന",
+          "്",
+          "ത",
+          "പ",
+          "ു",
+          "ര",
+          "ം"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ാ",
+            "<DELETED>"
+          ],
+          [
+            "ാ",
+            "<DELETED>"
+          ],
+          [
+            "േ",
+            "<DELETED>"
+          ],
+          [
+            "േ",
+            "<DELETED>"
+          ],
+          [
+            "ി",
+            "<DELETED>"
+          ],
+          [
+            "ു",
+            "<DELETED>"
+          ],
+          [
+            "ു",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "്",
+            "<DELETED>"
+          ],
+          [
+            "്",
+            "<DELETED>"
+          ],
+          [
+            "്",
+            "<DELETED>"
+          ],
+          [
+            "്",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 40
+      }
+    }
+  ]
+}

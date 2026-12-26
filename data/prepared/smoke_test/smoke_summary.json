@@ -1,0 +1,14 @@
+{
+  "smoke_test_directory": "C:\\PROJECTS\\ML\\data\\prepared\\smoke_test",
+  "total_smoke_samples": 50,
+  "train_count": 30,
+  "val_count": 10,
+  "test_count": 10,
+  "languages": [
+    "te",
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "dataset_id": "tamil_cvit_printed_ocr",
+  "name": "Tamil CVIT Printed Book OCR Dataset",
+  "official_source": "CVIT IIIT-H / Tamil University Heritage",
+  "url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/indic-ocr",
+  "download_instructions": "Download archive from CVIT Indic-OCR portal. Extract into data/raw/tamil_cvit_printed_ocr.",
+  "supported_languages": [
+    "ta"
+  ],
+  "input_format": "TIFF / PNG scanned page and line crops",
+  "annotation_format": "UTF-8 ground truth lines",
+  "number_of_samples": 50000,
+  "number_of_labeled_samples": 50000,
+  "recognition_task": "A. Printed text recognition & E. Language-specific text-line or word-image datasets",
+  "task_category": "printed_text",
+  "license": "CC-BY-NC 4.0",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: CVIT IIIT Hyderabad Indic OCR Initiative.",
+  "dataset_version": "v1.1",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://cvit.iiit.ac.in/datasets/tamil_printed_ocr.tar.gz",
+  "min_disk_space_gb": 3.0,
+  "suitability_notes": "High coverage of Tamil historical literature, novels, and magazines with varied serif fonts.",
+  "limitations": "Requires CC-BY-NC compliance; academic/research only.",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "LANGUAGE_SPECIFIC_TA"
+}

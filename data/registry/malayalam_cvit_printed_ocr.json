@@ -1,0 +1,33 @@
+{
+  "dataset_id": "malayalam_cvit_printed_ocr",
+  "name": "Malayalam CVIT Printed Document & Novel Dataset",
+  "official_source": "CVIT IIIT-H / Sayahna Foundation",
+  "url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/indic-ocr",
+  "download_instructions": "Download archive from CVIT Indic-OCR portal. Extract into data/raw/malayalam_cvit_printed_ocr.",
+  "supported_languages": [
+    "ml"
+  ],
+  "input_format": "PNG page crops and line bounding boxes",
+  "annotation_format": "JSON line transcriptions",
+  "number_of_samples": 38000,
+  "number_of_labeled_samples": 38000,
+  "recognition_task": "C. Document OCR & E. Language-specific text-line or word-image datasets",
+  "task_category": "printed_text",
+  "license": "CC-BY-NC 4.0",
+  "commercial_use_allowed": false,
+  "attribution_requirements": "Cite: CVIT IIIT Hyderabad Indic OCR Initiative.",
+  "dataset_version": "v1.0",
+  "download_status": "NOT_DOWNLOADED",
+  "verification_status": "UNVERIFIED",
+  "download_method": "http_streaming",
+  "download_url": "https://cvit.iiit.ac.in/datasets/malayalam_printed_ocr.tar.gz",
+  "min_disk_space_gb": 2.0,
+  "suitability_notes": "Comprehensive Malayalam corpus featuring both reformed script and traditional chillu ligatures.",
+  "limitations": "Non-commercial research use only.",
+  "recommended_splits": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "priority": "LANGUAGE_SPECIFIC_ML"
+}

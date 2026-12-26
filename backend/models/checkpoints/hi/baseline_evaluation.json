@@ -1,0 +1,208 @@
+{
+  "status": "evaluated",
+  "cer": 1.0,
+  "wer": 1.0,
+  "char_accuracy": 0.0,
+  "word_accuracy": 0.0,
+  "line_accuracy": 0.0,
+  "difficult_character_metrics": {
+    "vowel_sign_accuracy": 0.0,
+    "virama_conjunct_accuracy": 0.0,
+    "total_vowel_signs_tested": 14,
+    "total_virama_tested": 5
+  },
+  "performance_profile": {
+    "mean_inference_time_ms": 47.18,
+    "total_parameters": 5911342,
+    "model_size_mb": 22.55
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "hi_01",
+      "ground_truth": "नमस्ते भारत और भारतीय भाषाएं",
+      "prediction": "।",
+      "confidence": 0.0068,
+      "latency_ms": 54.35,
+      "errors": {
+        "substitutions": [
+          [
+            "न",
+            "।"
+          ]
+        ],
+        "insertions": [],
+        "deletions": [
+          "म",
+          "स",
+          "्",
+          "त",
+          "े",
+          " ",
+          "भ",
+          "ा",
+          "र",
+          "त",
+          " ",
+          "औ",
+          "र",
+          " ",
+          "भ",
+          "ा",
+          "र",
+          "त",
+          "ी",
+          "य",
+          " ",
+          "भ",
+          "ा",
+          "ष",
+          "ा",
+          "ए",
+          "ं"
+        ],
+        "vowel_sign_errors": [
+          [
+            "े",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ],
+          [
+            "ी",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "्",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 28
+      }
+    },
+    {
+      "sample_id": "hi_02",
+      "ground_truth": "विश्वविद्यालय अनुसंधान केंद्र नई दिल्ली",
+      "prediction": "।",
+      "confidence": 0.0068,
+      "latency_ms": 40.01,
+      "errors": {
+        "substitutions": [
+          [
+            "व",
+            "।"
+          ]
+        ],
+        "insertions": [],
+        "deletions": [
+          "ि",
+          "श",
+          "्",
+          "व",
+          "व",
+          "ि",
+          "द",
+          "्",
+          "य",
+          "ा",
+          "ल",
+          "य",
+          " ",
+          "अ",
+          "न",
+          "ु",
+          "स",
+          "ं",
+          "ध",
+          "ा",
+          "न",
+          " ",
+          "क",
+          "े",
+          "ं",
+          "द",
+          "्",
+          "र",
+          " ",
+          "न",
+          "ई",
+          " ",
+          "द",
+          "ि",
+          "ल",
+          "्",
+          "ल",
+          "ी"
+        ],
+        "vowel_sign_errors": [
+          [
+            "ि",
+            "<DELETED>"
+          ],
+          [
+            "ि",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ],
+          [
+            "ु",
+            "<DELETED>"
+          ],
+          [
+            "ा",
+            "<DELETED>"
+          ],
+          [
+            "े",
+            "<DELETED>"
+          ],
+          [
+            "ि",
+            "<DELETED>"
+          ],
+          [
+            "ी",
+            "<DELETED>"
+          ]
+        ],
+        "conjunct_errors": [
+          [
+            "्",
+            "<DELETED>"
+          ],
+          [
+            "्",
+            "<DELETED>"
+          ],
+          [
+            "्",
+            "<DELETED>"
+          ],
+          [
+            "्",
+            "<DELETED>"
+          ]
+        ],
+        "total_edits": 39
+      }
+    }
+  ]
+}
